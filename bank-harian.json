@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-11-21",
+ "diperbarui": "2026-11-25",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -109,6 +109,13 @@
   },
   {
    "tanggal": "2026-11-21",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2026-11-25",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -11538,6 +11545,624 @@
    "t": "Lingkungan tempat tinggal Anda akan mengadakan kerja bakti membersihkan saluran air, tetapi sebagian warga enggan ikut karena merasa bukan tanggung jawabnya. Sebagai warga, tindakan yang paling tepat adalah …",
    "tgl": "2026-11-21",
    "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Ketiga pernyataan benar. Kongres Pemuda II memang berlangsung 27–28 Oktober 1928 di Batavia dan dipimpin Soegondo Djojopoespito. Dalam kongres itu pula Wage Rudolf Supratman pertama kali memperdengarkan lagu Indonesia Raya dengan biola, sebelum lagu itu ditetapkan sebagai lagu kebangsaan.",
+   "d": "Sedang",
+   "id": "H351",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Sejarah Perjuangan",
+   "o": [
+    "Hanya (1) dan (2)",
+    "Hanya (1) dan (3)",
+    "Hanya (2) dan (3)",
+    "(1), (2), dan (3)",
+    "Hanya (3)"
+   ],
+   "po": [
+    "Pernyataan (3) juga benar, jadi pilihan ini kurang lengkap.",
+    "Pernyataan (2) juga benar, jadi pilihan ini kurang lengkap.",
+    "Pernyataan (1) juga benar, jadi pilihan ini kurang lengkap.",
+    "Benar — ketiga pernyataan sesuai dengan fakta sejarah Kongres Pemuda II.",
+    "Pernyataan (1) dan (2) juga benar, bukan hanya (3)."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Perhatikan pernyataan berikut tentang Kongres Pemuda II yang melahirkan Sumpah Pemuda. (1) Kongres berlangsung pada 27–28 Oktober 1928 di Batavia. (2) Kongres dipimpin oleh Soegondo Djojopoespito dari Perhimpunan Pelajar-Pelajar Indonesia. (3) Lagu Indonesia Raya pertama kali diperdengarkan dalam kongres itu oleh Wage Rudolf Supratman. Pernyataan yang benar adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Sejarah Perjuangan"
+  },
+  {
+   "b": "Pasal 27 ayat (1) UUD 1945 berbunyi: “Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya.” Pasal 28A mengatur hak hidup, Pasal 29 ayat (2) kemerdekaan beragama, Pasal 30 ayat (1) hak dan kewajiban bela negara, dan Pasal 31 ayat (1) hak pendidikan.",
+   "d": "Mudah",
+   "id": "H352",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "UUD 1945",
+   "o": [
+    "Pasal 27 ayat (1) UUD 1945",
+    "Pasal 28A UUD 1945",
+    "Pasal 29 ayat (2) UUD 1945",
+    "Pasal 30 ayat (1) UUD 1945",
+    "Pasal 31 ayat (1) UUD 1945"
+   ],
+   "po": [
+    "Benar — rumusan kesamaan kedudukan di hadapan hukum.",
+    "Pasal ini mengatur hak untuk hidup dan mempertahankan kehidupan.",
+    "Pasal ini menjamin kemerdekaan tiap penduduk untuk beragama.",
+    "Pasal ini mengatur hak dan kewajiban warga negara dalam pembelaan negara.",
+    "Pasal ini mengatur hak setiap warga negara untuk mendapat pendidikan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Jaminan bahwa segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan serta wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya tercantum dalam …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — UUD 1945"
+  },
+  {
+   "b": "Sila kelima menuntut keadilan yang substantif, bukan sekadar sama rata: bantuan diarahkan kepada yang paling membutuhkan berdasarkan data, dan prosesnya transparan sehingga semua warga mendapat perlakuan adil. Pembagian sama rata mengabaikan perbedaan kebutuhan, penyaluran tanpa data rawan salah sasaran, penundaan merugikan warga, dan keberpihakan kepada pendukung adalah bentuk ketidakadilan.",
+   "d": "Sulit",
+   "id": "H353",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Pancasila",
+   "o": [
+    "Membagi bantuan sama rata kepada semua warga tanpa melihat kebutuhan tiap kelompok.",
+    "Memprioritaskan kelompok paling rentan berdasarkan data kebutuhan, dengan penyaluran yang transparan bagi semua warga.",
+    "Menyalurkan bantuan melalui tokoh masyarakat tanpa pendataan agar cepat selesai.",
+    "Menunda bantuan sampai seluruh kelompok warga mencapai kata sepakat.",
+    "Memberikan bantuan lebih besar kepada kelompok pendukung pemerintah daerah."
+   ],
+   "po": [
+    "Sama rata mengabaikan perbedaan kebutuhan; keadilan bukan sekadar kesamaan jumlah.",
+    "Benar — keberpihakan pada yang rentan berdasarkan data dan transparan adalah wujud keadilan sosial.",
+    "Tanpa pendataan, bantuan rawan salah sasaran dan tidak dapat dipertanggungjawabkan.",
+    "Menunda bantuan justru merugikan warga yang sedang membutuhkan.",
+    "Memihak pendukung adalah ketidakadilan dan bertentangan dengan sila kelima."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang bupati menyusun program bantuan sosial bagi warganya. Dana terbatas, sedangkan kebutuhan warga sangat beragam. Tindakan bupati yang paling mencerminkan sila Keadilan Sosial bagi Seluruh Rakyat Indonesia adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Pancasila"
+  },
+  {
+   "b": "Menjaga keutuhan NKRI adalah kewajiban setiap warga negara, termasuk pemuda desa. Sikap yang tepat adalah menolak ajakan separatisme secara tegas, menjelaskan bahwa persatuan dan keberagaman adalah kekuatan bangsa, serta melaporkannya melalui jalur resmi agar ditindaklanjuti aparat yang berwenang. Membiarkan, menyebarkan, atau mengikuti ajakan itu justru mengancam keutuhan negara, sedangkan kekerasan tanpa laporan melanggar hukum.",
+   "d": "Sedang",
+   "id": "H354",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "NKRI & Bhinneka Tunggal Ika",
+   "o": [
+    "Membiarkan saja karena itu urusan orang dewasa dan pemerintah.",
+    "Menyebarkan ajakan itu agar mendapat dukungan warga yang lebih luas.",
+    "Menolak ajakan itu, menjelaskan pentingnya persatuan, dan melaporkannya melalui jalur resmi.",
+    "Mengikuti ajakan itu demi keuntungan ekonomi desa.",
+    "Menentang ajakan itu dengan kekerasan tanpa melaporkannya kepada siapa pun."
+   ],
+   "po": [
+    "Membiarkan ancaman separatisme berarti lalai terhadap kewajiban menjaga NKRI.",
+    "Menyebarkan ajakan memisahkan diri justru memperluas ancaman terhadap keutuhan negara.",
+    "Benar — menolak, menjelaskan, dan melapor melalui jalur resmi adalah sikap warga negara yang baik.",
+    "Keuntungan ekonomi tidak dapat menukar kedaulatan dan keutuhan negara.",
+    "Kekerasan bukan cara yang dibenarkan; penolakan harus disertai laporan resmi."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Di sebuah desa perbatasan, sekelompok orang menyebarkan ajakan agar desa itu memisahkan diri dari Indonesia dengan iming-iming bantuan ekonomi dari pihak luar. Sebagai pemuda desa, sikap yang paling sesuai dengan semangat NKRI dan Bhinneka Tunggal Ika adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — NKRI & Bhinneka Tunggal Ika"
+  },
+  {
+   "b": "Kata “di mana” hanya tepat dipakai sebagai kata tanya atau sebagai penunjuk tempat, bukan sebagai kata ganti penghubung seperti “yang”. Kalimat baku yang benar adalah “Pemerintah daerah bekerja sama dengan kontraktor yang mengerjakan proyek pembangunan jembatan itu di wilayah perbatasan.” Kata “bekerja sama”, “kontraktor”, “pembangunan”, dan “perbatasan” sudah digunakan dengan tepat.",
+   "d": "Sedang",
+   "id": "H355",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Bahasa Indonesia",
+   "o": [
+    "di mana",
+    "bekerja sama",
+    "kontraktor",
+    "pembangunan",
+    "perbatasan"
+   ],
+   "po": [
+    "Benar — “di mana” tidak tepat sebagai kata ganti penghubung; seharusnya memakai “yang”.",
+    "Kata ini sudah baku sebagai kata kerja berimbuhan yang ditulis serangkai dengan benar.",
+    "Kata serapan ini sudah baku dan dipakai sesuai maknanya.",
+    "Kata ini sudah baku dan sesuai dengan konteks kalimat.",
+    "Kata ini sudah baku sebagai kata benda penunjuk batas wilayah."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Perhatikan kalimat berikut: “Pemerintah daerah bekerja sama dengan kontraktor di mana proyek pembangunan jembatan itu berada di wilayah perbatasan.” Kata yang penggunaannya tidak tepat dalam kalimat baku adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Bahasa Indonesia"
+  },
+  {
+   "b": "Integritas berarti jujur dan konsisten pada kebenaran, berapa pun nilainya. Selisih kas, sekecil apa pun, harus dilaporkan dan dikoreksi melalui prosedur resmi agar laporan keuangan tetap dapat dipertanggungjawabkan. Membiarkan, menutupi, atau memanfaatkan selisih adalah bentuk ketidakjujuran, dan menyalahkan orang lain tanpa bukti adalah tindakan tidak adil.",
+   "d": "Sedang",
+   "id": "H356",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "Integritas",
+   "o": [
+    "Melaporkan selisih itu kepada atasan dan meminta koreksi resmi.",
+    "Membiarkannya karena jumlahnya kecil dan tidak merugikan siapa pun.",
+    "Menutupi selisih itu agar unitnya tidak diperiksa.",
+    "Menggunakan selisih itu untuk keperluan operasional unit.",
+    "Menyalahkan bendahara tanpa memeriksa kebenaran laporan."
+   ],
+   "po": [
+    "Benar — melaporkan dan meminta koreksi resmi menunjukkan kejujuran tanpa melihat besarnya nilai.",
+    "Jumlah kecil bukan alasan membiarkan kesalahan dalam laporan keuangan.",
+    "Menutupi kesalahan bertentangan dengan kejujuran dan akuntabilitas.",
+    "Memanfaatkan selisih kas adalah penyalahgunaan, berapa pun jumlahnya.",
+    "Menyalahkan tanpa memeriksa adalah tindakan tidak adil dan tidak profesional."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang ASN menemukan selisih kas kecil dalam laporan keuangan unitnya, dan selisih itu menguntungkan unitnya. Sikap yang paling mencerminkan nilai integritas adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Integritas"
+  },
+  {
+   "b": "Aturannya bergantian: tambah 1, lalu kali 2. 3 tambah 1 sama dengan 4, 4 dikali 2 sama dengan 8, 8 tambah 1 sama dengan 9, 9 dikali 2 sama dengan 18, dan 18 tambah 1 sama dengan 19. Langkah berikutnya adalah kali 2, sehingga suku berikutnya = 19 dikali 2 = 38.",
+   "d": "Sedang",
+   "id": "H357",
+   "j": 2,
+   "jenisSalah": {
+    "0": "hitung",
+    "1": "hitung",
+    "3": "rumus",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Deret & Pola Bilangan",
+   "o": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "po": [
+    "Itu hasil bila langkah berikutnya dianggap tambah 15.",
+    "Itu hasil bila 19 dikali 2 lalu dikurangi 2.",
+    "Benar — setelah tambah 1, giliran kali 2: 19 dikali 2 sama dengan 38.",
+    "Itu hasil bila 19 dikali 2 lalu ditambah 2.",
+    "Itu hasil bila 19 dikali 2 lalu ditambah 4."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Suatu barisan bilangan dibentuk dengan aturan tertentu: 3, 4, 8, 9, 18, 19, … Tentukan suku berikutnya dari barisan tersebut.",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Deret & Pola Bilangan"
+  },
+  {
+   "b": "Dari diagram: 2021 = 80, 2022 = 120, 2023 = 100, 2024 = 160, 2025 = 140. Jumlah seluruh pendaftar = 80 + 120 + 100 + 160 + 140 = 600 orang selama 5 tahun. Rata-rata per tahun = 600 dibagi 5 = 120 orang. Kesalahan umum adalah membaca satu batang sebagai jawaban atau membagi dengan jumlah yang salah.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Diagram batang pendaftar beasiswa tahun 2021 sampai 2025\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><line x1=\"20\" y1=\"140\" x2=\"330\" y2=\"140\" stroke-width=\"2\"/><rect x=\"35\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"95\" y=\"80\" width=\"40\" height=\"60\"/><rect x=\"155\" y=\"90\" width=\"40\" height=\"50\"/><rect x=\"215\" y=\"60\" width=\"40\" height=\"80\"/><rect x=\"275\" y=\"70\" width=\"40\" height=\"70\"/><text x=\"55\" y=\"94\" text-anchor=\"middle\" font-size=\"12\">80</text><text x=\"115\" y=\"74\" text-anchor=\"middle\" font-size=\"12\">120</text><text x=\"175\" y=\"84\" text-anchor=\"middle\" font-size=\"12\">100</text><text x=\"235\" y=\"54\" text-anchor=\"middle\" font-size=\"12\">160</text><text x=\"295\" y=\"64\" text-anchor=\"middle\" font-size=\"12\">140</text><text x=\"55\" y=\"156\" text-anchor=\"middle\" font-size=\"11\">2021</text><text x=\"115\" y=\"156\" text-anchor=\"middle\" font-size=\"11\">2022</text><text x=\"175\" y=\"156\" text-anchor=\"middle\" font-size=\"11\">2023</text><text x=\"235\" y=\"156\" text-anchor=\"middle\" font-size=\"11\">2024</text><text x=\"295\" y=\"156\" text-anchor=\"middle\" font-size=\"11\">2025</text></svg>",
+   "gb": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Garis rata-rata 120 pada diagram batang pendaftar beasiswa\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><line x1=\"20\" y1=\"140\" x2=\"330\" y2=\"140\" stroke-width=\"2\"/><rect x=\"35\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"95\" y=\"80\" width=\"40\" height=\"60\"/><rect x=\"155\" y=\"90\" width=\"40\" height=\"50\"/><rect x=\"215\" y=\"60\" width=\"40\" height=\"80\"/><rect x=\"275\" y=\"70\" width=\"40\" height=\"70\"/><line x1=\"20\" y1=\"80\" x2=\"330\" y2=\"80\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"325\" y=\"74\" text-anchor=\"end\" font-size=\"12\">Rata-rata 120</text></svg>",
+   "id": "H358",
+   "j": 2,
+   "jenisSalah": {
+    "0": "baca data",
+    "1": "hitung",
+    "3": "hitung",
+    "4": "baca data"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Aritmatika Dasar",
+   "o": [
+    "100 orang",
+    "110 orang",
+    "120 orang",
+    "130 orang",
+    "140 orang"
+   ],
+   "po": [
+    "Itu nilai tahun 2023, bukan rata-rata lima tahun.",
+    "Tidak diperoleh dari jumlah 600 yang dibagi 5.",
+    "Benar — jumlah 600 orang selama lima tahun menghasilkan rata-rata 120 orang.",
+    "Tidak sesuai dengan perhitungan jumlah dibagi banyaknya tahun.",
+    "Itu nilai tahun 2025, bukan rata-rata lima tahun."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Diagram batang berikut menunjukkan jumlah pendaftar beasiswa di sebuah instansi selama lima tahun. Rata-rata jumlah pendaftar per tahun adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Aritmatika Dasar"
+  },
+  {
+   "b": "Kata “autentik” berarti asli, tulen, atau dapat dipercaya keasliannya, misalnya dokumen autentik berarti dokumen asli yang sah. Lawan katanya adalah palsu atau tiruan, sedangkan baru dan lama hanya menunjukkan usia, bukan keaslian.",
+   "d": "Mudah",
+   "id": "H359",
+   "j": 1,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Sinonim & Antonim",
+   "o": [
+    "Palsu",
+    "Asli",
+    "Baru",
+    "Lama",
+    "Tiruan"
+   ],
+   "po": [
+    "Palsu adalah antonim dari autentik.",
+    "Benar — autentik berarti asli dan dapat dipercaya keasliannya.",
+    "Baru hanya menunjukkan usia, bukan keaslian.",
+    "Lama hanya menunjukkan usia, bukan keaslian.",
+    "Tiruan adalah antonim dari autentik."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sinonim kata AUTENTIK adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim"
+  },
+  {
+   "b": "Ulat berubah menjadi kupu-kupu melalui metamorfosis, begitu pula berudu berubah menjadi katak melalui metamorfosis. Telur menetas menjadi ayam, biji tumbuh menjadi pohon, dan anak tumbuh menjadi dewasa — semuanya adalah perubahan, tetapi bukan metamorfosis seperti ulat dan berudu. Kepompong adalah tahap dalam metamorfosis kupu-kupu itu sendiri, bukan pasangan yang sebanding.",
+   "d": "Sedang",
+   "id": "H360",
+   "j": 0,
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Verbal: Analogi",
+   "o": [
+    "Berudu : Katak",
+    "Telur : Ayam",
+    "Biji : Pohon",
+    "Anak : Dewasa",
+    "Kepompong : Kupu-kupu"
+   ],
+   "po": [
+    "Benar — berudu menjadi katak melalui metamorfosis seperti ulat menjadi kupu-kupu.",
+    "Telur menetas menjadi ayam, bukan bermetamorfosis.",
+    "Biji tumbuh menjadi pohon melalui pertumbuhan, bukan metamorfosis.",
+    "Anak tumbuh menjadi dewasa melalui pertumbuhan, bukan metamorfosis.",
+    "Kepompong adalah tahap dalam metamorfosis kupu-kupu, bukan pasangan yang sebanding."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "ULAT : KUPU-KUPU = … : …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Verbal: Analogi"
+  },
+  {
+   "b": "Premis pertama memastikan seluruh pegawai rajin berada di dalam kelompok yang mendapat promosi, sehingga sebagian dari kelompok promosi itu pasti adalah pegawai rajin. Kesimpulan lain tidak pasti: pegawai rajin yang ikut pelatihan belum tentu termasuk dalam “sebagian” yang disebut premis kedua, promosi bisa juga diterima pegawai yang tidak rajin, dan tidak ada pegawai rajin yang gagal promosi karena premis pertama menjamin sebaliknya.",
+   "d": "Sulit",
+   "id": "H361",
+   "j": 2,
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "3": "logika",
+    "4": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C5",
+   "m": "Logika & Silogisme",
+   "o": [
+    "Sebagian pegawai yang rajin mengikuti pelatihan kepemimpinan.",
+    "Semua pegawai yang mendapat promosi adalah pegawai yang rajin.",
+    "Sebagian pegawai yang mendapat promosi adalah pegawai yang rajin.",
+    "Ada pegawai yang rajin tetapi tidak mendapat promosi.",
+    "Tidak ada pegawai yang mendapat promosi kecuali yang rajin."
+   ],
+   "po": [
+    "Tidak pasti — “sebagian” yang ikut pelatihan belum tentu berasal dari pegawai rajin.",
+    "Terlalu luas; promosi bisa diterima pegawai yang tidak rajin.",
+    "Benar — konsekuensi langsung dari premis pertama.",
+    "Bertentangan dengan premis pertama yang menjamin semua pegawai rajin mendapat promosi.",
+    "Sama dengan opsi kedua; promosi tidak terbatas hanya untuk pegawai rajin."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Semua pegawai yang rajin mendapat promosi. Sebagian pegawai yang mendapat promosi mengikuti pelatihan kepemimpinan. Kesimpulan yang PASTI benar adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Logika & Silogisme"
+  },
+  {
+   "b": "Perhatikan posisi titik terhadap garis pembagi segitiga. Pada gambar dasar, titik berada di sisi kanan garis pembagi bila dilihat dari puncak segitiga. Memutar gambar akan memindahkan puncak, garis, dan titik secara bersamaan, sehingga posisi relatif titik terhadap garis tidak pernah berubah. Hanya gambar keempat yang melanggar pola ini: segitiganya menghadap ke atas seperti gambar dasar, tetapi titiknya berada di sisi kiri garis — posisi itu hanya mungkin bila gambar dicerminkan, bukan diputar.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 200 100\" role=\"img\" aria-label=\"Gambar dasar dan hasil putarannya 90 derajat\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"50,15 85,85 15,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"85\" stroke-width=\"3\"/><circle cx=\"35\" cy=\"68\" r=\"5\"/><line x1=\"92\" y1=\"50\" x2=\"108\" y2=\"50\" stroke-width=\"3\"/><polygon points=\"108,44 122,50 108,56\"/><polygon points=\"185,50 115,15 115,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"185\" y1=\"50\" x2=\"115\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"35\" r=\"5\"/></svg>",
+   "gb": "<svg viewBox=\"0 0 200 100\" role=\"img\" aria-label=\"Gambar dasar dan hasil putarannya 90 derajat\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"50,15 85,85 15,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"85\" stroke-width=\"3\"/><circle cx=\"35\" cy=\"68\" r=\"5\"/><line x1=\"92\" y1=\"50\" x2=\"108\" y2=\"50\" stroke-width=\"3\"/><polygon points=\"108,44 122,50 108,56\"/><polygon points=\"185,50 115,15 115,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"185\" y1=\"50\" x2=\"115\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"35\" r=\"5\"/></svg>",
+   "id": "H362",
+   "j": 3,
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Figural",
+   "o": [
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Segitiga menghadap atas, titik di kiri garis pembagi\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"50,15 85,85 15,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"85\" stroke-width=\"3\"/><circle cx=\"35\" cy=\"68\" r=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Segitiga menghadap kanan, titik di atas garis pembagi\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"85,50 15,15 15,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"85\" y1=\"50\" x2=\"15\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Segitiga menghadap bawah, titik di kanan garis pembagi\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"50,85 15,15 85,15\" fill=\"none\" stroke-width=\"3\"/><line x1=\"50\" y1=\"85\" x2=\"50\" y2=\"15\" stroke-width=\"3\"/><circle cx=\"65\" cy=\"32\" r=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Segitiga menghadap atas, titik di kanan garis pembagi\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"50,15 85,85 15,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"85\" stroke-width=\"3\"/><circle cx=\"65\" cy=\"68\" r=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Segitiga menghadap kiri, titik di bawah garis pembagi\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"currentColor\" fill=\"currentColor\"><polygon points=\"15,50 85,15 85,85\" fill=\"none\" stroke-width=\"3\"/><line x1=\"15\" y1=\"50\" x2=\"85\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"65\" r=\"5\"/></svg>"
+   ],
+   "po": [
+    "Gambar dasar; titik berada di sisi kanan garis bila dilihat dari puncak.",
+    "Hasil putaran 90 derajat dari gambar dasar; titik tetap di sisi yang sama terhadap garis.",
+    "Hasil putaran 180 derajat dari gambar dasar; titik tetap di sisi yang sama terhadap garis.",
+    "Benar — segitiga menghadap atas seperti gambar dasar, tetapi titik berpindah sisi; itu hasil pencerminan, bukan putaran.",
+    "Hasil putaran 270 derajat dari gambar dasar; titik tetap di sisi yang sama terhadap garis."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Lima gambar berikut menunjukkan bentuk yang sama yang diputar, kecuali satu gambar. Gambar manakah yang berbeda?",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Figural"
+  },
+  {
+   "b": "Luas seluruh lahan = 120 × 80 = 9.600 meter persegi. Luas balai desa = 20 × 15 = 300 meter persegi. Luas sisa = 9.600 − 300 = 9.300 meter persegi. Kesalahan umum adalah lupa mengurangkan luas balai desa atau menjumlahkannya ke luas lahan.",
+   "d": "Sedang",
+   "id": "H363",
+   "integrasi": "TIU × TWK (luas lahan desa)",
+   "j": 1,
+   "jenisSalah": {
+    "0": "hitung",
+    "2": "konsep",
+    "3": "hitung",
+    "4": "rumus"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Geometri",
+   "o": [
+    "9.000 meter persegi",
+    "9.300 meter persegi",
+    "9.600 meter persegi",
+    "9.900 meter persegi",
+    "10.200 meter persegi"
+   ],
+   "po": [
+    "Itu hasil bila luas balai desa dikurangkan dua kali lipat.",
+    "Benar — 9.600 dikurangi 300 sama dengan 9.300 meter persegi.",
+    "Itu luas seluruh lahan; luas balai desa belum dikurangkan.",
+    "Itu hasil bila luas balai desa justru ditambahkan.",
+    "Tidak diperoleh dari perhitungan luas yang benar."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah desa memiliki lahan berbentuk persegi panjang berukuran 120 meter kali 80 meter. Sebagian lahan seluas 20 meter kali 15 meter dipakai untuk membangun balai desa. Luas sisa lahan desa itu adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Geometri"
+  },
+  {
+   "b": "Pelayanan publik yang baik mengutamakan kelompok rentan tanpa mengorbankan ketertiban umum. Jalur khusus bagi lansia dan penyandang disabilitas adalah wujud pelayanan prima yang diatur dalam standar pelayanan, sedangkan antrean lain tetap berjalan tertib. Melayani tanpa pengecualian mengabaikan kebutuhan khusus, mengusir warga ke luar gedung tidak manusiawi, memotong prosedur verifikasi berisiko cacat layanan, dan menunda pelayanan adalah pengabaian tugas.",
+   "d": "Sedang",
+   "id": "H364",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Pelayanan Publik",
+   "o": [
+    "Melayani warga sesuai urutan kedatangan tanpa pengecualian apa pun.",
+    "Menyediakan jalur khusus bagi lansia dan penyandang disabilitas sambil menjaga antrean lainnya tetap tertib.",
+    "Meminta warga yang mengantre menunggu di luar gedung agar loket tidak penuh.",
+    "Mempercepat layanan dengan memotong sebagian prosedur verifikasi berkas.",
+    "Menunda pelayanan sampai antrean berkurang dengan sendirinya."
+   ],
+   "po": [
+    "Kurang tepat — kelompok rentan berhak mendapat prioritas dalam pelayanan publik.",
+    "Benar — jalur khusus bagi kelompok rentan dengan antrean yang tetap tertib.",
+    "Tidak manusiawi dan mengabaikan kenyamanan warga yang dilayani.",
+    "Memotong prosedur verifikasi dapat menghasilkan layanan yang cacat dan bermasalah.",
+    "Menunda pelayanan adalah bentuk pengabaian tugas dan merugikan warga."
+   ],
+   "s": [
+    3,
+    5,
+    1,
+    2,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Di sebuah kantor pelayanan, antrean warga mengular panjang. Di antara warga yang mengantre terdapat beberapa lansia dan penyandang disabilitas yang tampak kelelahan. Sebagai petugas loket, tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Pelayanan Publik"
+  },
+  {
+   "b": "Jejaring kerja yang baik dibangun melalui komunikasi aktif dan saling menguntungkan. Menghubungi penanggung jawab secara langsung, menegaskan kebutuhan secara tertulis, dan menawarkan timbal balik menunjukkan inisiatif sekaligus menjaga hubungan antarinstansi. Menunggu pasif membuang waktu, mengambil data tanpa izin melanggar etika, melapor tanpa koordinasi merusak jejaring, dan menyusun laporan tidak lengkap mengabaikan kualitas kerja.",
+   "d": "Sedang",
+   "id": "H365",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Menunggu saja tanpa tindak lanjut apa pun sampai data itu datang sendiri.",
+    "Menghubungi penanggung jawab di instansi terkait, menyampaikan kebutuhan secara tertulis, dan menawarkan bantuan data balasan.",
+    "Mengambil data itu sendiri dari sistem instansi lain tanpa izin.",
+    "Melaporkan instansi itu kepada atasan tanpa pernah mencoba berkoordinasi langsung.",
+    "Menyusun laporan tanpa data itu dan membiarkan laporannya tidak lengkap."
+   ],
+   "po": [
+    "Menunggu pasif membuang waktu dan mengancam tenggat laporan.",
+    "Benar — komunikasi langsung, tertulis, dan timbal balik menjaga jejaring sekaligus menyelesaikan tugas.",
+    "Mengambil data tanpa izin melanggar etika dan aturan pengelolaan data.",
+    "Melapor tanpa mencoba koordinasi dulu merusak hubungan antarinstansi.",
+    "Laporan yang tidak lengkap mengabaikan kualitas dan tanggung jawab kerja."
+   ],
+   "s": [
+    2,
+    5,
+    1,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda ditugasi menyusun laporan yang membutuhkan data dari instansi lain. Setelah dua kali bersurat, data yang diminta belum juga dikirim dan tenggat laporan semakin dekat. Sikap yang paling tepat adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Jejaring Kerja"
+  },
+  {
+   "b": "Keberagaman budaya adalah kekayaan bangsa yang harus dihormati. Sikap yang tepat adalah menghormati adat rekan kerja, mau mempelajari kebiasaannya, dan bekerja sama secara setara tanpa memandang rendah perbedaan. Memaksa orang lain meninggalkan adatnya, menjauhi, menertawakan, atau merendahkan budayanya adalah sikap yang bertentangan dengan nilai sosial budaya dan Bhinneka Tunggal Ika.",
+   "d": "Mudah",
+   "id": "H366",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Sosial Budaya",
+   "o": [
+    "Menghormati adatnya, mempelajari kebiasaannya, dan bekerja sama secara setara.",
+    "Memintanya segera meninggalkan adatnya agar sama dengan kebiasaan kantor.",
+    "Menjauhinya karena perbedaan adat akan menyulitkan kerja sama.",
+    "Menertawakan kebiasaannya di depan rekan-rekan lain.",
+    "Menganggap adat daerahnya lebih rendah daripada adat daerah Anda."
+   ],
+   "po": [
+    "Benar — menghormati perbedaan dan bekerja sama secara setara adalah sikap sosial budaya yang baik.",
+    "Memaksa orang lain meninggalkan adatnya adalah bentuk intoleransi.",
+    "Menjauhi rekan karena perbedaan budaya merusak kerja sama tim.",
+    "Menertawakan kebiasaan orang lain adalah sikap tidak sopan dan merendahkan.",
+    "Menganggap budaya sendiri lebih tinggi adalah sikap yang bertentangan dengan persatuan."
+   ],
+   "s": [
+    5,
+    2,
+    1,
+    1,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Rekan kerja baru Anda berasal dari daerah dengan adat istiadat yang berbeda dari daerah Anda, termasuk cara menyapa dan berpakaian. Sikap yang paling tepat dalam bekerja sama dengannya adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Pesan yang mendesak dengan ancaman pemblokiran adalah ciri umum penipuan daring atau phishing. Tindakan yang tepat adalah tidak mengeklik tautan, memverifikasi melalui kanal resmi instansi, dan melaporkannya agar dapat ditindaklanjuti. Mengeklik tautan berisiko membocorkan data, meneruskan pesan justru menyebarkan tautan berbahaya, mengabaikan tanpa laporan membiarkan ancaman berlanjut, dan membalas pesan mengonfirmasi nomor Anda aktif kepada penipu.",
+   "d": "Sedang",
+   "id": "H367",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Segera mengeklik tautan itu dan mengisi data agar akun tidak diblokir.",
+    "Tidak mengeklik tautan, memeriksa kebenarannya melalui kanal resmi instansi, dan melaporkan pesan itu.",
+    "Meneruskan pesan itu ke seluruh grup kerja agar rekan lain waspada.",
+    "Mengabaikan pesan itu tanpa melaporkannya kepada siapa pun.",
+    "Membalas pesan itu untuk menanyakan keasliannya kepada pengirim."
+   ],
+   "po": [
+    "Mengeklik tautan dari pesan mencurigakan berisiko membocorkan data pribadi.",
+    "Benar — verifikasi melalui kanal resmi dan laporkan pesan mencurigakan itu.",
+    "Meneruskan pesan justru menyebarkan tautan berbahaya kepada rekan lain.",
+    "Mengabaikan tanpa melapor membiarkan penipuan itu mengancam rekan lain.",
+    "Membalas pesan mengonfirmasi kepada penipu bahwa nomor Anda aktif."
+   ],
+   "s": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda menerima pesan singkat yang mengaku dari instansi Anda dan meminta Anda mengeklik tautan untuk memperbarui data kepegawaian, dengan ancaman akun akan diblokir bila tidak segera dilakukan. Sikap yang paling tepat adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Teknologi Informasi & Komunikasi"
+  },
+  {
+   "b": "Profesionalisme berarti jujur tentang kendala, bertanggung jawab atas mutu, dan aktif mencari solusi. Melaporkan kondisi sebenarnya kepada atasan disertai rencana pembagian ulang tugas menunjukkan transparansi dan kepemimpinan, bukan kelemahan. Memaksakan lembur tanpa henti mengorbankan kesehatan tim, menyembunyikan masalah merusak kepercayaan, membebankan satu orang tidak adil, dan menunda tanpa kabar adalah pengabaian tanggung jawab.",
+   "d": "Sulit",
+   "id": "H368",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Profesionalisme",
+   "o": [
+    "Memaksakan seluruh anggota tim lembur tanpa henti sampai laporan selesai.",
+    "Menyembunyikan keterlambatan dari atasan dan mengirim laporan apa adanya.",
+    "Melaporkan kondisi sebenarnya kepada atasan, mengusulkan pembagian ulang tugas dengan prioritas yang jelas, dan menjaga mutu laporan.",
+    "Menyerahkan seluruh pekerjaan kepada anggota tim yang paling senior.",
+    "Menunda laporan tanpa memberi kabar apa pun kepada atasan."
+   ],
+   "po": [
+    "Memaksakan lembur tanpa henti mengorbankan kesehatan dan mutu kerja tim.",
+    "Menyembunyikan masalah dari atasan merusak kepercayaan dan menunda solusi.",
+    "Benar — transparan tentang kendala, mengusulkan rencana, dan menjaga mutu adalah sikap profesional.",
+    "Membebankan seluruh pekerjaan kepada satu orang adalah pembagian tugas yang tidak adil.",
+    "Menunda tanpa kabar adalah bentuk pengabaian tanggung jawab kepada atasan."
+   ],
+   "s": [
+    3,
+    1,
+    5,
+    2,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda memimpin tim yang harus menyelesaikan laporan penting dalam dua hari. Seorang anggota tim mendadak sakit, data yang dibutuhkan belum lengkap, dan atasan meminta hasil tetap tepat waktu. Keputusan yang paling profesional adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Profesionalisme"
+  },
+  {
+   "b": "Pemberian dari vendor dalam proses pengadaan adalah gratifikasi yang dilarang, berapa pun jumlahnya, karena memengaruhi objektivitas keputusan. Sikap yang tepat adalah menolak dengan tegas dan melaporkannya melalui saluran pengaduan resmi agar praktik itu dapat ditindaklanjuti. Menerima dengan alasan apa pun tetap melanggar aturan, menolak diam-diam membiarkan praktik itu berlanjut, dan meminta bagian adalah keterlibatan langsung dalam korupsi.",
+   "d": "Sulit",
+   "id": "H369",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Anti Korupsi",
+   "o": [
+    "Menerimanya karena jumlahnya kecil dan tidak merugikan anggaran.",
+    "Menerimanya tetapi tetap memilih vendor terbaik agar tidak ada yang dirugikan.",
+    "Menolak pemberian itu dan melaporkannya melalui saluran pengaduan resmi.",
+    "Menolaknya secara diam-diam tanpa melapor agar rekan tidak tersinggung.",
+    "Meminta rekan itu membagi uangnya agar Anda ikut diuntungkan."
+   ],
+   "po": [
+    "Jumlah kecil bukan alasan; gratifikasi tetap dilarang karena memengaruhi objektivitas.",
+    "Menerima pemberian dari vendor tetap melanggar aturan pengadaan, apa pun pilihan akhirnya.",
+    "Benar — menolak dan melaporkan melalui saluran resmi adalah sikap antikorupsi yang utuh.",
+    "Menolak diam-diam membiarkan praktik gratifikasi terus terjadi pada orang lain.",
+    "Meminta bagian berarti ikut terlibat langsung dalam praktik korupsi."
+   ],
+   "s": [
+    1,
+    2,
+    5,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang rekan kerja menawarkan Anda “uang terima kasih” dari vendor agar proses pengadaan di unit Anda dipercepat dan vendor itu yang dipilih, padahal penawarannya bukan yang terbaik. Sikap yang paling tepat adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Anti Korupsi"
+  },
+  {
+   "b": "Sikap profesional adalah bertanggung jawab atas kesalahan sendiri: mengakui, memperbaiki, dan memberitahukan pihak yang terdampak agar tidak dirugikan. Membiarkan kesalahan, menyalahkan orang lain, menunggu komplain, atau memperbaiki secara diam-diam menunjukkan sikap yang tidak bertanggung jawab dan dapat merugikan warga yang dilayani.",
+   "d": "Mudah",
+   "id": "H370",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Profesionalisme",
+   "o": [
+    "Segera mengakui kesalahan, memperbaiki dokumen itu, dan memberitahukan warga yang bersangkutan.",
+    "Membiarkannya karena kesalahan ketik dianggap hal kecil.",
+    "Menyalahkan rekan kerja yang memeriksa dokumen itu.",
+    "Menunggu sampai warga yang bersangkutan komplain terlebih dahulu.",
+    "Mengganti dokumen secara diam-diam tanpa memberi tahu siapa pun."
+   ],
+   "po": [
+    "Benar — mengakui, memperbaiki, dan memberitahu pihak terdampak adalah sikap bertanggung jawab.",
+    "Kesalahan pada nama dalam dokumen resmi dapat merugikan warga dan tidak boleh dibiarkan.",
+    "Menyalahkan rekan kerja adalah sikap yang tidak profesional.",
+    "Menunggu komplain berarti membiarkan warga dirugikan terlebih dahulu.",
+    "Memperbaiki diam-diam tanpa pemberitahuan mengabaikan hak warga untuk tahu."
+   ],
+   "s": [
+    5,
+    2,
+    1,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda menyadari ada kesalahan ketik pada nama warga dalam dokumen layanan yang sudah Anda serahkan. Sikap yang paling profesional adalah …",
+   "tgl": "2026-11-25",
+   "turunan": "Orisinal — Profesionalisme"
   }
  ],
  "otomatis": {
