@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-11-29",
+ "diperbarui": "2026-11-30",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -144,6 +144,13 @@
   },
   {
    "tanggal": "2026-11-29",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2026-11-30",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -14846,6 +14853,621 @@
    "tgl": "2026-11-29",
    "turunan": "Orisinal — Pelayanan Publik",
    "waktu": 75
+  },
+  {
+   "b": "Kalimat yang benar tidak mengandung kata penghubung yang berlebihan. Frasa 'dan juga' bersifat mubazir karena kata 'dan' saja sudah cukup; 'berdasarkan' dan 'dalam rangka' tidak boleh diikuti 'maka' karena keduanya sudah berfungsi sebagai pengantar; koma sebelum 'dan' yang menghubungkan dua predikat dengan subjek yang sama juga tidak diperlukan. Kalimat pada opsi terakhir bersih dari keempat kesalahan tersebut sehingga paling sesuai kaidah baku.",
+   "d": "Sedang",
+   "id": "H451",
+   "j": 4,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Bahasa Indonesia",
+   "o": [
+    "Rapat itu dihadiri oleh seluruh pegawai, kepala bagian, dan juga staf administrasi.",
+    "Berdasarkan hasil evaluasi yang telah dilakukan oleh tim, maka program pelatihan akan dilanjutkan tahun depan.",
+    "Dalam rangka meningkatkan kualitas pelayanan, maka setiap unit kerja wajib menyusun laporan bulanan.",
+    "Surat edaran tersebut ditandatangani oleh Kepala Dinas, dan disebarluaskan ke seluruh unit kerja di lingkungan instansi.",
+    "Tim penilai memeriksa seluruh berkas peserta sebelum mengumumkan hasil seleksi pada akhir bulan ini."
+   ],
+   "po": [
+    "'Dan juga' mubazir karena 'dan' saja sudah cukup untuk menghubungkan unsur setara.",
+    "'Berdasarkan' tidak boleh diikuti 'maka' karena keduanya sama-sama berfungsi sebagai pengantar.",
+    "'Dalam rangka' juga tidak boleh diikuti 'maka' dengan alasan yang sama.",
+    "Koma sebelum 'dan' tidak diperlukan bila 'dan' menghubungkan dua predikat dengan subjek yang sama.",
+    "Kalimat ini bersih dari kata penghubung berlebihan dan tanda baca yang salah."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Manakah kalimat berikut yang penulisannya paling sesuai dengan kaidah bahasa Indonesia baku?",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Bahasa Indonesia"
+  },
+  {
+   "b": "Menurut Kamus Besar Bahasa Indonesia, bentuk baku untuk pemeriksa keuangan adalah 'auditor'. Bentuk lain pada pilihan jawaban tidak tercatat sebagai kata baku.",
+   "d": "Mudah",
+   "id": "H452",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "Bahasa Indonesia",
+   "o": [
+    "Auditor",
+    "Auditur",
+    "Auditer",
+    "Oditor",
+    "Auditir"
+   ],
+   "po": [
+    "Bentuk baku menurut Kamus Besar Bahasa Indonesia.",
+    "Bentuk ini tidak baku.",
+    "Bentuk ini tidak baku.",
+    "Bentuk ini tidak baku.",
+    "Bentuk ini tidak baku."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Dalam surat dinas, kata yang baku untuk menyebut orang yang diberi tugas memeriksa keuangan instansi adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Bahasa Indonesia"
+  },
+  {
+   "b": "Integritas berarti berani berkata benar dan bertindak benar meskipun ada tekanan dari atasan. Menutup-nutupi selisih kas, menerima imbalan, atau memindahkan pos anggaran semuanya melanggar kejujuran pengelolaan keuangan negara. Menunggu pun berarti membiarkan pelanggaran berlanjut. Jalan yang benar adalah melaporkan selisih itu melalui jalur pengaduan internal sesuai prosedur, agar dapat ditindaklanjuti secara resmi dan terdokumentasi.",
+   "d": "Sulit",
+   "id": "H453",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Integritas",
+   "o": [
+    "Menuruti permintaan atasan sambil mencatat selisih itu secara pribadi agar ada bukti.",
+    "Melaporkan selisih tersebut melalui jalur pengaduan internal sesuai prosedur yang berlaku.",
+    "Menunggu sampai bulan depan dan menegur atasan bila janji perbaikan tidak ditepati.",
+    "Menerima uang transport itu tetapi tetap merahasiakan selisih kas dari pihak lain.",
+    "Memindahkan selisih itu ke pos anggaran lain agar laporan keuangan terlihat seimbang."
+   ],
+   "po": [
+    "Menuruti atasan berarti ikut menutupi kesalahan pengelolaan kas.",
+    "Melapor melalui jalur resmi adalah wujud keberanian dan kejujuran.",
+    "Menunggu berarti membiarkan pelanggaran berlanjut tanpa kepastian.",
+    "Menerima imbalan adalah gratifikasi yang dilarang.",
+    "Memindahkan pos anggaran adalah manipulasi laporan keuangan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Andi, seorang bendahara, menemukan selisih kas sebesar dua juta rupiah yang ternyata berasal dari kesalahan pencatatan atasannya. Atasan memintanya menutup-nutupi selisih itu dengan alasan akan diperbaiki bulan depan, dan menjanjikan tambahan uang transport. Tindakan Andi yang paling mencerminkan integritas adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Integritas"
+  },
+  {
+   "b": "Hubungan keluarga dengan peserta tender menimbulkan konflik kepentingan yang wajib dihindari. Tetap menjadi panitia sambil tidak menilai saja belum cukup, karena pegawai itu masih memiliki akses terhadap informasi tender. Sikap yang benar adalah mengundurkan diri dari panitia dan melaporkan potensi konflik kepentingan kepada atasan, agar proses tender berjalan adil dan dapat dipertanggungjawabkan.",
+   "d": "Sedang",
+   "id": "H454",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Integritas",
+   "o": [
+    "Memenangkan perusahaan saudaranya karena syarat administratifnya sudah terpenuhi.",
+    "Mengundurkan diri dari panitia pengadaan dan melaporkan potensi konflik kepentingan kepada atasan.",
+    "Tetap menjadi panitia tetapi tidak ikut memberikan penilaian pada tender tersebut.",
+    "Meminta saudaranya menaikkan harga agar terlihat wajar di mata panitia lain.",
+    "Menyarankan perusahaan lain menaikkan harga penawarannya agar perusahaan saudaranya menang."
+   ],
+   "po": [
+    "Memenangkan perusahaan keluarga melanggar prinsip keadilan dalam pengadaan.",
+    "Mengundurkan diri dan melapor adalah langkah paling bersih dari konflik kepentingan.",
+    "Tetap di panitia masih memberi akses terhadap informasi tender.",
+    "Menaikkan harga adalah manipulasi proses tender.",
+    "Menyuruh pesaing menaikkan harga adalah persekongkolan yang dilarang."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang pegawai bagian pengadaan diminta keluarganya untuk memenangkan perusahaan milik saudaranya dalam tender pengadaan barang. Perusahaan itu sebenarnya memenuhi syarat administratif, tetapi harganya bukan yang termurah. Sikap yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Integritas"
+  },
+  {
+   "b": "Musyawarah untuk mencapai mufakat dan mendengarkan pendapat seluruh warga, termasuk warga pendatang, merupakan wujud sila keempat Pancasila, yaitu kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan atau perwakilan. Keputusan tidak diambil sepihak, melainkan melalui pertimbangan bersama demi kepentingan seluruh warga.",
+   "d": "Sedang",
+   "id": "H455",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pancasila",
+   "o": [
+    "Ketuhanan Yang Maha Esa",
+    "Kemanusiaan yang adil dan beradab",
+    "Persatuan Indonesia",
+    "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+    "Keadilan sosial bagi seluruh rakyat Indonesia"
+   ],
+   "po": [
+    "Sila pertama berkaitan dengan keyakinan terhadap Tuhan Yang Maha Esa.",
+    "Sila kedua berkaitan dengan perlakuan adil dan beradab terhadap sesama manusia.",
+    "Sila ketiga berkaitan dengan menjaga persatuan bangsa.",
+    "Musyawarah dan mufakat adalah inti sila keempat.",
+    "Sila kelima berkaitan dengan pemerataan kesejahteraan dan keadilan bagi semua."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Warga sebuah desa bermusyawarah menentukan pembagian tugas jaga malam. Keputusan diambil bersama setelah mendengar pendapat semua warga, termasuk warga pendatang yang baru pindah ke desa itu. Nilai Pancasila yang paling menonjol dalam peristiwa tersebut adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Pancasila"
+  },
+  {
+   "b": "Pasal 1 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyatakan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Pasal 1 ayat (3) mengatur tentang negara hukum, sedangkan pasal lain pada pilihan jawaban mengatur hal yang berbeda.",
+   "d": "Mudah",
+   "id": "H456",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "UUD 1945",
+   "o": [
+    "Pasal 1 ayat (2)",
+    "Pasal 1 ayat (3)",
+    "Pasal 2 ayat (1)",
+    "Pasal 27 ayat (1)",
+    "Pasal 28 ayat (1)"
+   ],
+   "po": [
+    "Pasal ini mengatur kedaulatan rakyat.",
+    "Pasal ini mengatur bahwa Indonesia adalah negara hukum.",
+    "Pasal ini mengatur susunan Majelis Permusyawaratan Rakyat.",
+    "Pasal ini mengatur persamaan kedudukan warga negara di dalam hukum.",
+    "Pasal ini mengatur kemerdekaan berserikat dan berkumpul."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan tersebut tercantum dalam Pasal …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — UUD 1945"
+  },
+  {
+   "b": "Pelukis bekerja dengan kanvas sebagai media karyanya, sebagaimana penulis bekerja dengan kertas sebagai media tulisannya. Pilihan lain menunjukkan hubungan pelaku dengan tempat ia bekerja — restoran, sekolah, panggung, dan sawah — bukan media yang diolah menjadi karya. Karena itu hubungan yang sepadan adalah penulis dengan kertas.",
+   "d": "Sedang",
+   "id": "H457",
+   "j": 0,
+   "jenisSalah": {
+    "1": "logika",
+    "2": "logika",
+    "3": "logika",
+    "4": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Verbal: Analogi",
+   "o": [
+    "PENULIS : KERTAS",
+    "KOKI : RESTORAN",
+    "GURU : SEKOLAH",
+    "PENYANYI : PANGGUNG",
+    "PETANI : SAWAH"
+   ],
+   "po": [
+    "Media yang diolah pelukis dan penulis sama-sama berupa bahan karya.",
+    "Restoran adalah tempat kerja koki, bukan media yang diolah menjadi karya.",
+    "Sekolah adalah tempat kerja guru, bukan media karyanya.",
+    "Panggung adalah tempat penyanyi tampil, bukan media karyanya.",
+    "Sawah adalah tempat petani bekerja, bukan media yang diolah menjadi karya."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "PELUKIS : KANVAS = …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Verbal: Analogi"
+  },
+  {
+   "b": "Obat menyembuhkan penyakit, sebagaimana makanan menghilangkan rasa lapar. Keduanya memenuhi kebutuhan tubuh yang sedang bermasalah. Pilihan lain menyatakan hubungan sebab dan sifat, misalnya api yang menimbulkan panas, bukan hubungan pemenuhan suatu kebutuhan.",
+   "d": "Mudah",
+   "id": "H458",
+   "j": 0,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Analogi",
+   "o": [
+    "MAKANAN : LAPAR",
+    "API : PANAS",
+    "ES : DINGIN",
+    "LAMPU : TERANG",
+    "HUJAN : BASAH"
+   ],
+   "po": [
+    "Obat dan makanan sama-sama memenuhi kebutuhan tubuh.",
+    "Api menimbulkan panas, bukan memenuhi kebutuhan.",
+    "Es bersifat dingin, bukan memenuhi kebutuhan.",
+    "Lampu menimbulkan terang, bukan memenuhi kebutuhan.",
+    "Hujan menyebabkan basah, bukan memenuhi kebutuhan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Lengkapi analogi berikut ini dengan memilih pasangan kata yang memiliki hubungan yang sama dengan pasangan pertama. OBAT : SAKIT = …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Verbal: Analogi"
+  },
+  {
+   "b": "Luas persegi panjang adalah 40 × 30 = 1.200 meter persegi. Jari-jari taman adalah setengah dari 14 meter, yaitu 7 meter, sehingga luas lingkaran adalah dua puluh dua per tujuh × 7 × 7 = 154 meter persegi. Sisa lahan untuk lapangan adalah 1.200 − 154 = 1.046 meter persegi.",
+   "d": "Sedang",
+   "id": "H459",
+   "integrasi": "TIU × TWK (pengadaan lahan desa)",
+   "j": 0,
+   "jenisSalah": {
+    "1": "hitung",
+    "2": "konsep",
+    "3": "logika",
+    "4": "satuan"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Geometri",
+   "o": [
+    "1.046 meter persegi",
+    "1.054 meter persegi",
+    "1.200 meter persegi",
+    "1.354 meter persegi",
+    "1.046 meter"
+   ],
+   "po": [
+    "Selisih luas persegi panjang dan luas lingkaran yang benar.",
+    "Hasil hitung luas lingkaran yang keliru sehingga sisanya meleset.",
+    "Luas seluruh tanah tanpa mengurangi luas taman lingkaran.",
+    "Menjumlahkan luas taman dengan luas tanah, bukan mengurangkannya.",
+    "Angka benar tetapi satuan luasnya hilang."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah bidang tanah berbentuk persegi panjang berukuran panjang 40 meter dan lebar 30 meter akan dijadikan lapangan desa. Di tengah bidang itu dibangun sebuah taman berbentuk lingkaran dengan diameter 14 meter. Jika nilai π diambil dua puluh dua per tujuh, luas tanah yang tersisa untuk lapangan adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Geometri"
+  },
+  {
+   "b": "Keliling persegi adalah empat kali panjang sisinya, yaitu 4 × 12 = 48 meter. Pilihan lain berasal dari kesalahan rumus atau tertukar dengan luas persegi.",
+   "d": "Mudah",
+   "id": "H460",
+   "j": 0,
+   "jenisSalah": {
+    "1": "rumus",
+    "2": "rumus",
+    "3": "konsep",
+    "4": "hitung"
+   },
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Geometri",
+   "o": [
+    "48 meter",
+    "24 meter",
+    "36 meter",
+    "144 meter",
+    "60 meter"
+   ],
+   "po": [
+    "Empat kali panjang sisi adalah rumus keliling persegi.",
+    "Hanya dua kali panjang sisi, bukan empat kali.",
+    "Hanya tiga kali panjang sisi, bukan empat kali.",
+    "Itu adalah luas persegi, bukan kelilingnya.",
+    "Lima kali panjang sisi tidak sesuai jumlah sisi persegi."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah taman berbentuk persegi mempunyai sisi 12 meter. Keliling taman tersebut adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Geometri"
+  },
+  {
+   "b": "Kata 'tangguh' berarti kuat dan tidak mudah menyerah, sehingga kata yang maknanya paling dekat adalah 'kuat'. Kata 'lemah' justru berlawanan maknanya, sedangkan lambat, rajin, dan pintar memiliki makna yang berbeda.",
+   "d": "Mudah",
+   "id": "H461",
+   "j": 0,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Sinonim & Antonim",
+   "o": [
+    "KUAT",
+    "LEMAH",
+    "LAMBAT",
+    "RAJIN",
+    "PINTAR"
+   ],
+   "po": [
+    "Makna yang paling dekat dengan tangguh.",
+    "Berlawanan makna dengan tangguh.",
+    "Berhubungan dengan kecepatan, bukan kekuatan.",
+    "Berhubungan dengan ketekunan, bukan kekuatan.",
+    "Berhubungan dengan kecerdasan, bukan kekuatan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Kata yang memiliki makna paling dekat dengan 'TANGGUH' adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim"
+  },
+  {
+   "b": "Premis kedua hanya menyatakan sebagian kendaraan yang dilaporkan langsung diperbaiki di bengkel resmi, sehingga kendaraan Pak Rudi bisa termasuk dalam sebagian itu atau tidak. Karena itu satu-satunya kesimpulan yang pasti benar adalah kemungkinan, bukan kepastian. Menyimpulkan pasti diperbaiki atau pasti tidak diperbaiki sama-sama melampaui isi premis.",
+   "d": "Sedang",
+   "id": "H462",
+   "j": 2,
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "3": "logika",
+    "4": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Logika & Silogisme",
+   "o": [
+    "Kendaraan Pak Rudi pasti diperbaiki di bengkel resmi.",
+    "Kendaraan Pak Rudi pasti tidak diperbaiki di bengkel resmi.",
+    "Kendaraan Pak Rudi mungkin diperbaiki di bengkel resmi.",
+    "Semua kendaraan dinas yang rusak diperbaiki di bengkel resmi.",
+    "Kendaraan Pak Rudi tidak perlu dilaporkan ke bagian umum."
+   ],
+   "po": [
+    "Kata 'sebagian' tidak menjamin kepastian bagi satu kendaraan tertentu.",
+    "Tidak ada premis yang menyatakan kendaraan Pak Rudi dikecualikan.",
+    "Kemungkinan adalah satu-satunya kesimpulan yang aman dari kata 'sebagian'.",
+    "Premis hanya menyebut sebagian, bukan semua kendaraan yang rusak.",
+    "Kendaraan Pak Rudi sudah dilaporkan, sesuai kewajiban pada premis pertama."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Semua kendaraan dinas yang rusak harus dilaporkan ke bagian umum. Sebagian kendaraan dinas yang dilaporkan ke bagian umum langsung diperbaiki di bengkel resmi. Kendaraan dinas milik Pak Rudi rusak dan sudah dilaporkan ke bagian umum. Kesimpulan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Logika & Silogisme"
+  },
+  {
+   "b": "Titik bergerak searah jarum jam satu posisi setiap langkah: atas, kanan, bawah, sehingga langkah berikutnya adalah kiri. Opsi terakhir menunjukkan titik di posisi kiri, sedangkan opsi lain menunjukkan posisi yang sudah dilewati atau posisi tengah yang tidak mengikuti pola.",
+   "d": "Sedang",
+   "id": "H463",
+   "j": 4,
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Figural",
+   "o": [
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Lingkaran dengan titik di posisi atas\"><circle cx=\"30\" cy=\"30\" r=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"8\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Lingkaran dengan titik di posisi kanan\"><circle cx=\"30\" cy=\"30\" r=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"30\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Lingkaran dengan titik di posisi bawah\"><circle cx=\"30\" cy=\"30\" r=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"52\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Lingkaran dengan titik di tengah\"><circle cx=\"30\" cy=\"30\" r=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"30\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Lingkaran dengan titik di posisi kiri\"><circle cx=\"30\" cy=\"30\" r=\"25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"8\" cy=\"30\" r=\"5\" fill=\"currentColor\"/></svg>"
+   ],
+   "po": [
+    "Posisi awal pola, bukan langkah berikutnya.",
+    "Posisi kedua pola, bukan langkah berikutnya.",
+    "Posisi ketiga pola, bukan langkah berikutnya.",
+    "Titik di tengah tidak mengikuti pola perpindahan posisi.",
+    "Satu langkah searah jarum jam dari bawah adalah kiri."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Perhatikan pola berikut. Sebuah titik kecil di dalam lingkaran besar berpindah searah jarum jam dari posisi atas, ke posisi kanan, lalu ke posisi bawah. Posisi titik pada gambar berikutnya adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Figural"
+  },
+  {
+   "b": "Meninggalkan komputer tanpa mengunci layar membuka peluang orang lain melihat atau mengubah data rahasia pegawai. Mengunci layar adalah kebiasaan keamanan dasar yang cepat dan efektif, sedangkan mematikan komputer setiap kali meninggalkan meja justru tidak efisien. Menitipkan pengawasan kepada rekan tetap berisiko karena rekan itu pun sibuk dengan pekerjaannya sendiri.",
+   "d": "Sedang",
+   "id": "H464",
+   "integrasi": "TKP × TWK (perlindungan data warga)",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Meninggalkan komputer begitu saja karena hanya sebentar.",
+    "Mengunci layar komputer sebelum meninggalkan meja.",
+    "Meminta rekan di sebelah meja untuk mengawasi layarmu.",
+    "Mematikan komputer agar data tidak terlihat.",
+    "Menutup jendela data tetapi membiarkan komputer tetap menyala tanpa kunci."
+   ],
+   "po": [
+    "Meninggalkan layar terbuka membahayakan data rahasia pegawai.",
+    "Mengunci layar adalah kebiasaan keamanan dasar yang paling tepat.",
+    "Menitipkan pengawasan kepada rekan tetap berisiko.",
+    "Mematikan komputer setiap kali pergi tidak efisien.",
+    "Menutup jendela tanpa mengunci layar belum cukup aman."
+   ],
+   "s": [
+    1,
+    5,
+    3,
+    4,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Saat bekerja di komputer bersama, kamu hendak meninggalkan mejamu sebentar untuk menghadiri rapat. Layar komputer masih menampilkan data pegawai yang bersifat rahasia. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Teknologi Informasi & Komunikasi"
+  },
+  {
+   "b": "Kata sandi bersifat pribadi dan tidak boleh dibagikan kepada siapa pun, termasuk rekan satu tim. Bantuan yang benar adalah membantu rekan melalui akunnya sendiri atau jalur resmi, bukan dengan meminjamkan akses yang dapat disalahgunakan dan sulit dilacak.",
+   "d": "Mudah",
+   "id": "H465",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Menolak memberikan kata sandi dan membantunya melalui akunnya sendiri.",
+    "Memberikan kata sandi karena ia rekan satu tim.",
+    "Memberikan kata sandi lalu segera menggantinya setelah ia selesai.",
+    "Menolak tetapi tidak menjelaskan alasannya.",
+    "Mengabaikan permintaannya tanpa respons."
+   ],
+   "po": [
+    "Menolak berbagi kata sandi sambil tetap membantu adalah sikap paling tepat.",
+    "Rekan satu tim pun tidak berhak memakai kata sandimu.",
+    "Mengubah kata sandi sesudahnya tidak menghapus risiko penyalahgunaan.",
+    "Menolak tanpa penjelasan kurang membantu rekan memahami aturannya.",
+    "Mengabaikan permintaan tanpa respons kurang sopan dan tidak solutif."
+   ],
+   "s": [
+    5,
+    1,
+    2,
+    4,
+    3
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang rekan meminta kata sandi akun sistem kepegawaianmu dengan alasan ia sedang terburu-buru menyelesaikan laporan. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Teknologi Informasi & Komunikasi"
+  },
+  {
+   "b": "Menghormati dan mendukung perayaan hari besar rekan yang berbeda agama merupakan wujud toleransi dan mempererat kebersamaan di lingkungan kerja yang beragam. Sikap acuh atau menolak justru merusak kerukunan, sedangkan mengganti acara dengan kegiatan tanpa unsur keagamaan mengurangi makna penghormatan terhadap keyakinan rekan tersebut.",
+   "d": "Sedang",
+   "id": "H466",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Sosial Budaya",
+   "o": [
+    "Mendukung kegiatan itu dan ikut berpartisipasi dengan menghormati tata caranya.",
+    "Menolak karena acara keagamaan sebaiknya tidak dibawa ke lingkungan kerja.",
+    "Membiarkan saja tanpa ikut terlibat.",
+    "Mengusulkan acara diganti dengan makan bersama tanpa unsur keagamaan.",
+    "Menghadiri acara itu tetapi mengkritik tata caranya di depan peserta."
+   ],
+   "po": [
+    "Mendukung dengan hormat adalah wujud toleransi yang paling baik.",
+    "Menolak acara keagamaan rekan menunjukkan sikap tidak toleran.",
+    "Bersikap acuh tidak mempererat kebersamaan di tempat kerja.",
+    "Menghilangkan unsur keagamaan mengurangi makna penghormatan.",
+    "Mengkritik tata cara di depan peserta menyinggung perasaan rekan."
+   ],
+   "s": [
+    5,
+    1,
+    3,
+    4,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Di unit kerjamu terdapat pegawai dari berbagai suku dan agama. Menjelang hari besar keagamaan salah satu pegawai, beberapa rekan mengusulkan mengadakan syukuran bersama dengan menghormati tata cara agama pegawai tersebut. Sikapmu yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Perbedaan logat adalah kekayaan budaya yang harus dihormati. Pelayanan yang baik berarti mendengarkan dengan sabar dan membantu warga sampai urusannya selesai, bukan menertawakan atau memaksanya menyesuaikan diri dengan logat petugas.",
+   "d": "Mudah",
+   "id": "H467",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Sosial Budaya",
+   "o": [
+    "Mendengarkan dengan sabar dan membantunya sampai urusannya selesai.",
+    "Memintanya berbicara dengan logat yang sama denganmu.",
+    "Menertawakannya karena logatnya terdengar lucu.",
+    "Melayaninya dengan singkat agar cepat selesai.",
+    "Meminta rekan lain yang berasal dari daerah yang sama untuk melayaninya."
+   ],
+   "po": [
+    "Mendengarkan dengan sabar adalah pelayanan yang menghormati keberagaman.",
+    "Memaksa warga mengubah logatnya adalah sikap tidak menghormati.",
+    "Menertawakan logat warga sangat tidak sopan dan menyinggung.",
+    "Melayani dengan singkat terkesan tidak peduli terhadap kebutuhan warga.",
+    "Mengalihkan ke rekan lain masih membantu, tetapi kurang mandiri."
+   ],
+   "s": [
+    5,
+    2,
+    1,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang warga dari daerah lain berbicara dengan logat yang kental saat mengurus layanan di loketmu. Sikap yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Membangun jejaring kerja yang baik berarti berkomunikasi dengan sopan, memahami kesibukan rekan, dan menawarkan solusi bersama. Mengadu ke atasan atau menyalahkan unit lain justru merusak hubungan kerja antarunit, sedangkan menunggu secara pasif hanya membuang waktu.",
+   "d": "Sedang",
+   "id": "H468",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Menghubungi pegawai itu dengan sopan, menjelaskan tenggat laporan, dan menawarkan bantuan.",
+    "Melaporkan pegawai itu ke atasannya karena dianggap tidak kooperatif.",
+    "Menunggu saja sampai pegawai itu membalas pesanmu.",
+    "Menyelesaikan laporan tanpa data itu dan menyalahkan unit lain bila laporan ditolak.",
+    "Meminta data itu melalui rekan lain di unit tersebut tanpa sepengetahuan pegawai itu."
+   ],
+   "po": [
+    "Komunikasi sopan dengan penjelasan tenggat adalah cara paling efektif.",
+    "Mengadu ke atasan tanpa upaya lanjutan merusak hubungan kerja.",
+    "Menunggu secara pasif membuang waktu dan berisiko melewati tenggat.",
+    "Menyalahkan unit lain adalah sikap tidak profesional.",
+    "Meminta data lewat jalur belakang kurang transparan."
+   ],
+   "s": [
+    5,
+    2,
+    3,
+    1,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Kamu membutuhkan data dari unit lain untuk menyelesaikan laporan, tetapi pegawai unit tersebut sedang sibuk dan belum membalas pesanmu selama dua hari. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Jejaring Kerja"
+  },
+  {
+   "b": "Tawaran hadiah dari peserta lelang adalah bentuk gratifikasi yang bertujuan memengaruhi keputusan panitia. Menolak saja tidak cukup; laporan kepada atasan dan unit pengawasan diperlukan agar praktik tersebut tercatat dan tidak terulang pada lelang berikutnya. Menerima atau meminta imbalan sama sekali dilarang, karena membocorkan harga penawaran merusak persaingan yang sehat.",
+   "d": "Sulit",
+   "id": "H469",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Anti Korupsi",
+   "o": [
+    "Menolak tawaran itu dan melaporkannya kepada atasan serta unit pengawasan internal.",
+    "Menolak hadiahnya tetapi tetap berteman baik dengan peserta itu tanpa melapor.",
+    "Menerima hadiah itu karena lelang sudah selesai dan tidak ada yang dirugikan.",
+    "Meminta peserta itu memberikan hadiah dalam bentuk uang tunai agar lebih mudah dipakai.",
+    "Menunda jawaban sambil mempertimbangkan tawaran itu dengan keluarga."
+   ],
+   "po": [
+    "Menolak dan melapor adalah tindakan paling tegas melawan gratifikasi.",
+    "Menolak tanpa melapor membiarkan praktik gratifikasi tidak tercatat.",
+    "Menerima hadiah adalah gratifikasi yang merusak integritas lelang.",
+    "Meminta uang tunai adalah pemerasan yang lebih berat lagi.",
+    "Menunda jawaban memberi ruang bagi pelaku untuk menekan lebih lanjut."
+   ],
+   "s": [
+    5,
+    4,
+    2,
+    1,
+    3
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Kamu menjadi panitia lelang proyek bernilai besar. Seorang peserta lelang yang kalah mendatangi rumahmu dan menawarkan hadiah berupa paket wisata untuk keluargamu agar kamu membocorkan harga penawaran pemenang pada lelang berikutnya. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Anti Korupsi"
+  },
+  {
+   "b": "Profesionalisme berarti proaktif mengelola kendala: segera menghubungi unit terkait, mengingatkan tenggat, dan merencanakan pengumpulan data. Menunggu secara pasif atau menyalahkan pihak lain hanya menunda penyelesaian laporan, sedangkan menyusun laporan dengan data yang tidak lengkap tanpa memberi tahu atasan menyembunyikan masalah.",
+   "d": "Sedang",
+   "id": "H470",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Profesionalisme",
+   "o": [
+    "Segera menghubungi ketiga unit itu, menyampaikan tenggat, dan menyusun rencana pengumpulan data.",
+    "Menunggu sampai minggu kedua dan berharap data itu datang sendiri.",
+    "Menyusun laporan dengan data yang ada tanpa memberi tahu atasan.",
+    "Meminta perpanjangan tenggat sebelum mencoba menghubungi unit terkait.",
+    "Menyalahkan ketiga unit itu dalam laporan karena tidak mengirim data."
+   ],
+   "po": [
+    "Proaktif menghubungi unit terkait adalah langkah paling profesional.",
+    "Menunggu secara pasif berisiko melewati tenggat laporan.",
+    "Menyembunyikan kekurangan data dari atasan adalah tindakan tidak jujur.",
+    "Meminta perpanjangan sebelum berusaha menghubungi unit terkait terlalu dini.",
+    "Menyalahkan unit lain dalam laporan adalah sikap tidak profesional."
+   ],
+   "s": [
+    5,
+    3,
+    1,
+    3,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Kamu ditugaskan menyusun laporan tahunan dengan tenggat dua minggu. Pada minggu pertama kamu mendapati data dari tiga unit belum lengkap. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-11-30",
+   "turunan": "Orisinal — Profesionalisme"
   }
  ],
  "otomatis": {
