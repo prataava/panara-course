@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-07",
+ "diperbarui": "2026-12-08",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -200,6 +200,13 @@
   },
   {
    "tanggal": "2026-12-07",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2026-12-08",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -19863,6 +19870,630 @@
    "t": "Kegiatan gotong royong lingkungan yang Anda pimpin dijadwalkan pada waktu yang bersamaan dengan ibadah sebagian warga, sehingga mereka tidak dapat ikut. Tindakan yang paling tepat adalah …",
    "tgl": "2026-12-07",
    "turunan": "Turunan H566 — penghormatan hari besar rekan dikembangkan menjadi penjadwalan gotong royong yang inklusif"
+  },
+  {
+   "b": "Budi Utomo menandai kebangkitan organisasi modern, Sumpah Pemuda menegaskan persatuan tanah air, bangsa, dan bahasa, sedangkan Proklamasi mewujudkan kemerdekaan. Rangkaiannya menunjukkan perjuangan yang makin terorganisasi, makin nasional, dan akhirnya mencapai kemerdekaan.",
+   "d": "Sedang",
+   "id": "H611",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Sejarah Perjuangan",
+   "o": [
+    "Perjuangan berubah dari diplomasi luar negeri menjadi perlawanan bersenjata di daerah",
+    "Perjuangan bergerak dari organisasi modern dan kesadaran kebangsaan menuju persatuan nasional, lalu kemerdekaan",
+    "Perjuangan bergeser dari tuntutan kemerdekaan penuh menjadi sekadar perbaikan pendidikan",
+    "Perjuangan berpindah dari persatuan nasional menjadi organisasi yang bersifat kedaerahan",
+    "Perjuangan berubah dari gerakan pemuda menjadi gerakan yang hanya dipimpin pemerintah"
+   ],
+   "po": [
+    "Rangkaian itu bukan perubahan dari diplomasi ke perlawanan bersenjata daerah.",
+    "Benar — dari kesadaran kebangsaan menuju persatuan nasional dan kemerdekaan.",
+    "Arahnya justru meningkat menuju kemerdekaan, bukan menyusut ke pendidikan saja.",
+    "Urutannya terbalik; persatuan nasional menguat setelah organisasi awal.",
+    "Pemuda berperan penting, tetapi perjuangan tidak hanya dipimpin pemerintah."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang guru menampilkan tiga tonggak: berdirinya Budi Utomo pada 1908, Sumpah Pemuda pada 1928, dan Proklamasi Kemerdekaan pada 1945. Perubahan arah perjuangan yang paling tepat disimpulkan dari rangkaian itu adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H554 — tekad Sumpah Pemuda dikembangkan menjadi analisis rangkaian tonggak perjuangan"
+  },
+  {
+   "b": "Ketertiban tidak boleh dicapai dengan meniadakan hak beragama. Larangan semacam itu bertentangan dengan sila Ketuhanan Yang Maha Esa, jaminan UUD 1945 untuk memeluk agama dan beribadah, serta Bhinneka Tunggal Ika yang menghargai perbedaan dalam persatuan NKRI.",
+   "d": "Sedang",
+   "id": "H612",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pilar Negara",
+   "o": [
+    "Aturan itu sah karena pemerintah daerah berwenang mengatur ketertiban wilayahnya",
+    "Aturan itu hanya bermasalah bila warga pendatang jumlahnya lebih banyak daripada warga setempat",
+    "Aturan itu bertentangan dengan Pancasila, jaminan konstitusional beragama, dan semangat Bhinneka Tunggal Ika",
+    "Aturan itu sesuai dengan NKRI karena kesatuan berarti seluruh warga harus seragam keyakinannya",
+    "Aturan itu cukup diperbaiki dengan memberi izin khusus berbayar kepada warga pendatang"
+   ],
+   "po": [
+    "Kewenangan daerah tetap dibatasi Pancasila dan UUD 1945.",
+    "Hak beragama tidak bergantung pada jumlah pemeluknya.",
+    "Benar — melanggar Pancasila, UUD 1945, dan Bhinneka Tunggal Ika sekaligus.",
+    "Kesatuan negara tidak berarti keseragaman keyakinan warga.",
+    "Izin berbayar tetap mendiskriminasi hak dasar warga."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah pemerintah daerah mengusulkan aturan yang melarang warga pendatang menjalankan ibadah menurut keyakinannya di wilayah itu dengan alasan menjaga ketertiban. Penilaian yang paling tepat berdasarkan pilar kebangsaan adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H432 — empat pilar kebangsaan dikembangkan menjadi penilaian kasus aturan daerah"
+  },
+  {
+   "b": "Integritas menuntut kejujuran dan keberanian menegakkan aturan meskipun ada tekanan atasan. Pemalsuan tanda tangan adalah pelanggaran serius, sehingga bukti perlu diamankan dan dilaporkan melalui saluran pengawasan resmi, bukan ditutupi atau disebar tanpa prosedur.",
+   "d": "Sulit",
+   "id": "H613",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Integritas",
+   "o": [
+    "Diam mengikuti arahan atasan karena loyalitas kepada pimpinan adalah yang utama",
+    "Menegur rekan itu secara pribadi lalu menganggap persoalan selesai",
+    "Menyebarkan temuan itu ke media sosial agar publik menekan instansi",
+    "Menolak ikut menutupi, mengamankan bukti secara sah, dan melaporkannya melalui saluran pengawasan resmi",
+    "Meminta rekan itu mengganti tanda tangan palsu dengan tanda tangan yang mirip aslinya"
+   ],
+   "po": [
+    "Loyalitas tidak membenarkan menutupi pemalsuan.",
+    "Teguran pribadi tidak cukup untuk pelanggaran pemalsuan dokumen.",
+    "Penyebaran ke media sosial bukan saluran penanganan yang tertib.",
+    "Benar — menolak menutupi dan melapor melalui saluran resmi.",
+    "Mengganti pemalsuan dengan pemalsuan lain tetap melanggar hukum."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda menemukan rekan kerja memalsukan tanda tangan penerima bantuan agar laporan penyaluran tampak selesai. Atasan langsung meminta Anda diam demi nama baik instansi. Tindakan yang paling berintegritas adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H356 — kejujuran atas selisih kas dikembangkan menjadi keberanian melaporkan pemalsuan"
+  },
+  {
+   "b": "Musyawarah dalam sila keempat diarahkan untuk mencapai keputusan yang bijaksana, bukan sekadar memenangkan mayoritas. Sila kelima menuntut keadilan sosial, sehingga pembagian dana harus mempertimbangkan kebutuhan dan dampak bagi seluruh warga yang terdampak.",
+   "d": "Sedang",
+   "id": "H614",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pancasila",
+   "o": [
+    "Menerima usulan mayoritas karena musyawarah selalu berarti suara terbanyak menang",
+    "Membagi dana berdasarkan kebutuhan dan dampak yang dirasakan seluruh warga secara adil",
+    "Menyerahkan seluruh dana kepada wilayah minoritas sebagai ganti rugi",
+    "Membatalkan musyawarah dan membiarkan kepala desa menentukan sendiri tanpa pertimbangan warga",
+    "Menggunakan dana untuk kegiatan seremonial agar tidak ada wilayah yang merasa dirugikan"
+   ],
+   "po": [
+    "Musyawarah Pancasila tidak sama dengan kemenangan mayoritas semata.",
+    "Benar — adil menurut kebutuhan dan dampak bagi seluruh warga.",
+    "Memberi seluruhnya ke minoritas juga tidak adil bagi warga lain terdampak.",
+    "Keputusan sepihak mengabaikan musyawarah dan pertimbangan warga.",
+    "Kegiatan seremonial tidak menjawab kebutuhan penanganan banjir."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Dalam musyawarah desa, kelompok mayoritas mengusulkan seluruh dana kegiatan lingkungan hanya dipakai untuk wilayah mereka, padahal wilayah minoritas juga terdampak banjir yang sama. Keputusan yang paling sesuai dengan Pancasila adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Orisinal — Pancasila"
+  },
+  {
+   "b": "Pasal 34 ayat (1) UUD 1945 secara tegas menyatakan fakir miskin dan anak-anak yang terlantar dipelihara oleh negara. Pasal lain berkaitan dengan pekerjaan, pendidikan, sumber daya alam, dan hak hidup secara umum.",
+   "d": "Sedang",
+   "id": "H615",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "UUD 1945",
+   "o": [
+    "Pasal 27 ayat (2) UUD 1945 tentang hak atas pekerjaan dan penghidupan yang layak",
+    "Pasal 31 ayat (1) UUD 1945 tentang hak memperoleh pendidikan",
+    "Pasal 33 ayat (3) UUD 1945 tentang bumi, air, dan kekayaan alam",
+    "Pasal 34 ayat (1) UUD 1945 tentang fakir miskin dan anak terlantar dipelihara oleh negara",
+    "Pasal 28A UUD 1945 tentang hak untuk hidup dan mempertahankan kehidupan"
+   ],
+   "po": [
+    "Pasal itu mengatur pekerjaan dan penghidupan layak, bukan pemeliharaan fakir miskin.",
+    "Pasal itu mengatur hak pendidikan.",
+    "Pasal itu mengatur penguasaan sumber daya alam oleh negara.",
+    "Benar — bunyinya persis mengenai fakir miskin dan anak terlantar.",
+    "Pasal itu mengatur hak hidup secara umum."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Dinas sosial menyusun program pemeliharaan bagi fakir miskin dan anak terlantar di wilayahnya. Dasar konstitusional yang paling tepat untuk program tersebut adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H474 — pengenalan pasal UUD 1945 dikembangkan ke pasal kesejahteraan sosial"
+  },
+  {
+   "b": "Bahasa Indonesia tetap menjadi bahasa persatuan dalam layanan negara, sedangkan pendamping berbahasa daerah membantu warga memahami layanan tanpa menghapus identitas lokalnya. Itulah wujud Bhinneka Tunggal Ika: berbeda-beda, tetapi tetap satu dalam NKRI.",
+   "d": "Sedang",
+   "id": "H616",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "NKRI & Bhinneka Tunggal Ika",
+   "o": [
+    "Persatuan dalam NKRI yang tetap menghargai keberagaman bahasa dan budaya warga",
+    "Upaya mengganti Bahasa Indonesia dengan bahasa daerah dalam urusan negara",
+    "Bentuk pengecualian wilayah perbatasan dari kesatuan negara",
+    "Tanda bahwa warga daerah perbatasan tidak wajib memahami layanan negara",
+    "Kebijakan yang melemahkan Bhinneka Tunggal Ika karena memakai dua bahasa"
+   ],
+   "po": [
+    "Benar — persatuan dijaga sambil menghargai keberagaman warga.",
+    "Bahasa Indonesia tetap dipakai sebagai bahasa layanan negara.",
+    "Wilayah perbatasan tetap bagian utuh NKRI.",
+    "Pendampingan justru membantu warga memahami layanan negara.",
+    "Dua bahasa yang saling melengkapi tidak melemahkan persatuan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Di daerah perbatasan, layanan publik disampaikan dalam Bahasa Indonesia, tetapi petugas juga menyediakan pendamping berbahasa daerah agar warga lanjut usia memahami penjelasan. Praktik itu paling tepat dimaknai sebagai …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H595 — keberagaman dalam kelompok dikembangkan menjadi layanan publik di perbatasan"
+  },
+  {
+   "b": "Polanya adalah bilangan sebelumnya dikali dua lalu ditambah bilangan yang naik berurutan: 3 × 2 + 1 = 7, 7 × 2 + 2 = 16, 16 × 2 + 3 = 35, dan 35 × 2 + 4 = 74. Berikutnya 74 × 2 + 5 = 153.",
+   "d": "Sulit",
+   "id": "H617",
+   "j": 2,
+   "jenisSalah": {
+    "0": "hitung",
+    "1": "logika",
+    "3": "logika",
+    "4": "hitung"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Deret & Pola Bilangan",
+   "o": [
+    "143",
+    "148",
+    "153",
+    "158",
+    "163"
+   ],
+   "po": [
+    "Hasil ini kurang dari pola kali dua tambah lima.",
+    "Tambahan yang dipakai belum mengikuti urutan naiknya.",
+    "Benar — 74 × 2 + 5 = 153.",
+    "Tambahannya terlalu besar untuk urutan pola.",
+    "Hasil ini melebihi pola yang terbentuk dari suku sebelumnya."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah mesin penghitung kemasan menampilkan angka 3, lalu 7, 16, 35, dan 74 pada lima putaran pertama. Angka yang muncul pada putaran berikutnya mengikuti pola yang sama adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H478 — pola deret dikembangkan menjadi pola kali dua dengan tambahan berurutan"
+  },
+  {
+   "b": "Total anggaran adalah 60 + 45 + 30 + 15 = 150 juta rupiah. Gabungan jalan dan air bersih adalah 60 + 45 = 105 juta rupiah. Persentasenya 105 dibagi 150 dikali 100% = 70%.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"Diagram batang anggaran desa dalam juta rupiah: jalan 60, air bersih 45, posyandu 30, pelatihan 15\" fill=\"currentColor\" stroke=\"currentColor\"><line x1=\"20\" y1=\"160\" x2=\"305\" y2=\"160\" stroke-width=\"2\"/><rect x=\"30\" y=\"40\" width=\"40\" height=\"120\" fill-opacity=\"0.35\"/><rect x=\"100\" y=\"70\" width=\"40\" height=\"90\" fill-opacity=\"0.35\"/><rect x=\"170\" y=\"100\" width=\"40\" height=\"60\" fill-opacity=\"0.35\"/><rect x=\"240\" y=\"130\" width=\"40\" height=\"30\" fill-opacity=\"0.35\"/><text x=\"50\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\">60</text><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\">45</text><text x=\"190\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\">30</text><text x=\"260\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\">15</text><text x=\"50\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" stroke=\"none\">Jalan</text><text x=\"120\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" stroke=\"none\">Air bersih</text><text x=\"190\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" stroke=\"none\">Posyandu</text><text x=\"260\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" stroke=\"none\">Pelatihan</text></svg>",
+   "gb": "<svg viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Batang total 150 juta rupiah dengan bagian jalan dan air bersih sebesar 105 juta rupiah atau 70 persen\" fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"10\" y=\"35\" width=\"300\" height=\"32\" fill=\"none\" stroke-width=\"2\"/><rect x=\"10\" y=\"35\" width=\"210\" height=\"32\" fill-opacity=\"0.35\" stroke=\"none\"/><text x=\"115\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\">105</text><text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\">105 dari total 150 = 70%</text></svg>",
+   "id": "H618",
+   "integrasi": "TIU × TWK (anggaran desa)",
+   "j": 2,
+   "jenisSalah": {
+    "0": "baca data",
+    "1": "hitung",
+    "3": "hitung",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Aritmatika Dasar",
+   "o": [
+    "60%",
+    "65%",
+    "70%",
+    "75%",
+    "80%"
+   ],
+   "po": [
+    "Persentase ini hanya mendekati bagian jalan saja.",
+    "Hasil ini kurang dari gabungan jalan dan air bersih.",
+    "Benar — 105 dari total 150 adalah 70%.",
+    "Hasil ini melebihi gabungan kedua bidang tersebut.",
+    "Persentase ini terlalu besar dibanding data diagram."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Diagram batang berikut menunjukkan anggaran empat bidang kegiatan desa dalam juta rupiah. Persentase gabungan anggaran jalan dan air bersih terhadap total anggaran keempat bidang adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H481 — perbandingan jumlah dikembangkan menjadi persentase data diagram anggaran"
+  },
+  {
+   "b": "Tangkas berarti cepat dan cekatan dalam bertindak. Makna itu sesuai dengan konteks petugas yang membuat antrean bergerak lebih cepat, sedangkan pilihan lain bermakna lambat, ragu, kasar, atau bingung.",
+   "d": "Mudah",
+   "id": "H619",
+   "j": 1,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Sinonim & Antonim",
+   "o": [
+    "lamban",
+    "cekatan",
+    "ragu",
+    "kasar",
+    "bingung"
+   ],
+   "po": [
+    "Lamban adalah lawan makna tangkas.",
+    "Benar — cekatan bersinonim dengan tangkas.",
+    "Ragu menunjukkan ketidakpastian, bukan kecepatan bertindak.",
+    "Kasar berkaitan dengan sikap, bukan ketangkasan.",
+    "Bingung menunjukkan kehilangan arah, bukan cekatan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Respons petugas yang tangkas membuat antrean layanan bergerak lebih cepat tanpa mengurangi ketelitian. Kata yang bersinonim dengan tangkas pada kalimat itu adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim"
+  },
+  {
+   "b": "Hubungannya adalah pekerja dengan alat utama pekerjaannya: penjahit menggunakan jarum, sedangkan tukang kayu menggunakan gergaji. Kayu dan paku adalah bahan, meja adalah hasil kerja, dan bengkel adalah tempat kerja.",
+   "d": "Sedang",
+   "id": "H620",
+   "j": 2,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Analogi",
+   "o": [
+    "kayu",
+    "meja",
+    "gergaji",
+    "paku",
+    "bengkel"
+   ],
+   "po": [
+    "Kayu adalah bahan yang dikerjakan, bukan alat utama.",
+    "Meja adalah hasil pekerjaan tukang kayu.",
+    "Benar — gergaji adalah alat kerja tukang kayu.",
+    "Paku adalah bahan pendukung, bukan alat utamanya.",
+    "Bengkel adalah tempat bekerja, bukan alat."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "PENJAHIT : JARUM = TUKANG KAYU : …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H600 — hubungan kata dikembangkan menjadi analogi pekerja dan alatnya"
+  },
+  {
+   "b": "Berkas berlabel merah yang sudah diverifikasi belum tentu termasuk berkas prioritas, karena label merah dapat dimiliki berkas lain. Karena itu tidak dapat dipastikan ada berkas prioritas yang sudah diverifikasi, dan kesimpulan lain melampaui premis yang diberikan.",
+   "d": "Sulit",
+   "id": "H621",
+   "j": 4,
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "2": "konsep",
+    "3": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Logika & Silogisme",
+   "o": [
+    "Semua berkas prioritas sudah diverifikasi",
+    "Sebagian berkas prioritas sudah diverifikasi",
+    "Tidak ada berkas prioritas yang sudah diverifikasi",
+    "Semua berkas yang sudah diverifikasi adalah berkas prioritas",
+    "Tidak dapat dipastikan apakah ada berkas prioritas yang sudah diverifikasi"
+   ],
+   "po": [
+    "Premis tidak menjamin seluruh berkas prioritas terverifikasi.",
+    "Sebagian berkas merah terverifikasi belum tentu berkas prioritas.",
+    "Kemungkinan ada berkas prioritas terverifikasi juga belum tertutup.",
+    "Berkas terverifikasi bisa saja bukan berkas prioritas.",
+    "Benar — premis belum cukup untuk memastikan hubungan itu."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Semua berkas prioritas diberi label merah. Sebagian berkas berlabel merah sudah diverifikasi. Kesimpulan yang pasti benar adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan E012 — penalaran pernyataan dikembangkan menjadi silogisme label berkas"
+  },
+  {
+   "b": "Jumlah sisi bertambah satu setiap langkah: segitiga, persegi, lalu segilima, sehingga berikutnya segienam. Jumlah titik di dalam juga bertambah satu: satu, dua, tiga, sehingga berikutnya empat titik.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 190 70\" role=\"img\" aria-label=\"Urutan segitiga dengan satu titik, persegi dengan dua titik, segilima dengan tiga titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,8 52,52 8,52\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"40\" r=\"3\" stroke=\"none\"/><rect x=\"72\" y=\"12\" width=\"40\" height=\"40\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"32\" r=\"3\" stroke=\"none\"/><circle cx=\"100\" cy=\"32\" r=\"3\" stroke=\"none\"/><polygon points=\"152,8 174,27 166,54 138,54 130,27\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"141\" cy=\"38\" r=\"3\" stroke=\"none\"/><circle cx=\"152\" cy=\"30\" r=\"3\" stroke=\"none\"/><circle cx=\"163\" cy=\"38\" r=\"3\" stroke=\"none\"/></svg>",
+   "gb": "<svg viewBox=\"0 0 90 70\" role=\"img\" aria-label=\"Segienam dengan empat titik sebagai lanjutan pola\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"45,6 68,19 68,46 45,59 22,46 22,19\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"26\" r=\"3\" stroke=\"none\"/><circle cx=\"54\" cy=\"26\" r=\"3\" stroke=\"none\"/><circle cx=\"36\" cy=\"40\" r=\"3\" stroke=\"none\"/><circle cx=\"54\" cy=\"40\" r=\"3\" stroke=\"none\"/></svg>",
+   "id": "H622",
+   "j": 1,
+   "jenisSalah": {
+    "0": "baca data",
+    "2": "baca data",
+    "3": "logika",
+    "4": "hitung"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Figural",
+   "o": [
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Segienam dengan tiga titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,5 52,18 52,42 30,55 8,42 8,18\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"32\" r=\"3\" stroke=\"none\"/><circle cx=\"30\" cy=\"24\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"32\" r=\"3\" stroke=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Segienam dengan empat titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,5 52,18 52,42 30,55 8,42 8,18\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"24\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"24\" r=\"3\" stroke=\"none\"/><circle cx=\"22\" cy=\"37\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"37\" r=\"3\" stroke=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Segilima dengan empat titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,5 54,23 45,52 15,52 6,23\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"28\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"28\" r=\"3\" stroke=\"none\"/><circle cx=\"22\" cy=\"41\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"41\" r=\"3\" stroke=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Segitujuh dengan empat titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,4 49,13 56,32 45,51 15,51 4,32 11,13\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"26\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"26\" r=\"3\" stroke=\"none\"/><circle cx=\"22\" cy=\"39\" r=\"3\" stroke=\"none\"/><circle cx=\"38\" cy=\"39\" r=\"3\" stroke=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 60 60\" role=\"img\" aria-label=\"Segienam dengan lima titik\" fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"30,5 52,18 52,42 30,55 8,42 8,18\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"18\" r=\"3\" stroke=\"none\"/><circle cx=\"20\" cy=\"30\" r=\"3\" stroke=\"none\"/><circle cx=\"40\" cy=\"30\" r=\"3\" stroke=\"none\"/><circle cx=\"24\" cy=\"42\" r=\"3\" stroke=\"none\"/><circle cx=\"36\" cy=\"42\" r=\"3\" stroke=\"none\"/></svg>"
+   ],
+   "po": [
+    "Sisinya benar, tetapi titiknya masih tiga.",
+    "Benar — segienam dengan empat titik melanjutkan kedua pola.",
+    "Titiknya benar, tetapi bangunnya masih segilima.",
+    "Bangun ini melompat menjadi segitujuh.",
+    "Sisinya benar, tetapi titiknya bertambah terlalu banyak."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Perhatikan urutan bangun berikut. Bangun berikutnya yang melanjutkan pola sisi dan titik di dalamnya adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H378 — pengamatan bangun datar dikembangkan menjadi pola sisi dan titik"
+  },
+  {
+   "b": "Keliling 46 cm berarti panjang ditambah lebar sama dengan 23 cm. Karena panjang adalah lebar ditambah 5 cm, diperoleh lebar 9 cm dan panjang 14 cm. Luasnya 14 × 9 = 126 cm².",
+   "d": "Sedang",
+   "id": "H623",
+   "j": 2,
+   "jenisSalah": {
+    "0": "rumus",
+    "1": "hitung",
+    "3": "hitung",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Geometri",
+   "o": [
+    "104 cm²",
+    "117 cm²",
+    "126 cm²",
+    "135 cm²",
+    "144 cm²"
+   ],
+   "po": [
+    "Hasil ini berasal dari pasangan sisi yang tidak memenuhi selisihnya.",
+    "Hasil ini belum memakai hubungan panjang dan lebar dengan tepat.",
+    "Benar — panjang 14 cm dan lebar 9 cm menghasilkan luas 126 cm².",
+    "Hasil ini melebihi luas dari sisi yang memenuhi keliling.",
+    "Hasil ini seperti memakai sisi yang terlalu besar."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah papan berbentuk persegi panjang mempunyai keliling 46 cm. Panjang papan 5 cm lebih dari lebarnya. Luas papan tersebut adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H460 — keliling persegi dikembangkan menjadi luas persegi panjang dari keliling dan selisih sisi"
+  },
+  {
+   "b": "Pelayanan publik yang inklusif membantu warga mengakses layanan tanpa menghilangkan haknya untuk memahami dan menyetujui isi formulir. Pendampingan yang menjaga kerahasiaan data memberi akses yang setara dan tetap menghormati kemandirian warga.",
+   "d": "Sedang",
+   "id": "H624",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Pelayanan Publik",
+   "o": [
+    "Memintanya pulang dan kembali bersama keluarga pada hari lain",
+    "Mengisikan formulir berdasarkan perkiraan Anda agar prosesnya cepat",
+    "Menawarkan pendampingan, membacakan isi formulir dengan menjaga kerahasiaan datanya, dan memastikan ia memahami sebelum menandatangani",
+    "Menyerahkan formulir kepadanya dan membiarkannya berusaha sendiri",
+    "Memintanya membayar petugas lain untuk membantunya mengisi formulir"
+   ],
+   "po": [
+    "Memintanya pulang menunda haknya memperoleh layanan.",
+    "Mengisi berdasarkan perkiraan berisiko salah dan melanggar persetujuannya.",
+    "Benar — pendampingan aksesibel dengan kerahasiaan dan pemahaman warga.",
+    "Membiarkannya sendiri mengabaikan kebutuhan aksesibilitas.",
+    "Bantuan layanan tidak boleh dibebankan sebagai bayaran tambahan."
+   ],
+   "s": [
+    2,
+    1,
+    5,
+    1,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang warga tunanetra datang sendiri untuk mengurus dokumen, sedangkan formulir yang tersedia hanya berupa cetakan berhuruf kecil. Tindakan Anda yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H568 — pendampingan warga kesulitan formulir dikembangkan menjadi layanan aksesibel tunanetra"
+  },
+  {
+   "b": "Jejaring kerja yang efektif membutuhkan kejelasan peran, format, dan batas waktu antarunit. Koordinasi langsung dan pemantauan bersama memutus saling tunggu tanpa mengorbankan ketepatan data laporan.",
+   "d": "Sedang",
+   "id": "H625",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Menunggu unit yang paling lambat tanpa mengingatkan siapa pun",
+    "Mengumpulkan perwakilan unit, menyepakati penanggung jawab, format data, dan batas waktu, lalu memantau kemajuannya bersama",
+    "Menyusun laporan sendiri dengan data lama agar tenggat terpenuhi",
+    "Melaporkan ketiga unit kepada pimpinan tanpa mencoba koordinasi",
+    "Meminta satu unit mengerjakan seluruh laporan sendirian"
+   ],
+   "po": [
+    "Menunggu pasif membiarkan keterlambatan berlanjut.",
+    "Benar — kesepakatan peran, format, batas waktu, dan pemantauan bersama.",
+    "Data lama membuat laporan tidak dapat dipertanggungjawabkan.",
+    "Melapor tanpa koordinasi tidak menyelesaikan hambatan kerja.",
+    "Membebankan semuanya ke satu unit merusak kerja sama."
+   ],
+   "s": [
+    2,
+    5,
+    2,
+    2,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Tiga unit kerja saling menunggu data satu sama lain sehingga laporan bersama terancam terlambat. Anda ditunjuk mengoordinasikannya. Langkah yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H606 — kejelasan penanggung jawab mitra dikembangkan menjadi koordinasi tiga unit"
+  },
+  {
+   "b": "Menghargai keberagaman budaya tampak dari sambutan ramah dan rasa ingin tahu yang sopan terhadap tradisi rekan. Menghormati rekan yang tidak dapat mencicipi juga penting karena alasan kesehatan atau keyakinan.",
+   "d": "Mudah",
+   "id": "H626",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Sosial Budaya",
+   "o": [
+    "Menolak dengan mengatakan makanan itu terlihat aneh",
+    "Menyambutnya dengan ramah, menanyakan cerita di balik makanan itu, dan menghormati rekan yang tidak dapat ikut mencicipi",
+    "Memaksa semua rekan mencicipinya agar tidak menyinggung perasaannya",
+    "Membandingkan makanan itu dengan makanan daerah Anda yang dianggap lebih enak",
+    "Mengabaikannya karena tidak mengenal makanan tersebut"
+   ],
+   "po": [
+    "Menyebut makanan daerah lain aneh adalah sikap merendahkan.",
+    "Benar — ramah, ingin tahu secara sopan, dan menghormati perbedaan.",
+    "Memaksa mencicipi mengabaikan alasan kesehatan atau keyakinan.",
+    "Membandingkan untuk merendahkan budaya lain tidak pantas.",
+    "Mengabaikan menunjukkan kurangnya penghargaan terhadap rekan baru."
+   ],
+   "s": [
+    1,
+    5,
+    2,
+    1,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Rekan baru dari daerah lain membawa makanan khas daerahnya untuk dibagikan di kantor. Sikap Anda yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H525 — penghargaan bahasa daerah dikembangkan menjadi penghargaan makanan khas rekan"
+  },
+  {
+   "b": "Berkas instalasi dari sumber tidak jelas dapat mengandung program berbahaya yang membahayakan data instansi. Pembaruan harus diperoleh dari sumber resmi, dan rekan perlu diingatkan agar tidak menyebarkan berkas yang belum terverifikasi.",
+   "d": "Sedang",
+   "id": "H627",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Langsung memasangnya agar pekerjaan tidak tertunda",
+    "Meneruskannya ke grup lain supaya semua rekan cepat memperbarui aplikasi",
+    "Tidak memasang berkas itu, memeriksa pembaruan melalui sumber resmi instansi, dan mengingatkan rekan tentang risikonya",
+    "Memasang berkas itu di komputer rekan terlebih dahulu untuk mengujinya",
+    "Menghapus pesan itu tanpa memberi tahu siapa pun"
+   ],
+   "po": [
+    "Memasang berkas tak jelas berisiko membawa program berbahaya.",
+    "Meneruskan berkas memperluas risiko keamanan.",
+    "Benar — gunakan sumber resmi dan ingatkan rekan tentang risikonya.",
+    "Menguji di komputer rekan tetap membahayakan perangkat dan data.",
+    "Menghapus tanpa mengingatkan membiarkan rekan lain tetap berisiko."
+   ],
+   "s": [
+    1,
+    1,
+    5,
+    1,
+    3
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Rekan Anda menyebarkan berkas instalasi pembaruan aplikasi kantor melalui grup percakapan, padahal sumber berkas itu tidak jelas. Tindakan Anda yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H545 — kewaspadaan tautan surat elektronik dikembangkan menjadi keamanan berkas instalasi"
+  },
+  {
+   "b": "Profesionalisme menuntut tanggung jawab atas mutu pekerjaan, termasuk mengakui dan memperbaiki kesalahan secara terbuka. Koreksi terdokumentasi mencegah keputusan diambil berdasarkan angka yang keliru.",
+   "d": "Sedang",
+   "id": "H628",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Profesionalisme",
+   "o": [
+    "Diam saja karena kesalahannya kecil dan mungkin tidak disadari",
+    "Segera memberi tahu penerima dan atasan, mengirim koreksi yang terdokumentasi, dan mengevaluasi penyebabnya",
+    "Mengubah berkas laporan diam-diam tanpa memberi tahu penerima",
+    "Menyalahkan rekan yang membantu menyusun laporan",
+    "Menunggu sampai penerima menanyakan angka tersebut"
+   ],
+   "po": [
+    "Diam membiarkan keputusan berisiko didasarkan pada angka salah.",
+    "Benar — beri tahu, koreksi terdokumentasi, dan evaluasi penyebabnya.",
+    "Mengubah diam-diam menimbulkan ketidakjelasan versi laporan.",
+    "Menyalahkan rekan menghindari tanggung jawab pribadi.",
+    "Menunggu pertanyaan menunda perbaikan yang dibutuhkan."
+   ],
+   "s": [
+    2,
+    5,
+    2,
+    1,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Setelah laporan terkirim, Anda menemukan kesalahan angka kecil yang dapat memengaruhi keputusan penerima laporan. Sikap yang paling profesional adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Orisinal — Profesionalisme"
+  },
+  {
+   "b": "Hadiah pribadi dari vendor selama proses pengadaan adalah gratifikasi yang dapat memengaruhi objektivitas penilaian. Menolak, mencatat, dan melaporkannya melalui saluran resmi menjaga proses pengadaan tetap bersih dan adil.",
+   "d": "Sulit",
+   "id": "H629",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Anti Korupsi",
+   "o": [
+    "Menerima hadiah itu karena belum tentu memengaruhi keputusan",
+    "Menolak hadiah, mencatat dan melaporkan tawaran itu melalui saluran resmi, dan tetap menilai vendor secara objektif",
+    "Meminta hadiah diganti dengan sumbangan untuk kegiatan kantor agar lebih bermanfaat",
+    "Menunda penolakan sampai pemenang pengadaan diumumkan",
+    "Menerima hadiah lalu membagikannya kepada seluruh tim penilai"
+   ],
+   "po": [
+    "Menerima hadiah vendor menimbulkan konflik kepentingan.",
+    "Benar — tolak, laporkan, dan nilai secara objektif.",
+    "Sumbangan pengganti tetap berasal dari pihak berkepentingan.",
+    "Menunda penolakan membiarkan pengaruh gratifikasi selama penilaian.",
+    "Membagi hadiah ke tim tetap menerima gratifikasi."
+   ],
+   "s": [
+    1,
+    5,
+    2,
+    2,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Dalam proses pengadaan, seorang vendor menawarkan hadiah pribadi kepada Anda agar perusahaannya dipilih, padahal penilaian teknis belum selesai. Tindakan Anda yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Turunan H448 — penolakan pemalsuan dikembangkan menjadi penolakan gratifikasi pengadaan"
+  },
+  {
+   "b": "Jejaring kerja yang baik menyeimbangkan kesediaan membantu dengan tanggung jawab atas pekerjaan sendiri. Komunikasi terbuka dan kesepakatan prioritas yang realistis menjaga kepercayaan antarunit tanpa mengorbankan tenggat.",
+   "d": "Sedang",
+   "id": "H630",
+   "j": 3,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Menolak mentah-mentah tanpa penjelasan",
+    "Mengabaikan permintaan itu sampai pekerjaan Anda selesai",
+    "Menyanggupi semuanya tanpa mempertimbangkan tenggat pekerjaan Anda",
+    "Mengomunikasikan kondisi Anda, menyepakati prioritas dan waktu penyerahan yang realistis, lalu membantu sesuai kesepakatan",
+    "Meminta rekan itu mengerjakan sendiri seluruh datanya"
+   ],
+   "po": [
+    "Menolak tanpa penjelasan merusak hubungan kerja antarunit.",
+    "Mengabaikan permintaan menunjukkan kurangnya kepedulian kerja sama.",
+    "Menyanggupi tanpa perhitungan berisiko menggagalkan kedua pekerjaan.",
+    "Benar — komunikasikan kondisi dan sepakati prioritas yang realistis.",
+    "Meminta rekan mengerjakan sendiri mengabaikan semangat jejaring kerja."
+   ],
+   "s": [
+    1,
+    1,
+    2,
+    5,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Rekan dari unit lain meminta bantuan data mendesak, sedangkan pekerjaan Anda sendiri sedang padat. Sikap yang paling tepat adalah …",
+   "tgl": "2026-12-08",
+   "turunan": "Orisinal — Jejaring Kerja"
   }
  ],
  "otomatis": {
