@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-11",
+ "diperbarui": "2026-12-12",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -228,6 +228,13 @@
   },
   {
    "tanggal": "2026-12-11",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2026-12-12",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -22381,6 +22388,631 @@
    "t": "Rekan Anda yang akan datang terlambat meminta Anda mencatatkan kehadirannya seolah-olah ia sudah tiba tepat waktu. Sikap Anda yang paling tepat adalah …",
    "tgl": "2026-12-11",
    "turunan": "Orisinal — Anti Korupsi"
+  },
+  {
+   "b": "Pasal 23B UUD 1945 menentukan macam dan harga mata uang ditetapkan dengan undang-undang. Dalam negara kesatuan, kewenangan moneter adalah kewenangan negara, bukan provinsi, sehingga pemerintah daerah tidak dapat menciptakan mata uang sendiri meskipun tujuannya kemandirian ekonomi.",
+   "d": "Sedang",
+   "id": "H691",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pilar Negara",
+   "o": [
+    "Usulan dapat diterima asalkan disetujui DPRD provinsi melalui peraturan daerah",
+    "Usulan dapat diterima selama uang daerah hanya beredar di pasar tradisional",
+    "Usulan bertentangan dengan kedudukan Indonesia sebagai negara kesatuan karena mata uang ditetapkan dengan undang-undang dan berlaku sebagai alat pembayaran yang sah",
+    "Usulan dapat diterima apabila Bank Indonesia diberi tahu sebelum pencetakan dilakukan",
+    "Usulan bertentangan hanya jika gambar pada uang daerah tidak memuat lambang negara"
+   ],
+   "po": [
+    "Persetujuan DPRD tidak dapat mengambil alih kewenangan yang ditentukan UUD 1945.",
+    "Pembatasan tempat beredar tidak mengubah sifatnya sebagai mata uang tandingan.",
+    "Benar — mata uang adalah kewenangan negara kesatuan yang diatur undang-undang.",
+    "Pemberitahuan kepada Bank Indonesia tidak memberi dasar kewenangan.",
+    "Masalah utamanya adalah kewenangan, bukan gambar pada uang."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original berdasarkan Pasal 23B UUD 1945",
+   "t": "Sebuah pemerintah provinsi mengusulkan pencetakan uang kertas daerah untuk transaksi pasar tradisional dengan alasan memperkuat kemandirian ekonomi lokal. Penilaian yang paling tepat terhadap usulan tersebut adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Pilar Negara"
+  },
+  {
+   "b": "Integritas menuntut temuan yang merugikan hak warga ditindaklanjuti melalui mekanisme resmi, bukan ditutupi demi citra. Dokumentasi dan laporan resmi memungkinkan koreksi data serta perlindungan hak warga, sedangkan penyebaran data pribadi justru menimbulkan kerugian baru.",
+   "d": "Sulit",
+   "id": "H692",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Integritas",
+   "o": [
+    "Diam sesuai perintah atasan karena menjaga nama baik unit adalah kewajiban pegawai",
+    "Menyebarkan daftar nama penerima ganda ke media sosial agar publik menekan atasan",
+    "Menghapus sendiri data ganda tanpa catatan agar masalah selesai diam-diam",
+    "Mendokumentasikan temuan, melaporkannya melalui saluran resmi, dan mengusulkan perbaikan verifikasi tanpa menyebar data pribadi warga",
+    "Menunggu sampai masa jabatan atasan berakhir baru menyampaikan temuan itu"
+   ],
+   "po": [
+    "Menutupi kesalahan demi citra bertentangan dengan integritas.",
+    "Menyebar data pribadi warga melanggar etika dan perlindungan data.",
+    "Penghapusan tanpa catatan menghilangkan jejak audit.",
+    "Benar — jalur resmi, terdokumentasi, dan menjaga data pribadi.",
+    "Menunda berarti membiarkan warga yang berhak terus dirugikan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original tentang integritas ASN",
+   "t": "Anda menemukan data penerima bantuan yang tercatat ganda sehingga sebagian warga lain yang berhak belum menerima bantuan. Atasan meminta Anda diam agar citra unit tidak rusak. Tindakan yang paling berintegritas adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H672 — konteks data bantuan dan tekanan atasan, penilaian tindakan dinaikkan"
+  },
+  {
+   "b": "Bhinneka Tunggal Ika mengakui keberagaman dalam satu kesatuan. Membatasi partisipasi berdasarkan suku adalah diskriminasi yang memecah persatuan, sedangkan kriteria domisili dan kepatuhan pada aturan bersifat objektif serta membuka kesempatan yang sama bagi seluruh warga.",
+   "d": "Sedang",
+   "id": "H693",
+   "j": 0,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "NKRI & Bhinneka Tunggal Ika",
+   "o": [
+    "Menolak pembatasan berbasis suku dan memakai kriteria objektif seperti domisili serta kesediaan mengikuti aturan lomba",
+    "Menyetujui usulan karena kekompakan lebih penting daripada kesempatan yang sama",
+    "Membuat lomba terpisah untuk pendatang agar tidak ada pihak yang tersinggung",
+    "Mengizinkan pendatang menonton saja tanpa ikut bertanding",
+    "Menyerahkan keputusan kepada kelompok mayoritas karena jumlahnya paling banyak"
+   ],
+   "po": [
+    "Benar — kriteria objektif menjaga persatuan tanpa diskriminasi suku.",
+    "Kekompakan yang dibangun dengan pengecualian justru melemahkan persatuan.",
+    "Pemisahan berdasarkan asal memperkuat sekat antarkelompok.",
+    "Menonton saja tetap menempatkan pendatang sebagai warga kelas dua.",
+    "Suara mayoritas tidak boleh menghapus hak kelompok lain."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original tentang Bhinneka Tunggal Ika",
+   "t": "Panitia lomba antardusun mengusulkan peserta hanya boleh berasal dari suku asli dusun setempat demi kekompakan, padahal banyak pendatang telah lama menetap dan aktif dalam kegiatan warga. Sikap yang paling sesuai dengan Bhinneka Tunggal Ika adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — NKRI & Bhinneka Tunggal Ika"
+  },
+  {
+   "b": "Peristiwa Rengasdengklok memperlihatkan perbedaan strategi: golongan muda menuntut proklamasi segera dan lepas dari pengaruh Jepang, golongan tua mempertimbangkan risiko dan kesiapan. Keduanya sama-sama menghendaki kemerdekaan, dan kesepakatan di rumah Laksamana Maeda menghasilkan teks proklamasi yang dibacakan 17 Agustus 1945.",
+   "d": "Sedang",
+   "id": "H694",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Sejarah Perjuangan",
+   "o": [
+    "Kedua golongan berbeda tujuan akhir mengenai kemerdekaan Indonesia",
+    "Golongan tua menolak kemerdekaan dan ingin tetap di bawah Jepang",
+    "Perbedaan keduanya terutama soal waktu dan cara, sedangkan tujuan kemerdekaan sama sehingga tercapai kesepakatan untuk memproklamasikan kemerdekaan",
+    "Golongan muda bertindak sendiri tanpa melibatkan tokoh golongan tua sama sekali",
+    "Proklamasi terjadi karena Jepang secara resmi menyerahkan kekuasaan kepada Indonesia"
+   ],
+   "po": [
+    "Tujuan akhirnya sama, yaitu kemerdekaan.",
+    "Golongan tua tidak menolak kemerdekaan, hanya berhati-hati soal cara.",
+    "Benar — beda strategi, sama tujuan, berakhir dengan kesepakatan.",
+    "Teks proklamasi disusun bersama tokoh golongan tua.",
+    "Jepang tidak menyerahkan kekuasaan; proklamasi adalah pernyataan bangsa Indonesia."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original tentang peristiwa menjelang proklamasi",
+   "t": "Menjelang proklamasi pada Agustus 1945, golongan muda mendesak kemerdekaan segera dinyatakan tanpa menunggu janji Jepang, sedangkan golongan tua lebih berhati-hati soal waktu dan cara. Kesimpulan yang paling tepat dari peristiwa tersebut adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Sejarah Perjuangan"
+  },
+  {
+   "b": "Kalimat efektif bebas dari pemborosan kata dan struktur yang rancu. Pilihan ketiga langsung dan jelas. Pilihan lain mengandung pasangan kata yang berlebihan seperti karena–maka, para–siswa-siswa, demi–untuk, dan naik–ke atas.",
+   "d": "Sedang",
+   "id": "H695",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "Bahasa Indonesia",
+   "o": [
+    "Karena hujan turun dengan deras, maka pertandingan sepak bola itu ditunda.",
+    "Para siswa-siswa diminta berkumpul di aula sekolah pada pagi hari ini.",
+    "Panitia mengumumkan bahwa pendaftaran lomba ditutup pada hari Jumat.",
+    "Demi untuk menjaga kebersihan, setiap pengunjung dilarang membuang sampah sembarangan.",
+    "Ia naik ke atas panggung untuk menerima hadiah yang telah disediakan."
+   ],
+   "po": [
+    "Pasangan karena dan maka dalam satu kalimat tidak efektif.",
+    "Para dan kata ulang siswa-siswa sama-sama penanda jamak.",
+    "Benar — ringkas, jelas, dan tidak boros kata.",
+    "Demi dan untuk bermakna sama sehingga salah satu berlebih.",
+    "Naik sudah berarti bergerak ke atas."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original tentang kalimat efektif",
+   "t": "Kalimat yang paling efektif adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Bahasa Indonesia"
+  },
+  {
+   "b": "Sila keempat menuntut musyawarah, sila kedua dan kelima menuntut perlindungan hak dasar termasuk kesehatan dan keadilan bagi semua pihak. Musyawarah berbasis data memungkinkan keberatan warga dijawab dengan rancangan yang lebih baik tanpa mengorbankan kebutuhan layanan kesehatan masyarakat.",
+   "d": "Sulit",
+   "id": "H696",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Pancasila",
+   "o": [
+    "Memaksakan pembangunan karena kebutuhan kesehatan selalu mengalahkan pendapat warga",
+    "Membatalkan rencana sepenuhnya agar tidak ada warga yang merasa dirugikan",
+    "Mengadakan musyawarah dengan data dampak lalu lintas dan kebutuhan layanan, mendengar keberatan warga, lalu mencari rancangan atau lokasi yang menjaga hak kesehatan dan ketertiban lingkungan",
+    "Meminta warga yang menolak pindah agar pembangunan berjalan lancar",
+    "Menyerahkan keputusan hanya kepada pemilik lahan tanpa melibatkan warga sekitar"
+   ],
+   "po": [
+    "Pemaksaan mengabaikan musyawarah dan keberatan yang sah untuk didengar.",
+    "Pembatalan total mengorbankan hak warga atas layanan kesehatan.",
+    "Benar — musyawarah, data, dan perlindungan hak kedua pihak.",
+    "Meminta warga pindah adalah penyelesaian yang tidak adil.",
+    "Keputusan menyangkut kepentingan umum, bukan hanya pemilik lahan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original tentang pengamalan Pancasila",
+   "t": "Warga menolak rencana pembangunan puskesmas di lahan kosong dekat permukiman karena khawatir jalan menjadi macet, padahal layanan kesehatan terdekat saat ini sangat jauh. Penyelesaian yang paling mencerminkan Pancasila adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H633 — musyawarah warga dikembangkan ke konflik fasilitas publik"
+  },
+  {
+   "b": "Selisih antartahap adalah 4, 6, 8, dan 10, yaitu bertambah 2 setiap tahap. Selisih berikutnya adalah 12, sehingga tahap keenam memakai 30 + 12 = 42 ubin.",
+   "d": "Sedang",
+   "id": "H697",
+   "j": 2,
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "3": "hitung",
+    "4": "hitung"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Deret & Pola Bilangan",
+   "o": [
+    "36",
+    "40",
+    "42",
+    "44",
+    "48"
+   ],
+   "po": [
+    "Menambah selisih terakhir yang dikurangi, bukan pola selisihnya.",
+    "Menambah 10 lagi, mengabaikan kenaikan selisih sebesar 2.",
+    "Benar — selisih berikutnya 12 sehingga hasilnya 42.",
+    "Selisih yang dipakai 14, melompati satu kenaikan.",
+    "Selisih yang dipakai 18, jauh melampaui pola."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original pola selisih bertingkat",
+   "t": "Susunan ubin hias pada lima tahap pertama memakai 2, 6, 12, 20, dan 30 ubin. Bila pola pertambahannya berlanjut, banyak ubin pada tahap keenam adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H677 — konteks ubin dan pola selisih genap"
+  },
+  {
+   "b": "Total anggota yang tercatat adalah 30 + 45 + 25 + 50 = 150 orang. Gabungan kelas Teknologi dan Memasak adalah 45 + 25 = 70 orang. Persentasenya 70 per 150 × 100% = 46,67%.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Diagram batang anggota koperasi: Anyam 30, Teknologi 45, Memasak 25, Bengkel 50 orang\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"160\" x2=\"325\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"45\" y=\"100\" width=\"44\" height=\"60\" fill=\"currentColor\" opacity=\"0.4\"/><rect x=\"115\" y=\"70\" width=\"44\" height=\"90\" fill=\"currentColor\" opacity=\"0.85\"/><rect x=\"185\" y=\"110\" width=\"44\" height=\"50\" fill=\"currentColor\" opacity=\"0.85\"/><rect x=\"255\" y=\"60\" width=\"44\" height=\"100\" fill=\"currentColor\" opacity=\"0.4\"/><text x=\"67\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">30</text><text x=\"137\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">45</text><text x=\"207\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">25</text><text x=\"277\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">50</text><text x=\"67\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Anyam</text><text x=\"137\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Teknologi</text><text x=\"207\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Memasak</text><text x=\"277\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Bengkel</text></svg>",
+   "gb": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Pembahasan: Teknologi dan Memasak berjumlah 70 dari total 150 anggota\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"160\" x2=\"325\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"45\" y=\"100\" width=\"44\" height=\"60\" fill=\"currentColor\" opacity=\"0.25\"/><rect x=\"115\" y=\"70\" width=\"44\" height=\"90\" fill=\"currentColor\"/><rect x=\"185\" y=\"110\" width=\"44\" height=\"50\" fill=\"currentColor\"/><rect x=\"255\" y=\"60\" width=\"44\" height=\"100\" fill=\"currentColor\" opacity=\"0.25\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">70 dari 150 = 46,67%</text><text x=\"67\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Anyam</text><text x=\"137\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Teknologi</text><text x=\"207\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Memasak</text><text x=\"277\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Bengkel</text></svg>",
+   "id": "H698",
+   "integrasi": "TIU × TWK (pemberdayaan warga)",
+   "j": 2,
+   "jenisSalah": {
+    "0": "hitung",
+    "1": "baca data",
+    "3": "hitung",
+    "4": "baca data"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Aritmatika Dasar",
+   "o": [
+    "40%",
+    "43,33%",
+    "46,67%",
+    "50%",
+    "56,67%"
+   ],
+   "po": [
+    "Hasil bila pembilangnya hanya 60 orang.",
+    "Hasil bila gabungan yang dihitung 65 orang.",
+    "Benar — 70 dari 150 peserta sama dengan 46,67%.",
+    "Hasil bila gabungan dianggap 75 orang.",
+    "Hasil bila gabungan yang dihitung 85 orang."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original membaca diagram batang",
+   "t": "Pengurus koperasi mencatat anggota yang mengikuti empat kelas keterampilan selama sebulan seperti tampak pada gambar. Bagian anggota yang memilih kelas Teknologi dan Memasak dari seluruh anggota yang tercatat adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H678 — konteks kelas koperasi dan sudut baca data baru"
+  },
+  {
+   "b": "Tenggat berarti batas waktu terakhir yang ditentukan. Dalam kalimat itu berkas harus diterima sebelum batas waktu yang diumumkan, sehingga sinonim yang tepat adalah batas waktu, bukan jadwal yang berarti daftar waktu kegiatan.",
+   "d": "Mudah",
+   "id": "H699",
+   "j": 1,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Sinonim & Antonim",
+   "o": [
+    "jadwal",
+    "batas waktu",
+    "syarat",
+    "pengumuman",
+    "tahapan"
+   ],
+   "po": [
+    "Jadwal adalah daftar waktu kegiatan, bukan batas terakhir.",
+    "Benar — tenggat berarti batas waktu terakhir.",
+    "Syarat adalah ketentuan yang harus dipenuhi.",
+    "Pengumuman adalah pemberitahuan, bukan batas waktu.",
+    "Tahapan adalah urutan langkah, bukan batas waktu."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original sinonim dalam kalimat",
+   "t": "Berkas lamaran harus diterima panitia sebelum tenggat yang telah diumumkan. Kata yang bersinonim dengan tenggat pada kalimat tersebut adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim"
+  },
+  {
+   "b": "Hubungannya adalah benda terhadap tempat penyimpanannya: arsip kertas disimpan di lemari, sedangkan berkas digital disimpan di folder. Layar menampilkan berkas, kata sandi melindungi akses, jaringan menghubungkan perangkat, dan pencetak mencetak dokumen.",
+   "d": "Sedang",
+   "id": "H700",
+   "j": 0,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Analogi",
+   "o": [
+    "folder",
+    "layar",
+    "kata sandi",
+    "jaringan",
+    "pencetak"
+   ],
+   "po": [
+    "Benar — folder adalah tempat penyimpanan berkas digital.",
+    "Layar menampilkan berkas, bukan menyimpannya.",
+    "Kata sandi melindungi akses, bukan tempat penyimpanan.",
+    "Jaringan menghubungkan perangkat, bukan menyimpan berkas.",
+    "Pencetak menghasilkan cetakan, bukan menyimpan berkas."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original analogi hubungan fungsi",
+   "t": "ARSIP KERTAS : LEMARI = BERKAS DIGITAL : …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H680 — hubungan alat dan hasil diganti hubungan tempat penyimpanan"
+  },
+  {
+   "b": "Sebagian petugas posko adalah relawan terlatih, dan setiap relawan terlatih memakai rompi biru. Karena itu bagian petugas posko tersebut pasti memakai rompi biru, sehingga sebagian petugas posko memakai rompi biru. Kesimpulan tentang semua petugas tidak dapat ditarik.",
+   "d": "Sedang",
+   "id": "H701",
+   "integrasi": "TIU × TKP (logika petugas posko)",
+   "j": 1,
+   "jenisSalah": {
+    "0": "logika",
+    "2": "logika",
+    "3": "logika",
+    "4": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Logika & Silogisme",
+   "o": [
+    "Semua petugas posko memakai rompi biru",
+    "Sebagian petugas posko memakai rompi biru",
+    "Semua pemakai rompi biru adalah petugas posko",
+    "Sebagian relawan terlatih bukan petugas posko",
+    "Tidak ada petugas posko yang memakai rompi biru"
+   ],
+   "po": [
+    "Terlalu umum, hanya sebagian petugas yang diketahui relawan terlatih.",
+    "Benar — sebagian petugas itu relawan terlatih dan pasti berompi biru.",
+    "Premis tidak menyatakan semua pemakai rompi adalah petugas posko.",
+    "Mungkin saja, tetapi tidak pasti dari premis.",
+    "Bertentangan langsung dengan kedua premis."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original silogisme sebagian",
+   "t": "Semua relawan terlatih memakai rompi biru. Sebagian petugas posko adalah relawan terlatih. Kesimpulan yang pasti benar adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H641 — konteks posko dan kuantor sebagian"
+  },
+  {
+   "b": "Banyak titik pada tiga kotak pertama adalah 1, 2, lalu 3, bertambah satu setiap langkah. Kotak berikutnya harus berisi 4 titik, yaitu opsi ketiga.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 320 120\" role=\"img\" aria-label=\"Tiga kotak berurutan berisi satu, dua, dan tiga titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"60\" r=\"7\" fill=\"currentColor\"/><rect x=\"120\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"60\" r=\"7\" fill=\"currentColor\"/><circle cx=\"175\" cy=\"60\" r=\"7\" fill=\"currentColor\"/><rect x=\"230\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"60\" r=\"7\" fill=\"currentColor\"/><circle cx=\"270\" cy=\"60\" r=\"7\" fill=\"currentColor\"/><circle cx=\"290\" cy=\"60\" r=\"7\" fill=\"currentColor\"/></svg>",
+   "gb": "<svg viewBox=\"0 0 320 120\" role=\"img\" aria-label=\"Pembahasan: banyak titik bertambah satu setiap kotak sehingga berikutnya empat titik\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"160\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">1, 2, 3, 4 titik</text><rect x=\"110\" y=\"45\" width=\"100\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"75\" r=\"7\" fill=\"currentColor\"/><circle cx=\"155\" cy=\"75\" r=\"7\" fill=\"currentColor\"/><circle cx=\"175\" cy=\"75\" r=\"7\" fill=\"currentColor\"/><circle cx=\"195\" cy=\"75\" r=\"7\" fill=\"currentColor\"/></svg>",
+   "id": "H702",
+   "j": 2,
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "3": "logika",
+    "4": "logika"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Figural",
+   "o": [
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kotak berisi dua titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"50\" r=\"7\" fill=\"currentColor\"/><circle cx=\"65\" cy=\"50\" r=\"7\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kotak berisi lima titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"35\" r=\"7\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"35\" r=\"7\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"7\" fill=\"currentColor\"/><circle cx=\"30\" cy=\"65\" r=\"7\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"65\" r=\"7\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kotak berisi empat titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"35\" r=\"7\" fill=\"currentColor\"/><circle cx=\"65\" cy=\"35\" r=\"7\" fill=\"currentColor\"/><circle cx=\"35\" cy=\"65\" r=\"7\" fill=\"currentColor\"/><circle cx=\"65\" cy=\"65\" r=\"7\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kotak berisi tiga titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"50\" r=\"7\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"7\" fill=\"currentColor\"/><circle cx=\"70\" cy=\"50\" r=\"7\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kotak berisi enam titik\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"30\" r=\"6\" fill=\"currentColor\"/><circle cx=\"68\" cy=\"30\" r=\"6\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><circle cx=\"68\" cy=\"50\" r=\"6\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"70\" r=\"6\" fill=\"currentColor\"/><circle cx=\"68\" cy=\"70\" r=\"6\" fill=\"currentColor\"/></svg>"
+   ],
+   "po": [
+    "Dua titik mengulang kotak kedua.",
+    "Lima titik melompati satu langkah pola.",
+    "Benar — empat titik melanjutkan urutan 1, 2, 3.",
+    "Tiga titik mengulang kotak ketiga.",
+    "Enam titik melompati dua langkah pola."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original pola figural banyak titik",
+   "t": "Perhatikan urutan kotak pada batang soal. Kotak berikutnya yang melanjutkan pola banyak titik adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H682 — pola jumlah sisi diganti pola banyak titik"
+  },
+  {
+   "b": "Luas taman adalah 10 × 6 = 60 meter persegi. Luas kolam segitiga adalah setengah × 6 × 4 = 12 meter persegi. Luas di luar kolam adalah 60 − 12 = 48 meter persegi.",
+   "d": "Sedang",
+   "id": "H703",
+   "j": 2,
+   "jenisSalah": {
+    "0": "rumus",
+    "1": "hitung",
+    "3": "hitung",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Geometri",
+   "o": [
+    "36 meter persegi",
+    "42 meter persegi",
+    "48 meter persegi",
+    "54 meter persegi",
+    "60 meter persegi"
+   ],
+   "po": [
+    "Hasil bila luas kolam dianggap 24 meter persegi tanpa setengah.",
+    "Hasil bila luas kolam dianggap 18 meter persegi.",
+    "Benar — 60 dikurangi 12 sama dengan 48 meter persegi.",
+    "Hasil bila yang dikurangkan hanya 6 meter persegi.",
+    "Itu luas seluruh taman, kolam belum dikurangkan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original luas gabungan bangun datar",
+   "t": "Sebuah taman berbentuk persegi panjang berukuran 10 meter × 6 meter. Di dalamnya terdapat kolam berbentuk segitiga dengan alas 6 meter dan tinggi 4 meter. Luas taman di luar kolam adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H663 — trapesium dan kolam diganti persegi panjang dan segitiga"
+  },
+  {
+   "b": "Pelayanan yang baik memberi kepastian berdasarkan aturan yang benar, bukan syarat paling ringan atau penjelasan seadanya. Permintaan maaf, kepastian tertulis, pencatatan keluhan, dan penyelarasan informasi di semua kanal menyelesaikan masalah warga saat ini sekaligus mencegah keluhan berulang.",
+   "d": "Sedang",
+   "id": "H704",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Pelayanan Publik",
+   "o": [
+    "Meminta warga mengikuti syarat yang paling ringan agar tidak perlu bolak-balik",
+    "Menyalahkan pengelola situs dan meminta warga menunggu sampai situs diperbaiki",
+    "Meminta maaf, memeriksa aturan terbaru yang berlaku, memberi kepastian tertulis kepada warga, lalu mengusulkan penyelarasan papan pengumuman dan situs serta mencatat keluhannya",
+    "Meminta warga datang lagi minggu depan karena informasi sedang berubah",
+    "Memberi penjelasan lisan seadanya tanpa mencatat keluhan agar antrean cepat bergerak"
+   ],
+   "po": [
+    "Syarat tidak boleh dipilih berdasarkan yang paling ringan.",
+    "Menyalahkan pihak lain tidak memberi kepastian kepada warga.",
+    "Benar — kepastian aturan, catatan keluhan, dan perbaikan informasi.",
+    "Menunda tanpa kepastian merugikan warga yang sudah bolak-balik.",
+    "Penjelasan lisan tanpa catatan mudah menimbulkan perbedaan lagi."
+   ],
+   "s": [
+    2,
+    1,
+    5,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original pelayanan publik",
+   "t": "Beberapa warga mengeluh syarat layanan di papan pengumuman berbeda dengan syarat di situs resmi sehingga mereka bolak-balik melengkapi berkas. Anda petugas layanan yang menerima keluhan itu. Tindakan terbaik adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H684 — gangguan sistem diganti perbedaan informasi syarat"
+  },
+  {
+   "b": "Jejaring kerja yang sehat dibangun dengan kejelasan peran, tenggat, dan komunikasi yang disepakati, bukan saling menunggu atau saling menyalahkan. Kesepakatan tertulis membuat kedua pihak tahu siapa mengerjakan apa dan kapan kabar perkembangan disampaikan.",
+   "d": "Sedang",
+   "id": "H705",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Menunggu mitra berinisiatif karena mereka yang membutuhkan hasil proyek",
+    "Mengirim pengingat keras setiap hari sampai mitra berubah",
+    "Menyusun kesepakatan tertulis tentang penanggung jawab, tenggat tiap tahap, dan kanal pembaruan berkala yang disetujui kedua pihak",
+    "Mengerjakan seluruh bagian mitra sendiri agar proyek tidak terlambat",
+    "Melaporkan mitra kepada pimpinan tanpa membicarakan masalahnya lebih dulu"
+   ],
+   "po": [
+    "Saling menunggu adalah sumber masalahnya.",
+    "Pengingat keras tanpa kesepakatan peran tidak menyelesaikan akar masalah.",
+    "Benar — peran, tenggat, dan kanal komunikasi yang disepakati.",
+    "Mengambil alih semua pekerjaan merusak pembagian tanggung jawab.",
+    "Melapor tanpa komunikasi langsung merusak hubungan kerja sama."
+   ],
+   "s": [
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original jejaring kerja",
+   "t": "Proyek bersama dengan unit mitra sering terlambat karena masing-masing pihak menganggap pihak lain yang akan memberi kabar perkembangan. Anda ditunjuk mengoordinasikan kerja sama itu. Langkah terbaik adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H685 — perbedaan definisi data diganti kejelasan koordinasi"
+  },
+  {
+   "b": "Menghargai keberagaman berarti menilai seseorang dari isi gagasannya, bukan asal daerah atau logatnya. Teguran sopan yang mengembalikan kesempatan bicara melindungi rekan baru dan membangun norma tim yang saling menghormati.",
+   "d": "Sedang",
+   "id": "H706",
+   "j": 3,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Sosial Budaya",
+   "o": [
+    "Ikut tertawa agar suasana rapat tetap cair",
+    "Diam saja karena logat memang bahan candaan yang wajar",
+    "Mengalihkan pembicaraan ke topik lain tanpa menyinggung kejadian itu",
+    "Menegur dengan sopan bahwa yang dinilai adalah isi pendapat, mengajak rekan baru melanjutkan bicaranya, dan mengingatkan tim untuk menghargai perbedaan",
+    "Meminta rekan baru berlatih menghilangkan logatnya sebelum rapat berikutnya"
+   ],
+   "po": [
+    "Ikut menertawakan memperkuat perundungan.",
+    "Diam membiarkan rekan kehilangan kesempatan berpendapat.",
+    "Mengalihkan topik tidak memulihkan kesempatan bicara rekan itu.",
+    "Benar — teguran sopan dan kesempatan bicara dikembalikan.",
+    "Meminta menghilangkan logat menempatkan beban pada korban ejekan."
+   ],
+   "s": [
+    1,
+    2,
+    3,
+    5,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original sosial budaya di tempat kerja",
+   "t": "Dalam rapat, beberapa rekan menertawakan logat bicara rekan baru yang berasal dari daerah lain sehingga ia berhenti menyampaikan pendapat. Sikap terbaik Anda adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Data pribadi warga harus dibatasi hanya kepada yang berwenang. Melaporkan agar akses segera dibatasi dan ditelusuri melindungi data tanpa menyebarkannya lebih jauh. Mengunduh, mengumumkan tautan, atau menghapus tanpa catatan justru memperbesar risiko dan menghilangkan jejak pemeriksaan.",
+   "d": "Sulit",
+   "id": "H707",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Mengunduh salinannya untuk berjaga-jaga bila folder itu dihapus",
+    "Membiarkannya karena folder itu dibuat oleh unit lain",
+    "Segera melaporkan kepada pengelola sistem agar akses dibatasi, tanpa mengunduh atau menyebarkan isinya, dan meminta penelusuran siapa saja yang telah mengaksesnya",
+    "Mengumumkan tautan folder itu di grup pegawai agar semua waspada",
+    "Menghapus folder itu sendiri tanpa memberi tahu siapa pun"
+   ],
+   "po": [
+    "Mengunduh memperbanyak salinan data pribadi yang tidak Anda perlukan.",
+    "Membiarkan berarti risiko kebocoran terus berlangsung.",
+    "Benar — batasi akses lewat pengelola dan telusuri aksesnya.",
+    "Mengumumkan tautan menyebarkan akses ke lebih banyak orang.",
+    "Menghapus sendiri menghilangkan jejak dan bisa mengganggu layanan."
+   ],
+   "s": [
+    1,
+    2,
+    5,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original keamanan data pribadi",
+   "t": "Anda menemukan folder bersama berisi daftar nama dan nomor induk kependudukan warga yang dapat dibuka seluruh pegawai, padahal hanya petugas tertentu yang memerlukannya. Tindakan terbaik adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H687 — unggahan ke layanan luar diganti folder bersama internal"
+  },
+  {
+   "b": "Profesionalisme berarti jujur tentang batas kemampuan sambil tetap bertanggung jawab menyelesaikan tugas. Belajar cepat, meminta pendampingan, dan meninjau hasil bersama ahli menjaga mutu pekerjaan tanpa membebankan tugas secara diam-diam kepada orang lain.",
+   "d": "Sedang",
+   "id": "H708",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Profesionalisme",
+   "o": [
+    "Menolak tugas itu karena bukan bidang keahlian Anda",
+    "Mengerjakannya asal selesai tanpa memberi tahu siapa pun tentang keterbatasan Anda",
+    "Menyampaikan keterbatasan Anda secara jujur, mempelajari dasar yang diperlukan, meminta pendampingan atau peninjauan dari rekan ahli, dan tetap bertanggung jawab atas tenggatnya",
+    "Menyerahkan tugas itu diam-diam kepada rekan ahli yang sedang sibuk",
+    "Meminta tenggat diperpanjang tanpa batas sampai Anda benar-benar ahli"
+   ],
+   "po": [
+    "Menolak mentah-mentah tidak menunjukkan tanggung jawab.",
+    "Asal selesai berisiko menghasilkan pekerjaan bermutu buruk.",
+    "Benar — jujur, belajar, minta pendampingan, tetap bertanggung jawab.",
+    "Menyerahkan diam-diam membebani rekan tanpa kesepakatan.",
+    "Perpanjangan tanpa batas mengabaikan kebutuhan mendesak tugas itu."
+   ],
+   "s": [
+    2,
+    1,
+    5,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original profesionalisme",
+   "t": "Anda diberi tugas mendesak yang membutuhkan keterampilan yang belum Anda kuasai, sedangkan rekan yang ahli sedang menangani pekerjaan lain. Sikap paling profesional adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Profesionalisme"
+  },
+  {
+   "b": "Hubungan keluarga dengan peserta pengadaan adalah konflik kepentingan. Mengungkapkannya dan mundur dari penilaian secara tercatat menjaga objektivitas proses dan kepercayaan publik, meskipun Anda merasa mampu bersikap adil.",
+   "d": "Sulit",
+   "id": "H709",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Anti Korupsi",
+   "o": [
+    "Tetap menilai penawaran itu karena Anda yakin dapat bersikap adil",
+    "Membantu saudara Anda menyusun penawaran yang lebih baik dari pesaing",
+    "Mengungkapkan hubungan keluarga itu kepada pimpinan panitia, mengundurkan diri dari penilaian pengadaan tersebut, dan memastikan pengunduran diri Anda tercatat",
+    "Merahasiakan hubungan itu agar proses terlihat bersih",
+    "Meminta saudara Anda mundur dengan imbalan bantuan pada pengadaan berikutnya"
+   ],
+   "po": [
+    "Keyakinan pribadi tidak menghilangkan konflik kepentingan.",
+    "Membantu peserta adalah penyalahgunaan kedudukan.",
+    "Benar — ungkapkan konflik kepentingan dan mundur secara tercatat.",
+    "Merahasiakan justru membuat proses tidak bersih.",
+    "Imbalan pada pengadaan berikutnya adalah bentuk keberpihakan."
+   ],
+   "s": [
+    3,
+    1,
+    5,
+    2,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original konflik kepentingan pengadaan",
+   "t": "Anda menjadi anggota panitia pengadaan dan mengetahui perusahaan milik saudara kandung Anda ikut mengajukan penawaran. Tindakan yang paling tepat adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Orisinal — Anti Korupsi"
+  },
+  {
+   "b": "Kebocoran informasi yang tidak disengaja harus segera dihentikan, diketahui jangkauannya, dan dilaporkan sesuai prosedur agar dampaknya dapat dinilai. Melanjutkan berbagi hanya dengan jendela yang tepat mencegah kejadian berulang tanpa membatalkan pekerjaan secara berlebihan.",
+   "d": "Sedang",
+   "id": "H710",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Melanjutkan rapat seolah tidak terjadi apa-apa agar peserta tidak curiga",
+    "Segera menghentikan berbagi layar, menutup dokumen itu, memeriksa siapa saja peserta rapat, melaporkan kejadian tersebut sesuai prosedur, lalu melanjutkan dengan berbagi jendela yang tepat",
+    "Menghapus dokumen itu dari komputer agar tidak ada bukti",
+    "Meminta semua peserta melupakan apa yang mereka lihat tanpa tindak lanjut",
+    "Keluar dari rapat dan membatalkan seluruh pembahasan hari itu"
+   ],
+   "po": [
+    "Membiarkan berarti paparan informasi berlanjut.",
+    "Benar — hentikan paparan, periksa peserta, laporkan, lanjutkan dengan aman.",
+    "Menghapus bukti menghalangi penilaian dampak.",
+    "Permintaan melupakan tanpa tindak lanjut tidak melindungi informasi.",
+    "Membatalkan semua pembahasan berlebihan dan tidak menilai dampak."
+   ],
+   "s": [
+    2,
+    5,
+    1,
+    3,
+    4
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original keamanan rapat daring",
+   "t": "Saat berbagi layar dalam rapat daring, dokumen internal yang tidak berkaitan dengan rapat ikut tampil dan mungkin terlihat peserta dari luar unit. Tindakan terbaik adalah …",
+   "tgl": "2026-12-12",
+   "turunan": "Turunan H667 — pesan penipuan diganti kebocoran berbagi layar"
   }
  ],
  "otomatis": {
