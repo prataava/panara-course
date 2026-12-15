@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-15",
+ "diperbarui": "2026-12-16",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -256,6 +256,13 @@
   },
   {
    "tanggal": "2026-12-15",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2026-12-16",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -24902,6 +24909,632 @@
     2,
     1
    ]
+  },
+  {
+   "b": "BPUPKI bersidang pada 1945 untuk menyelidiki persiapan kemerdekaan, termasuk merumuskan dasar negara dan rancangan undang-undang dasar. Setelah proklamasi, PPKI yang bersidang pada 18 Agustus 1945 mengesahkan Undang-Undang Dasar 1945 serta memilih Presiden dan Wakil Presiden, sehingga label museum mencampuradukkan dua badan yang berbeda.",
+   "d": "Sedang",
+   "id": "H771",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Sejarah Perjuangan",
+   "o": [
+    "Tepat, karena kedua tugas itu memang dikerjakan BPUPKI",
+    "Tidak tepat, karena perumusan dasar negara dikerjakan BPUPKI, sedangkan pengesahan Undang-Undang Dasar serta pemilihan Presiden dan Wakil Presiden dikerjakan PPKI",
+    "Tepat, karena PPKI dibentuk sebelum sidang pertama BPUPKI",
+    "Tidak tepat, karena dasar negara baru dirumuskan setelah pengesahan Undang-Undang Dasar",
+    "Tepat, karena BPUPKI berubah nama menjadi PPKI tanpa pergantian tugas"
+   ],
+   "po": [
+    "Keliru — BPUPKI tidak mengesahkan Undang-Undang Dasar pada 18 Agustus 1945.",
+    "Benar — tugas perumusan dan pengesahan dikerjakan dua badan berbeda, BPUPKI dan PPKI.",
+    "Keliru — PPKI dibentuk sesudah BPUPKI menyelesaikan pekerjaannya.",
+    "Keliru — rumusan dasar negara lahir dalam sidang BPUPKI sebelum proklamasi.",
+    "Keliru — PPKI adalah badan tersendiri, bukan sekadar pergantian nama BPUPKI."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah label museum menulis: “Badan yang merumuskan dasar negara pada sidang Mei–Juni 1945 adalah badan yang sama yang pada 18 Agustus 1945 mengesahkan Undang-Undang Dasar dan memilih Presiden serta Wakil Presiden.” Penilaian yang paling tepat atas label itu adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Sejarah Perjuangan"
+  },
+  {
+   "b": "Salah satu pilar adalah Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Di dalamnya ditegaskan Indonesia adalah negara hukum, sehingga pejabat pun wajib tunduk pada konstitusi dan putusan pengadilan yang berkekuatan hukum tetap; alasan stabilitas tidak membenarkan pengabaian hukum.",
+   "d": "Sedang",
+   "id": "H772",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pilar Negara",
+   "o": [
+    "Pancasila, karena pejabat itu tidak bermusyawarah dengan warga",
+    "Bhinneka Tunggal Ika, karena putusan pengadilan mencerminkan keberagaman",
+    "Negara Kesatuan Republik Indonesia, karena daerah tidak boleh memiliki pejabat sendiri",
+    "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, karena negara hukum menuntut semua pihak tunduk pada konstitusi dan putusan pengadilan",
+    "Pancasila, karena stabilitas selalu lebih penting daripada hukum"
+   ],
+   "po": [
+    "Kurang tepat — persoalan utamanya bukan ketiadaan musyawarah.",
+    "Keliru — keberagaman bukan inti pelanggaran pada kasus ini.",
+    "Keliru — daerah tetap memiliki pejabat dalam negara kesatuan.",
+    "Benar — supremasi konstitusi dan negara hukum mewajibkan kepatuhan pada putusan pengadilan.",
+    "Keliru — stabilitas tidak mengalahkan kewajiban menaati hukum."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang pejabat daerah menolak melaksanakan putusan pengadilan yang sudah berkekuatan hukum tetap dengan alasan putusan itu mengganggu stabilitas daerah. Ditinjau dari empat pilar kehidupan berbangsa dan bernegara, tindakan itu terutama bertentangan dengan pilar …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Pilar Negara"
+  },
+  {
+   "b": "Kalimat yang efektif menghindari pengulangan makna seperti “para hadirin sekalian” dan bentuk tidak baku “dipersilahkan”. “Hadirin dipersilakan menempati tempat duduk yang telah disediakan” ringkas, baku, dan maknanya jelas.",
+   "d": "Mudah",
+   "id": "H773",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C3",
+   "m": "Bahasa Indonesia",
+   "o": [
+    "Para hadirin sekalian dipersilakan untuk menempati tempat duduknya masing-masing.",
+    "Hadirin dipersilakan menempati tempat duduk yang telah disediakan.",
+    "Kepada para hadirin sekalian, kami persilakan untuk duduk di tempatnya.",
+    "Hadirin sekalian yang terhormat dipersilakan supaya menempati kursi-kursi yang ada.",
+    "Para hadirin dipersilahkan menempati tempat duduk yang disediakan panitia."
+   ],
+   "po": [
+    "Kurang efektif — “para”, “hadirin”, dan “sekalian” mengulang makna jamak.",
+    "Benar — ringkas, baku, dan tidak bertele-tele.",
+    "Kurang efektif — susunannya berputar dan kurang langsung.",
+    "Kurang efektif — “sekalian” dan “supaya” membuat kalimat tidak ringkas.",
+    "Keliru — bentuk bakunya “dipersilakan”, bukan “dipersilahkan”."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Kalimat berikut yang paling efektif dan baku untuk dibacakan pembawa acara adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Bahasa Indonesia"
+  },
+  {
+   "b": "Integritas berarti konsisten pada aturan dan keadilan meskipun ada tekanan dari atasan. Melompati antrean merugikan warga lain dan membuka praktik nepotisme. Penolakan yang santun disertai tawaran bantuan yang sah menjaga prosedur sekaligus hubungan kerja.",
+   "d": "Sulit",
+   "id": "H774",
+   "j": 2,
+   "k": "TWK",
+   "lvl": "C5",
+   "m": "Integritas",
+   "o": [
+    "Menuruti permintaan itu karena perintah atasan wajib dilaksanakan",
+    "Mendahulukan berkas itu tetapi mencatatnya sebagai berkas paling awal agar tampak wajar",
+    "Menolak secara santun, menjelaskan bahwa antrean adalah wujud keadilan layanan, dan menawarkan membantu memastikan berkas kerabat itu lengkap agar tidak tertunda saat gilirannya tiba",
+    "Meminta imbalan kecil sebagai kompensasi atas risiko melanggar prosedur",
+    "Mengabaikan semua berkas hari itu agar tidak ada pihak yang diistimewakan"
+   ],
+   "po": [
+    "Keliru — perintah yang melanggar prosedur tidak wajib dituruti.",
+    "Keliru — memalsukan catatan antrean adalah ketidakjujuran.",
+    "Benar — menolak pengistimewaan sambil tetap membantu secara sah adalah integritas.",
+    "Keliru — meminta imbalan adalah gratifikasi yang dilarang.",
+    "Keliru — menghentikan layanan merugikan semua warga dan tidak menyelesaikan masalah."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Atasan meminta Anda mendahulukan berkas kerabatnya yang baru masuk, melompati puluhan berkas warga yang sudah mengantre sesuai prosedur, dengan alasan “ini hanya soal urutan, tidak merugikan negara”. Sikap yang paling mencerminkan integritas adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Integritas"
+  },
+  {
+   "b": "Sila keempat menekankan musyawarah yang dipimpin hikmat kebijaksanaan, bukan sekadar kemenangan suara terbanyak. Keputusan itu juga harus selaras dengan sila kelima tentang keadilan sosial, sehingga hak kelompok minoritas yang ikut bergotong royong tetap dihormati dalam pembagian dana.",
+   "d": "Sedang",
+   "id": "H775",
+   "j": 3,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "Pancasila",
+   "o": [
+    "Menyetujui usulan mayoritas karena musyawarah berarti suara terbanyak selalu menang",
+    "Membatalkan musyawarah dan menyerahkan keputusan sepenuhnya kepada kepala dusun",
+    "Menggunakan dana hanya untuk kelompok minoritas sebagai bentuk pembalasan",
+    "Mencari mufakat yang membagi dana secara adil dan tetap menghormati hak kelompok minoritas, karena kerakyatan yang dipimpin hikmat kebijaksanaan tidak boleh menindas keadilan sosial",
+    "Menunda penggunaan dana selamanya agar tidak ada pihak yang kecewa"
+   ],
+   "po": [
+    "Keliru — musyawarah Pancasila bukan tirani mayoritas.",
+    "Keliru — menyerahkan sepihak meniadakan musyawarah warga.",
+    "Keliru — pembalasan tidak mencerminkan keadilan bagi semua.",
+    "Benar — mufakat yang adil memadukan sila keempat dan sila kelima.",
+    "Keliru — penundaan tanpa batas mengabaikan kebutuhan warga."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Dalam musyawarah dusun, mayoritas warga mengusulkan agar dana kegiatan dipakai seluruhnya untuk perayaan kelompok mayoritas, sedangkan kelompok minoritas yang juga ikut bergotong royong tidak memperoleh bagian. Keputusan yang paling sesuai dengan Pancasila adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Pancasila"
+  },
+  {
+   "b": "Indonesia adalah negara kesatuan, bukan federasi. Daerah memperoleh otonomi untuk mengatur urusan pemerintahan tertentu, tetapi urusan absolut seperti moneter dan mata uang tetap menjadi kewenangan pemerintah pusat, sehingga alat pembayaran lokal yang menggantikan mata uang nasional tidak sah.",
+   "d": "Sedang",
+   "id": "H776",
+   "j": 1,
+   "k": "TWK",
+   "lvl": "C4",
+   "m": "NKRI & Bhinneka Tunggal Ika",
+   "o": [
+    "Sah, karena otonomi daerah memberi kewenangan penuh atas semua urusan di wilayahnya",
+    "Tidak sah, karena urusan moneter dan mata uang adalah kewenangan pemerintah pusat, sedangkan otonomi daerah dijalankan tetap dalam bingkai negara kesatuan",
+    "Sah, asalkan alat pembayaran lokal itu dicetak dengan gambar pahlawan nasional",
+    "Tidak sah hanya bila daerah lain keberatan dengan rencana tersebut",
+    "Sah, karena setiap daerah berdaulat penuh seperti negara bagian dalam federasi"
+   ],
+   "po": [
+    "Keliru — otonomi daerah tidak mencakup urusan absolut pemerintah pusat.",
+    "Benar — moneter adalah kewenangan pusat dalam negara kesatuan.",
+    "Keliru — gambar pada alat pembayaran tidak mengubah kewenangan hukumnya.",
+    "Keliru — ketidakabsahan tidak bergantung pada keberatan daerah lain.",
+    "Keliru — daerah di Indonesia bukan negara bagian yang berdaulat penuh."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah pemerintah daerah berencana menerbitkan alat pembayaran lokal yang wajib diterima untuk semua transaksi di wilayahnya dan menolak mata uang nasional. Penilaian yang tepat berdasarkan konsep Negara Kesatuan Republik Indonesia adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — NKRI & Bhinneka Tunggal Ika"
+  },
+  {
+   "b": "Kulit adalah lapisan pelindung terluar yang membungkus buah. Hubungan yang sama terdapat pada cangkang sebagai lapisan pelindung terluar yang membungkus telur, sehingga pasangan yang tepat adalah telur.",
+   "d": "Mudah",
+   "id": "H777",
+   "j": 1,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Analogi",
+   "o": [
+    "AYAM",
+    "TELUR",
+    "SARANG",
+    "BULU",
+    "PARUH"
+   ],
+   "po": [
+    "Keliru — ayam adalah hewan, bukan benda yang dibungkus cangkang.",
+    "Benar — cangkang membungkus dan melindungi telur seperti kulit membungkus buah.",
+    "Keliru — sarang adalah tempat, bukan isi yang dilindungi cangkang.",
+    "Keliru — bulu menutupi tubuh unggas, bukan dibungkus cangkang.",
+    "Keliru — paruh adalah bagian tubuh unggas, bukan isi cangkang."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "KULIT : BUAH = CANGKANG : …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Verbal: Analogi"
+  },
+  {
+   "b": "Luas taman seluruhnya adalah 20 × 14 = 280 m². Luas kolam adalah π × r × r = 22 per 7 × 7 × 7 = 154 m². Luas taman di luar kolam adalah selisihnya, yaitu 280 − 154 = 126 m².",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Persegi panjang 20 meter kali 14 meter dengan lingkaran berjari-jari 7 meter di tengahnya\"><rect x=\"40\" y=\"30\" width=\"240\" height=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"100\" r=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"100\" x2=\"210\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"195\" fill=\"currentColor\" font-size=\"14\">20 m</text><text x=\"285\" y=\"105\" fill=\"currentColor\" font-size=\"14\">14 m</text><text x=\"168\" y=\"92\" fill=\"currentColor\" font-size=\"13\">r = 7 m</text></svg>",
+   "gb": "<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Pembahasan luas persegi panjang 280 meter persegi dikurangi luas lingkaran 154 meter persegi sama dengan 126 meter persegi\"><rect x=\"40\" y=\"30\" width=\"240\" height=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"100\" r=\"50\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"60\" y=\"60\" fill=\"currentColor\" font-size=\"13\">280 m²</text><text x=\"132\" y=\"105\" fill=\"currentColor\" font-size=\"13\">154 m²</text><text x=\"95\" y=\"198\" fill=\"currentColor\" font-size=\"14\">280 − 154 = 126 m²</text></svg>",
+   "id": "H778",
+   "j": 2,
+   "jenisSalah": {
+    "0": "hitung",
+    "1": "hitung",
+    "3": "baca data",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Geometri",
+   "o": [
+    "106 m²",
+    "116 m²",
+    "126 m²",
+    "154 m²",
+    "280 m²"
+   ],
+   "po": [
+    "Keliru — hasil ini muncul bila luas kolam dihitung terlalu besar.",
+    "Keliru — selisihnya sepuluh meter persegi dari hasil yang benar.",
+    "Benar — 280 dikurangi 154 sama dengan 126 meter persegi.",
+    "Keliru — 154 meter persegi adalah luas kolam, bukan luas di luarnya.",
+    "Keliru — 280 meter persegi adalah luas taman sebelum dikurangi kolam."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah taman berbentuk persegi panjang berukuran 20 m × 14 m. Di tengahnya dibuat kolam berbentuk lingkaran berjari-jari 7 m seperti pada gambar. Luas taman di luar kolam adalah … (gunakan π = 22 per 7)",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Geometri"
+  },
+  {
+   "b": "Laten berarti tersembunyi atau belum tampak, tetapi berpotensi muncul. Retakan itu sudah ada sebelum gempa, hanya belum terlihat, sehingga makna terdekatnya adalah tersembunyi.",
+   "d": "Mudah",
+   "id": "H779",
+   "j": 1,
+   "k": "TIU",
+   "lvl": "C3",
+   "m": "Verbal: Sinonim & Antonim",
+   "o": [
+    "tampak jelas",
+    "tersembunyi",
+    "sangat lebar",
+    "baru terjadi",
+    "tidak berbahaya"
+   ],
+   "po": [
+    "Keliru — tampak jelas adalah lawan makna laten.",
+    "Benar — laten berarti tersembunyi dan belum menampakkan diri.",
+    "Keliru — lebar berkaitan dengan ukuran, bukan keterlihatan.",
+    "Keliru — retakan laten sudah ada sebelumnya, bukan baru terjadi.",
+    "Keliru — laten tidak menyatakan tingkat bahaya."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "“Retakan laten pada fondasi itu baru terlihat setelah gempa kecil mengguncang gedung.” Kata “laten” pada kalimat tersebut paling dekat maknanya dengan …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim"
+  },
+  {
+   "b": "Premis kedua menyatakan sebagian yang wajib tes kesehatan juga dijadwalkan wawancara, sehingga sebagian peserta wawancara pasti berasal dari kelompok wajib tes kesehatan. Kesimpulan lain memperluas kata “sebagian” menjadi “semua” atau membalik hubungan tanpa dasar.",
+   "d": "Sedang",
+   "id": "H780",
+   "j": 1,
+   "jenisSalah": {
+    "0": "logika",
+    "2": "logika",
+    "3": "logika",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Logika & Silogisme",
+   "o": [
+    "Semua peserta yang lulus seleksi administrasi dijadwalkan wawancara pada hari yang sama",
+    "Sebagian peserta yang dijadwalkan wawancara adalah peserta yang wajib mengikuti tes kesehatan",
+    "Semua peserta yang mengikuti wawancara pasti lulus seleksi administrasi",
+    "Tidak ada peserta lulus administrasi yang mengikuti wawancara",
+    "Sebagian peserta yang lulus administrasi tidak wajib mengikuti tes kesehatan"
+   ],
+   "po": [
+    "Keliru — “sebagian” tidak dapat diperluas menjadi “semua”.",
+    "Benar — kesimpulan ini persis membaca hubungan sebagian pada premis kedua.",
+    "Keliru — premis tidak menyatakan semua peserta wawancara lulus administrasi.",
+    "Keliru — premis justru membuka kemungkinan ada yang mengikuti keduanya.",
+    "Keliru — premis pertama mewajibkan semua yang lulus administrasi mengikuti tes kesehatan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Semua peserta yang lulus seleksi administrasi wajib mengikuti tes kesehatan. Sebagian peserta yang wajib mengikuti tes kesehatan juga dijadwalkan mengikuti wawancara pada hari yang sama. Kesimpulan yang pasti benar adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Logika & Silogisme"
+  },
+  {
+   "b": "Polanya adalah kali dua lalu tambah bilangan yang naik berurutan: 3 × 2 + 1 = 7, 7 × 2 + 2 = 16, 16 × 2 + 3 = 35, dan 35 × 2 + 4 = 74. Berikutnya 74 × 2 + 5 = 153.",
+   "d": "Sedang",
+   "id": "H781",
+   "j": 2,
+   "jenisSalah": {
+    "0": "konsep",
+    "1": "logika",
+    "3": "hitung",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Deret & Pola Bilangan",
+   "o": [
+    "148",
+    "149",
+    "153",
+    "157",
+    "160"
+   ],
+   "po": [
+    "Keliru — 148 hanya menggandakan 74 tanpa tambahan pola.",
+    "Keliru — tambahan satu tidak mengikuti kenaikan tambahan pola.",
+    "Benar — 74 kali dua ditambah lima sama dengan 153.",
+    "Keliru — tambahan sembilan melompati urutan tambahan pola.",
+    "Keliru — hasil ini tidak mengikuti pola kali dua tambah berurutan."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Sebuah papan skor elektronik menampilkan urutan bilangan 3, 7, 16, 35, 74, … yang dihasilkan oleh aturan tetap yang sama pada setiap langkahnya. Apabila aturan papan skor itu tidak berubah, tampilan sesudah 74 adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Deret & Pola Bilangan"
+  },
+  {
+   "b": "Jumlah sisi bangun bertambah satu setiap langkah: segitiga, segiempat, lalu segilima, sehingga berikutnya segienam. Jumlah titik di dalamnya juga bertambah satu: satu, dua, tiga, sehingga berikutnya empat titik. Gambar yang memenuhi kedua pola adalah segienam dengan empat titik.",
+   "d": "Sedang",
+   "g": "<svg viewBox=\"0 0 360 140\" role=\"img\" aria-label=\"Tiga gambar berurutan: segitiga dengan satu titik, segiempat dengan dua titik, segilima dengan tiga titik\"><polygon points=\"60,25 100,105 20,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"85\" r=\"5\" fill=\"currentColor\"/><rect x=\"150\" y=\"30\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"70\" r=\"5\" fill=\"currentColor\"/><circle cx=\"205\" cy=\"70\" r=\"5\" fill=\"currentColor\"/><polygon points=\"300,22 343,53 327,104 273,104 257,53\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"72\" r=\"5\" fill=\"currentColor\"/><circle cx=\"300\" cy=\"60\" r=\"5\" fill=\"currentColor\"/><circle cx=\"318\" cy=\"72\" r=\"5\" fill=\"currentColor\"/></svg>",
+   "gb": "<svg viewBox=\"0 0 160 160\" role=\"img\" aria-label=\"Pembahasan: segienam dengan empat titik melanjutkan pola sisi dan titik yang bertambah satu\"><polygon points=\"80,18 132,48 132,108 80,138 28,108 28,48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"66\" r=\"5\" fill=\"currentColor\"/><circle cx=\"98\" cy=\"66\" r=\"5\" fill=\"currentColor\"/><circle cx=\"62\" cy=\"92\" r=\"5\" fill=\"currentColor\"/><circle cx=\"98\" cy=\"92\" r=\"5\" fill=\"currentColor\"/></svg>",
+   "id": "H782",
+   "j": 1,
+   "jenisSalah": {
+    "0": "baca data",
+    "2": "baca data",
+    "3": "logika",
+    "4": "baca data"
+   },
+   "k": "TIU",
+   "lvl": "C4",
+   "m": "Figural",
+   "o": [
+    "<svg viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Segienam dengan tiga titik\"><polygon points=\"60,15 99,37 99,82 60,105 21,82 21,37\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"60\" r=\"5\" fill=\"currentColor\"/><circle cx=\"60\" cy=\"48\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"60\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Segienam dengan empat titik\"><polygon points=\"60,15 99,37 99,82 60,105 21,82 21,37\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"50\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"50\" r=\"5\" fill=\"currentColor\"/><circle cx=\"45\" cy=\"72\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"72\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Segilima dengan empat titik\"><polygon points=\"60,15 103,46 86,97 34,97 17,46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"55\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"55\" r=\"5\" fill=\"currentColor\"/><circle cx=\"45\" cy=\"78\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"78\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Segitujuh dengan empat titik\"><polygon points=\"60,12 95,28 108,62 88,95 32,95 12,62 25,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"52\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"52\" r=\"5\" fill=\"currentColor\"/><circle cx=\"45\" cy=\"74\" r=\"5\" fill=\"currentColor\"/><circle cx=\"75\" cy=\"74\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "<svg viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Segienam dengan lima titik\"><polygon points=\"60,15 99,37 99,82 60,105 21,82 21,37\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"42\" r=\"5\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"58\" r=\"5\" fill=\"currentColor\"/><circle cx=\"78\" cy=\"58\" r=\"5\" fill=\"currentColor\"/><circle cx=\"48\" cy=\"78\" r=\"5\" fill=\"currentColor\"/><circle cx=\"72\" cy=\"78\" r=\"5\" fill=\"currentColor\"/></svg>"
+   ],
+   "po": [
+    "Keliru — sisinya benar enam, tetapi titiknya baru tiga.",
+    "Benar — segienam dengan empat titik melanjutkan kedua pola.",
+    "Keliru — titiknya empat, tetapi bangunnya masih segilima.",
+    "Keliru — bangun melompat menjadi segitujuh, melewati segienam.",
+    "Keliru — sisinya enam, tetapi titiknya lima sehingga melompati pola."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Perhatikan pola gambar berikut. Gambar berikutnya yang melanjutkan pola adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Figural"
+  },
+  {
+   "b": "Total dana tahun ini adalah 45 + 30 + 15 + 10 = 100 juta rupiah, dan pendidikan memperoleh 30 juta rupiah. Karena proporsi tetap sedangkan total naik 20 persen, alokasi pendidikan ikut naik 20 persen menjadi 30 × 120 persen = 36 juta rupiah.",
+   "d": "Sulit",
+   "g": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Diagram batang alokasi dana desa: pembangunan 45, pendidikan 30, kesehatan 15, operasional 10 juta rupiah\"><line x1=\"45\" y1=\"175\" x2=\"340\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"65\" y=\"67\" width=\"45\" height=\"108\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"135\" y=\"103\" width=\"45\" height=\"72\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"205\" y=\"139\" width=\"45\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><rect x=\"275\" y=\"151\" width=\"45\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><text x=\"78\" y=\"58\" fill=\"currentColor\" font-size=\"14\">45</text><text x=\"148\" y=\"94\" fill=\"currentColor\" font-size=\"14\">30</text><text x=\"218\" y=\"130\" fill=\"currentColor\" font-size=\"14\">15</text><text x=\"288\" y=\"142\" fill=\"currentColor\" font-size=\"14\">10</text><text x=\"52\" y=\"195\" fill=\"currentColor\" font-size=\"12\">Pembangunan</text><text x=\"132\" y=\"195\" fill=\"currentColor\" font-size=\"12\">Pendidikan</text><text x=\"205\" y=\"195\" fill=\"currentColor\" font-size=\"12\">Kesehatan</text><text x=\"272\" y=\"195\" fill=\"currentColor\" font-size=\"12\">Operasional</text></svg>",
+   "gb": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Pembahasan: pendidikan 30 dari total 100, naik 20 persen menjadi 36 juta rupiah\"><line x1=\"45\" y1=\"175\" x2=\"340\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"65\" y=\"67\" width=\"45\" height=\"108\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><rect x=\"135\" y=\"89\" width=\"45\" height=\"86\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"205\" y=\"139\" width=\"45\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><rect x=\"275\" y=\"151\" width=\"45\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\"/><text x=\"140\" y=\"78\" fill=\"currentColor\" font-size=\"15\">30 → 36</text><text x=\"120\" y=\"205\" fill=\"currentColor\" font-size=\"13\">30 × 120 persen = 36 juta rupiah</text></svg>",
+   "id": "H783",
+   "integrasi": "TIU × TWK (anggaran desa dan keadilan sosial)",
+   "j": 2,
+   "jenisSalah": {
+    "0": "hitung",
+    "1": "hitung",
+    "3": "konsep",
+    "4": "konsep"
+   },
+   "k": "TIU",
+   "lvl": "C5",
+   "m": "Aritmatika Dasar",
+   "o": [
+    "32 juta rupiah",
+    "34 juta rupiah",
+    "36 juta rupiah",
+    "50 juta rupiah",
+    "60 juta rupiah"
+   ],
+   "po": [
+    "Keliru — kenaikan dua juta tidak sama dengan 20 persen dari 30 juta.",
+    "Keliru — hasil ini memakai kenaikan yang terlalu kecil.",
+    "Benar — 30 juta naik 20 persen menjadi 36 juta rupiah.",
+    "Keliru — 50 juta menambahkan seluruh kenaikan total ke pendidikan saja.",
+    "Keliru — 60 juta menggandakan alokasi pendidikan tanpa dasar."
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Diagram menunjukkan alokasi dana desa tahun ini dalam juta rupiah. Tahun depan total dana naik 20 persen dan musyawarah desa memutuskan proporsi tiap bidang tetap sama agar pembagian tetap adil. Alokasi bidang pendidikan tahun depan adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Aritmatika Dasar"
+  },
+  {
+   "b": "Pelayanan publik yang baik memberi akses yang setara, termasuk bantuan bagi warga yang terkendala teknologi, tanpa melanggar ketentuan antrean. Membantu secara manual sesuai ketentuan prioritas dan memberi kepastian urutan adalah sikap paling tepat.",
+   "d": "Sedang",
+   "id": "H784",
+   "j": 4,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Pelayanan Publik",
+   "o": [
+    "Memintanya pulang dan mencoba aplikasi lagi di rumah",
+    "Membiarkannya menunggu di luar tanpa kepastian karena aturan antrean daring berlaku untuk semua",
+    "Memintanya menitipkan berkas kepada warga lain yang sudah mendapat nomor",
+    "Mendahulukannya melewati semua antrean tanpa mencatatnya dalam sistem",
+    "Menyambutnya, membantunya mengambil nomor antrean secara manual sesuai ketentuan layanan prioritas, dan memastikan ia memahami urutan serta perkiraan waktu layanannya"
+   ],
+   "po": [
+    "Tidak tepat — memulangkan warga mengabaikan haknya atas layanan.",
+    "Kurang tepat — aturan diterapkan kaku tanpa bantuan bagi yang terkendala.",
+    "Tidak tepat — menitipkan berkas berisiko dan tidak menyelesaikan kendalanya.",
+    "Kurang tepat — mendahulukan tanpa pencatatan melanggar ketertiban antrean.",
+    "Benar — bantuan akses dan kepastian antrean sesuai ketentuan adalah pelayanan prima."
+   ],
+   "s": [
+    1,
+    2,
+    1,
+    3,
+    5
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Seorang warga lanjut usia datang ke kantor Anda karena gagal mengambil nomor antrean melalui aplikasi, sedangkan loket sedang penuh dan antrean mengular. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Pelayanan Publik"
+  },
+  {
+   "b": "Jejaring kerja menuntut komunikasi aktif dan solusi bersama, bukan saling menyalahkan atau mengarang data. Menghubungi melalui jalur lain, menjelaskan dampak tenggat, dan memudahkan pengiriman menjaga mutu laporan sekaligus hubungan antarunit.",
+   "d": "Sedang",
+   "id": "H785",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Jejaring Kerja",
+   "o": [
+    "Mengarang data bagian unit mitra agar laporan tampak lengkap",
+    "Menyerahkan laporan tanpa bagian itu tanpa memberi tahu siapa pun",
+    "Menghubungi unit mitra melalui jalur lain dan atasan penghubung, menyampaikan tenggat serta dampak keterlambatan, menawarkan format ringkas agar pengiriman lebih mudah, dan menyiapkan bagian Anda sebaik mungkin",
+    "Menyalahkan unit mitra dalam laporan agar pembaca tahu siapa yang salah",
+    "Menunggu sampai besok karena keterlambatan bukan tanggung jawab Anda"
+   ],
+   "po": [
+    "Sangat tidak tepat — mengarang data adalah pemalsuan laporan.",
+    "Tidak tepat — menyerahkan laporan tidak lengkap tanpa pemberitahuan menyesatkan pembaca.",
+    "Benar — komunikasi proaktif dan tawaran kemudahan adalah jejaring kerja yang sehat.",
+    "Tidak tepat — menyalahkan mitra merusak hubungan kerja dan tidak menyelesaikan laporan.",
+    "Kurang tepat — menunggu pasif mengabaikan tenggat bersama."
+   ],
+   "s": [
+    1,
+    2,
+    5,
+    1,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Laporan gabungan harus selesai sore ini, tetapi unit mitra belum mengirim data bagiannya dan tidak membalas pesan Anda. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Jejaring Kerja"
+  },
+  {
+   "b": "Kepekaan sosial budaya berarti menghormati perbedaan dan tidak membiarkan perundungan berlatar asal daerah. Menghentikan candaan merendahkan dan memberi ruang berpendapat menjaga martabat rekan serta kekompakan tim.",
+   "d": "Mudah",
+   "id": "H786",
+   "j": 0,
+   "k": "TKP",
+   "lvl": "C3",
+   "m": "Sosial Budaya",
+   "o": [
+    "Menghentikan candaan yang merendahkan itu secara santun, mengajak rekan tersebut menyampaikan pendapatnya, dan mengingatkan tim bahwa keberagaman latar belakang adalah kekayaan",
+    "Diam saja karena candaan itu urusan pribadi mereka",
+    "Ikut bercanda agar suasana kantor tetap akrab",
+    "Memintanya mengubah logatnya agar tidak lagi menjadi bahan candaan",
+    "Melarangnya berbicara dalam rapat sampai logatnya berubah"
+   ],
+   "po": [
+    "Benar — menghentikan candaan merendahkan dan memberi ruang adalah sikap menghargai keberagaman.",
+    "Kurang tepat — diam membiarkan suasana kerja yang tidak menghormati perbedaan.",
+    "Tidak tepat — ikut bercanda memperkuat perundungan.",
+    "Tidak tepat — memintanya mengubah logat menyalahkan korban candaan.",
+    "Sangat tidak tepat — melarang berbicara adalah diskriminasi."
+   ],
+   "s": [
+    5,
+    2,
+    1,
+    1,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Rekan baru dari daerah lain sering dijadikan bahan candaan karena logat bicaranya, dan ia mulai enggan berbicara dalam rapat. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Sosial Budaya"
+  },
+  {
+   "b": "Pesan yang menekan dan meminta kata sandi melalui tautan adalah ciri khas penipuan phishing. Kata sandi tidak boleh dibagikan; verifikasi harus melalui kanal resmi dan pesan mencurigakan perlu dilaporkan agar rekan lain terlindungi.",
+   "d": "Sedang",
+   "id": "H787",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Teknologi Informasi & Komunikasi",
+   "o": [
+    "Segera membuka tautan dan memasukkan kata sandi agar akun tidak diblokir",
+    "Membalas pesan itu dengan kata sandi agar tim teknologi informasi dapat memeriksanya",
+    "Tidak membuka tautan, memeriksa pengirim melalui kanal resmi kantor, dan melaporkan pesan mencurigakan itu kepada tim teknologi informasi yang sebenarnya",
+    "Meneruskan pesan itu kepada semua rekan agar mereka juga segera bertindak",
+    "Menghapus pesan itu tanpa memberi tahu siapa pun"
+   ],
+   "po": [
+    "Sangat tidak tepat — membuka tautan dan memasukkan kata sandi menyerahkan akun kepada penipu.",
+    "Sangat tidak tepat — kata sandi tidak boleh dibagikan kepada siapa pun.",
+    "Benar — verifikasi kanal resmi dan pelaporan adalah langkah keamanan yang tepat.",
+    "Tidak tepat — meneruskan pesan menyebarkan ancaman ke rekan lain.",
+    "Kurang tepat — menghapus tanpa melapor membiarkan rekan lain menjadi sasaran."
+   ],
+   "s": [
+    1,
+    1,
+    5,
+    1,
+    3
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Anda menerima pesan yang mengaku dari tim teknologi informasi kantor, meminta Anda segera membuka tautan dan memasukkan kata sandi akun kerja karena akun akan diblokir. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Teknologi Informasi & Komunikasi"
+  },
+  {
+   "b": "Profesionalisme berarti berani mengakui kesalahan yang terbukti, mengoreksinya secara terbuka dan resmi, serta memperbaiki prosedur agar tidak terulang. Menghapus diam-diam, menyerang pengkritik, atau menyalahkan rekan justru merusak kepercayaan publik.",
+   "d": "Sulit",
+   "id": "H788",
+   "j": 1,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Profesionalisme",
+   "o": [
+    "Menghapus laporan itu diam-diam agar kritik berhenti",
+    "Mengakui kekeliruan, menerbitkan koreksi resmi dengan data yang benar, menjelaskan penyebabnya secara ringkas, dan memperbaiki prosedur pemeriksaan agar tidak terulang",
+    "Membalas kritik dengan nada menyerang karena warga dianggap tidak memahami pekerjaan Anda",
+    "Meminta warga menarik kritiknya sebelum Anda bersedia memeriksa data",
+    "Menyalahkan rekan yang membantu mengumpulkan data"
+   ],
+   "po": [
+    "Tidak tepat — menghapus diam-diam menyembunyikan kesalahan dari publik.",
+    "Benar — pengakuan, koreksi resmi, dan perbaikan prosedur adalah profesionalisme.",
+    "Tidak tepat — menyerang pengkritik menunjukkan sikap tidak profesional.",
+    "Kurang tepat — koreksi data tidak boleh disyaratkan pada penarikan kritik.",
+    "Tidak tepat — menyalahkan rekan menghindari tanggung jawab pribadi."
+   ],
+   "s": [
+    1,
+    5,
+    1,
+    2,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Warga mengkritik di media sosial bahwa data pada laporan yang Anda susun keliru, dan setelah Anda periksa kritik itu benar. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Profesionalisme"
+  },
+  {
+   "b": "Hadiah dari pihak yang berhubungan dengan jabatan, termasuk sesudah pengadaan selesai, termasuk gratifikasi yang wajib ditolak atau dilaporkan karena dapat memengaruhi keputusan berikutnya. Membagikan atau merahasiakannya tidak menghilangkan pelanggaran.",
+   "d": "Sedang",
+   "id": "H789",
+   "j": 2,
+   "k": "TKP",
+   "lvl": "C4",
+   "m": "Anti Korupsi",
+   "o": [
+    "Menerimanya karena pengadaan sudah selesai sehingga tidak memengaruhi keputusan",
+    "Menerimanya lalu membagikannya kepada rekan satu ruangan agar adil",
+    "Menolak atau mengembalikannya, dan bila pengembalian tidak memungkinkan, melaporkannya kepada unit pengendali gratifikasi sesuai ketentuan",
+    "Menerimanya dengan syarat perusahaan itu tidak menceritakannya kepada siapa pun",
+    "Meminta bingkisan itu diganti uang tunai agar lebih mudah disimpan"
+   ],
+   "po": [
+    "Tidak tepat — gratifikasi sesudah keputusan tetap dilarang dan wajib dilaporkan.",
+    "Tidak tepat — membagikan gratifikasi tidak membuatnya sah.",
+    "Benar — menolak atau melaporkan kepada unit pengendali gratifikasi sesuai ketentuan.",
+    "Sangat tidak tepat — merahasiakan hadiah menunjukkan kesadaran akan pelanggaran.",
+    "Sangat tidak tepat — meminta uang tunai memperberat pelanggaran."
+   ],
+   "s": [
+    2,
+    2,
+    5,
+    1,
+    1
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Setelah proses pengadaan selesai dan perusahaan pemenang ditetapkan secara sah, perwakilan perusahaan itu mengirimkan bingkisan bernilai cukup besar ke rumah Anda sebagai tanda terima kasih. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Anti Korupsi"
+  },
+  {
+   "b": "Laporan perjalanan dinas fiktif adalah pemalsuan dokumen dan penyimpangan anggaran, apa pun alasan penggunaannya. Keperluan kantor yang mendesak harus dibiayai lewat mekanisme yang sah. Penolakan disertai pelaporan bila tekanan berlanjut adalah sikap antikorupsi.",
+   "d": "Sulit",
+   "id": "H790",
+   "j": 3,
+   "k": "TKP",
+   "lvl": "C5",
+   "m": "Anti Korupsi",
+   "o": [
+    "Membuat laporan itu karena dananya untuk keperluan kantor, bukan pribadi",
+    "Membuat laporan dengan nilai lebih kecil agar risikonya berkurang",
+    "Meminta rekan lain yang membuat laporan itu agar nama Anda bersih",
+    "Menolak membuat laporan fiktif, menjelaskan bahwa keperluan kantor harus dibiayai melalui mekanisme anggaran yang sah, dan melaporkan permintaan itu melalui saluran pengaduan bila tekanan berlanjut",
+    "Membuat laporan itu tetapi menyimpan bukti perintah atasan untuk berjaga-jaga"
+   ],
+   "po": [
+    "Sangat tidak tepat — tujuan kantor tidak membenarkan dokumen fiktif.",
+    "Tidak tepat — nilai lebih kecil tetap merupakan pemalsuan.",
+    "Tidak tepat — mengalihkan perbuatan ke rekan tetap ikut serta dalam pelanggaran.",
+    "Benar — menolak pemalsuan dan mengarahkan ke mekanisme sah adalah sikap antikorupsi.",
+    "Tidak tepat — menyimpan bukti tidak menghapus keikutsertaan membuat laporan fiktif."
+   ],
+   "s": [
+    1,
+    1,
+    1,
+    5,
+    2
+   ],
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "t": "Atasan meminta Anda membuat laporan perjalanan dinas fiktif untuk kegiatan yang tidak pernah dilaksanakan, dan mengatakan dana hasilnya akan dipakai untuk keperluan kantor yang mendesak. Sikap Anda adalah …",
+   "tgl": "2026-12-16",
+   "turunan": "Orisinal — Anti Korupsi"
   }
  ],
  "otomatis": {
