@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-31",
+ "diperbarui": "2027-01-01",
  "batch": [
   {
    "tanggal": "2026-11-08",
@@ -368,6 +368,13 @@
   },
   {
    "tanggal": "2026-12-31",
+   "dibuat": 20,
+   "lulus": 20,
+   "ditolak": 0,
+   "sumber": "Mesin Soal Otonom — riset konsep kisi SKD, soal original"
+  },
+  {
+   "tanggal": "2027-01-01",
    "dibuat": 20,
    "lulus": 20,
    "ditolak": 0,
@@ -35061,6 +35068,624 @@
     2,
     3,
     4
+   ]
+  },
+  {
+   "id": "H1091",
+   "k": "TWK",
+   "m": "UUD 1945",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Sebuah perusahaan memperoleh izin mengelola seluruh kawasan tambak garam di pesisir selama puluhan tahun. Warga setempat dilarang masuk dan tidak menerima manfaat apa pun, padahal kawasan itu sumber penghidupan mereka. Penilaian yang paling tepat menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah …",
+   "o": [
+    "tepat, karena izin perusahaan menghapus hak warga atas kawasan itu",
+    "kurang tepat, karena bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai negara untuk sebesar-besar kemakmuran rakyat",
+    "tepat, asalkan perusahaan membayar pajak kepada pemerintah daerah",
+    "kurang tepat hanya bila perusahaan berasal dari luar daerah",
+    "tepat, karena pengelolaan oleh swasta selalu lebih menguntungkan rakyat"
+   ],
+   "j": 1,
+   "b": "Pasal 33 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bumi, air, dan kekayaan alam dikuasai negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Izin pengelolaan yang menutup akses dan manfaat bagi warga setempat bertentangan dengan amanat tersebut.",
+   "po": [
+    "Salah — izin tidak menghapus amanat konstitusi tentang kemakmuran rakyat.",
+    "Benar — penguasaan negara atas kekayaan alam bertujuan kemakmuran rakyat.",
+    "Salah — pembayaran pajak saja tidak menjamin manfaat bagi warga.",
+    "Salah — asal perusahaan bukan ukuran kesesuaian dengan konstitusi.",
+    "Salah — swasta boleh terlibat, tetapi tetap untuk kemakmuran rakyat."
+   ],
+   "turunan": "Orisinal — UUD 1945",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1092",
+   "k": "TWK",
+   "m": "Sejarah Perjuangan",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Ketika Agresi Militer Belanda II pada Desember 1948 menawan para pemimpin Republik di Yogyakarta, Syafruddin Prawiranegara membentuk Pemerintahan Darurat Republik Indonesia di Sumatra. Makna strategis terpenting pembentukan pemerintahan darurat itu adalah …",
+   "o": [
+    "menunjukkan kepada dunia bahwa Republik Indonesia tetap memiliki pemerintahan yang sah dan berdaulat",
+    "mengakhiri perlawanan gerilya di Jawa karena perang dianggap selesai",
+    "memindahkan ibu kota negara secara permanen ke Sumatra",
+    "menyerahkan kedaulatan Republik kepada pemerintah Belanda",
+    "membubarkan Tentara Nasional Indonesia agar perundingan lebih mudah"
+   ],
+   "j": 0,
+   "b": "Pemerintahan Darurat Republik Indonesia menjaga kesinambungan pemerintahan Republik ketika para pemimpinnya ditawan Belanda. Keberadaannya membuktikan kepada dunia bahwa Republik Indonesia tetap ada sebagai negara berdaulat dan tidak lenyap oleh agresi militer.",
+   "po": [
+    "Benar — pemerintahan darurat menjaga kesinambungan dan kedaulatan Republik.",
+    "Salah — perlawanan gerilya justru terus berlangsung.",
+    "Salah — pemerintahan darurat bersifat sementara, bukan pemindahan permanen.",
+    "Salah — kedaulatan Republik tidak diserahkan kepada Belanda.",
+    "Salah — Tentara Nasional Indonesia tetap berjuang, tidak dibubarkan."
+   ],
+   "turunan": "Orisinal — Sejarah Perjuangan",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1093",
+   "k": "TWK",
+   "m": "Pancasila",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Sebuah sekolah memberi kesempatan yang sama kepada siswa berkebutuhan khusus untuk mengikuti lomba antarsekolah, menyediakan pendamping dan alat bantu yang mereka perlukan, serta melarang ejekan terhadap perbedaan fisik. Sikap sekolah itu paling langsung mencerminkan sila …",
+   "o": [
+    "Ketuhanan Yang Maha Esa, karena lomba diawali dengan doa bersama",
+    "Kemanusiaan yang adil dan beradab, karena martabat setiap siswa dihormati tanpa membedakan keadaan fisiknya",
+    "Persatuan Indonesia, karena siswa berasal dari berbagai daerah",
+    "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan, karena keputusan diambil lewat pemungutan suara",
+    "Keadilan sosial bagi seluruh rakyat Indonesia, karena hadiah lomba dibagi sama rata"
+   ],
+   "j": 1,
+   "b": "Menghormati martabat manusia, memperlakukan setiap orang secara setara, dan menolak perlakuan merendahkan adalah wujud sila kedua, Kemanusiaan yang adil dan beradab. Penyediaan pendamping dan alat bantu menunjukkan pengakuan atas hak siswa berkebutuhan khusus sebagai manusia seutuhnya.",
+   "po": [
+    "Salah — doa bersama bukan inti perlakuan setara dalam kasus ini.",
+    "Benar — penghormatan martabat manusia adalah inti sila kedua.",
+    "Salah — asal daerah siswa bukan persoalan utama kasus ini.",
+    "Salah — tidak ada musyawarah atau pemungutan suara yang diceritakan.",
+    "Salah — pembagian hadiah tidak dibahas dalam kasus ini."
+   ],
+   "turunan": "Orisinal — Pancasila",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1094",
+   "k": "TWK",
+   "m": "NKRI & Bhinneka Tunggal Ika",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Sebuah sekolah dasar di daerah mengajarkan bahasa daerah sebagai muatan lokal dan memakai bahasa Indonesia sebagai bahasa pengantar utama pembelajaran. Penilaian yang paling tepat terhadap kebijakan sekolah itu adalah …",
+   "o": [
+    "mengancam persatuan sehingga bahasa daerah harus dilarang di sekolah",
+    "tidak berguna karena bahasa daerah tidak dipakai dalam ujian nasional",
+    "memperkuat identitas budaya lokal sekaligus menjaga bahasa Indonesia sebagai pemersatu bangsa",
+    "bertentangan dengan Bhinneka Tunggal Ika karena dua bahasa tidak boleh hidup berdampingan",
+    "hanya boleh dilakukan di daerah yang penduduknya berasal dari satu suku"
+   ],
+   "j": 2,
+   "b": "Bhinneka Tunggal Ika menghargai keberagaman budaya daerah dalam satu kesatuan bangsa. Mengajarkan bahasa daerah melestarikan identitas lokal, sedangkan bahasa Indonesia sebagai pengantar utama menjaga komunikasi dan persatuan antardaerah.",
+   "po": [
+    "Salah — melestarikan bahasa daerah tidak mengancam persatuan.",
+    "Salah — kegunaan bahasa daerah tidak diukur dari ujian nasional.",
+    "Benar — identitas lokal dan bahasa pemersatu berjalan seiring.",
+    "Salah — Bhinneka Tunggal Ika justru menghargai keberagaman.",
+    "Salah — kebijakan ini bermanfaat di daerah mana pun."
+   ],
+   "turunan": "Orisinal — NKRI & Bhinneka Tunggal Ika",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1095",
+   "k": "TWK",
+   "m": "Bahasa Indonesia",
+   "d": "Mudah",
+   "lvl": "C3",
+   "t": "Di antara kalimat di bawah ini, yang memenuhi kaidah keefektifan kalimat adalah …",
+   "o": [
+    "Panitia membagikan formulir kepada peserta sebelum acara dimulai.",
+    "Panitia membagikan formulir demi untuk peserta sebelum acara dimulai.",
+    "Agar supaya acara tertib, panitia membagikan formulir kepada peserta.",
+    "Formulir adalah merupakan dokumen yang dibagikan panitia kepada peserta.",
+    "Para peserta-peserta menerima formulir dari panitia sebelum acara dimulai."
+   ],
+   "j": 0,
+   "b": "Kalimat efektif menghindari kata yang berlebih dan mubazir. Pilihan pertama menyampaikan maksud secara langsung tanpa pasangan kata searti seperti demi untuk, agar supaya, dan adalah merupakan, serta tanpa pengulangan ganda seperti para peserta-peserta.",
+   "po": [
+    "Benar — kalimat ini langsung, jelas, dan tanpa kata mubazir.",
+    "Salah — demi dan untuk bermakna sama sehingga salah satu berlebih.",
+    "Salah — agar dan supaya bermakna sama sehingga salah satu berlebih.",
+    "Salah — adalah dan merupakan tidak dipakai bersamaan seperti itu.",
+    "Salah — para dan pengulangan peserta sama-sama menandai jamak."
+   ],
+   "turunan": "Orisinal — Bahasa Indonesia",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1096",
+   "k": "TWK",
+   "m": "Integritas",
+   "d": "Sulit",
+   "lvl": "C5",
+   "t": "Anda diminta mengubah nilai seleksi calon pegawai agar kerabat seorang pejabat yang nilainya di bawah ambang batas dinyatakan lulus. Atasan langsung Anda mengetahui permintaan itu dan menyarankan Anda menurut saja demi kelancaran karier. Tindakan yang paling berintegritas adalah …",
+   "o": [
+    "menuruti permintaan itu karena atasan sudah menyetujuinya",
+    "mengubah nilai secukupnya agar tidak terlalu mencolok",
+    "menolak mengubah nilai, mendokumentasikan permintaan tersebut, dan melaporkannya melalui saluran pengawasan yang resmi",
+    "mengundurkan diri dari panitia tanpa memberi tahu siapa pun alasannya",
+    "menaikkan nilai semua peserta agar kerabat pejabat itu ikut lulus"
+   ],
+   "j": 2,
+   "b": "Integritas menuntut aparatur menjaga kejujuran dan keadilan seleksi, sekalipun ada tekanan dari pihak berpengaruh. Menolak manipulasi, mencatat permintaan itu, dan melaporkannya lewat saluran resmi melindungi proses seleksi dan memberi jalan penindakan yang benar.",
+   "po": [
+    "Salah — persetujuan atasan tidak membenarkan manipulasi nilai.",
+    "Salah — mengubah sedikit tetap merupakan kecurangan.",
+    "Benar — penolakan disertai dokumentasi dan laporan resmi adalah sikap berintegritas.",
+    "Salah — diam tanpa laporan membiarkan kecurangan berlanjut.",
+    "Salah — menaikkan semua nilai merusak keabsahan seleksi."
+   ],
+   "turunan": "Orisinal — Integritas",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1097",
+   "k": "TIU",
+   "m": "Deret & Pola Bilangan",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Jumlah bibit yang disalurkan sebuah kelompok tani selama enam pekan berturut-turut membentuk urutan 7, 12, 19, 28, 39, … Apabila pola yang sama berlanjut, jumlah bibit pada pekan berikutnya adalah …",
+   "o": [
+    "48",
+    "50",
+    "52",
+    "54",
+    "56"
+   ],
+   "j": 2,
+   "b": "Selisih antarsuku bertambah dua setiap langkah: 5, 7, 9, lalu 11. Selisih berikutnya adalah 13, sehingga suku berikutnya 39 + 13 = 52. Pola selisih ganjil yang membesar ini konsisten pada seluruh urutan yang diberikan.",
+   "po": [
+    "Salah — selisihnya hanya 9, mengulang selisih lama.",
+    "Salah — selisihnya 11, sama dengan selisih sebelumnya.",
+    "Benar — selisih berikutnya 13 sehingga hasilnya 52.",
+    "Salah — selisihnya 15, melompat terlalu jauh.",
+    "Salah — selisihnya 17, tidak mengikuti pola kenaikan dua."
+   ],
+   "turunan": "Orisinal — Deret & Pola Bilangan",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "jenisSalah": {
+    "0": "logika",
+    "1": "logika",
+    "3": "hitung",
+    "4": "hitung"
+   }
+  },
+  {
+   "id": "H1098",
+   "k": "TIU",
+   "m": "Aritmatika Dasar",
+   "d": "Sulit",
+   "lvl": "C5",
+   "t": "Diagram batang menunjukkan jumlah kunjungan balita ke sebuah posyandu selama empat bulan. Pengelola menargetkan rata-rata kunjungan selama lima bulan pertama adalah 160 anak per bulan. Jumlah kunjungan pada bulan Mei yang dibutuhkan agar target itu tercapai adalah …",
+   "o": [
+    "160 anak",
+    "180 anak",
+    "190 anak",
+    "200 anak",
+    "220 anak"
+   ],
+   "j": 3,
+   "b": "Total kunjungan Januari sampai April adalah 120 + 150 + 180 + 150 = 600 anak. Target total lima bulan adalah 160 × 5 = 800 anak, sehingga kunjungan bulan Mei yang dibutuhkan adalah 800 − 600 = 200 anak.",
+   "po": [
+    "Salah — itu nilai rata-rata target, bukan kebutuhan bulan Mei.",
+    "Salah — totalnya menjadi 780, masih di bawah target 800.",
+    "Salah — totalnya menjadi 790, masih kurang 10 anak.",
+    "Benar — 600 ditambah 200 mencapai total target 800 anak.",
+    "Salah — totalnya 820, melebihi kebutuhan target."
+   ],
+   "turunan": "Orisinal — Aritmatika Dasar",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "integrasi": "TIU × TWK (data layanan posyandu dan kesehatan masyarakat)",
+   "jenisSalah": {
+    "0": "konsep",
+    "1": "hitung",
+    "2": "hitung",
+    "4": "hitung"
+   },
+   "g": "<svg viewBox=\"0 0 390 195\" role=\"img\" aria-label=\"Diagram batang kunjungan balita ke posyandu: Januari 120, Februari 150, Maret 180, April 150 anak\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><line x1=\"18\" y1=\"165\" x2=\"378\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"48\" y=\"75\" width=\"46\" height=\"90\" fill=\"currentColor\" opacity=\"0.55\"/><text x=\"71\" y=\"69\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">120</text><text x=\"71\" y=\"184\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Januari</text><rect x=\"130\" y=\"52\" width=\"46\" height=\"112\" fill=\"currentColor\" opacity=\"0.55\"/><text x=\"153\" y=\"46\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">150</text><text x=\"153\" y=\"184\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Februari</text><rect x=\"212\" y=\"30\" width=\"46\" height=\"135\" fill=\"currentColor\" opacity=\"0.55\"/><text x=\"235\" y=\"24\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">180</text><text x=\"235\" y=\"184\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Maret</text><rect x=\"294\" y=\"52\" width=\"46\" height=\"112\" fill=\"currentColor\" opacity=\"0.55\"/><text x=\"317\" y=\"46\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">150</text><text x=\"317\" y=\"184\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">April</text></svg>",
+   "gb": "<svg viewBox=\"0 0 390 80\" role=\"img\" aria-label=\"Total empat bulan 600 anak, target total lima bulan 800 anak, sehingga Mei perlu 200 anak\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><text x=\"195\" y=\"32\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">120 + 150 + 180 + 150 = 600</text><text x=\"195\" y=\"60\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">160 × 5 − 600 = 200 anak</text></svg>"
+  },
+  {
+   "id": "H1099",
+   "k": "TIU",
+   "m": "Verbal: Sinonim & Antonim",
+   "d": "Mudah",
+   "lvl": "C3",
+   "t": "Kata yang berlawanan makna dengan kata “fleksibel” dalam kalimat “Jadwal piket itu fleksibel sehingga mudah disesuaikan dengan kebutuhan tim” adalah …",
+   "o": [
+    "lentur",
+    "longgar",
+    "kaku",
+    "dinamis",
+    "adaptif"
+   ],
+   "j": 2,
+   "b": "Fleksibel berarti luwes atau mudah disesuaikan. Lawan maknanya adalah kaku, yaitu tidak mudah diubah atau disesuaikan. Lentur, longgar, dinamis, dan adaptif justru sejalan dengan makna fleksibel.",
+   "po": [
+    "Salah — lentur justru bersinonim dengan fleksibel.",
+    "Salah — longgar dekat maknanya dengan fleksibel.",
+    "Benar — kaku adalah lawan makna fleksibel.",
+    "Salah — dinamis berarti mudah bergerak dan berubah.",
+    "Salah — adaptif berarti mudah menyesuaikan diri."
+   ],
+   "turunan": "Orisinal — Verbal: Sinonim & Antonim",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1100",
+   "k": "TIU",
+   "m": "Verbal: Analogi",
+   "d": "Mudah",
+   "lvl": "C3",
+   "t": "NAKHODA : KAPAL = PILOT : …",
+   "o": [
+    "landasan",
+    "penumpang",
+    "pesawat",
+    "menara pengawas",
+    "bagasi"
+   ],
+   "j": 2,
+   "b": "Hubungan pada pasangan pertama adalah pengemudi dan kendaraan yang dikemudikannya: nakhoda mengemudikan kapal. Pilot mengemudikan pesawat, sedangkan landasan dan menara pengawas adalah sarana pendukung penerbangan dan penumpang serta bagasi adalah muatan pesawat.",
+   "po": [
+    "Salah — landasan adalah sarana, bukan kendaraan pilot.",
+    "Salah — penumpang adalah orang yang diangkut pesawat.",
+    "Benar — pilot adalah pengemudi pesawat.",
+    "Salah — menara pengawas memandu lalu lintas udara.",
+    "Salah — bagasi adalah barang bawaan penumpang."
+   ],
+   "turunan": "Orisinal — Verbal: Analogi",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01"
+  },
+  {
+   "id": "H1101",
+   "k": "TIU",
+   "m": "Logika & Silogisme",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Semua kendaraan dinas yang keluar kota wajib dicatat dalam buku perjalanan. Sebagian kendaraan unit layanan adalah kendaraan dinas yang keluar kota pada pekan ini. Kesimpulan yang pasti benar adalah …",
+   "o": [
+    "semua kendaraan unit layanan wajib dicatat dalam buku perjalanan",
+    "sebagian kendaraan unit layanan wajib dicatat dalam buku perjalanan",
+    "kendaraan yang dicatat dalam buku perjalanan pasti kendaraan unit layanan",
+    "sebagian kendaraan dinas yang keluar kota bukan kendaraan unit layanan",
+    "tidak ada kendaraan unit layanan yang wajib dicatat dalam buku perjalanan"
+   ],
+   "j": 1,
+   "b": "Sebagian kendaraan unit layanan termasuk kelompok kendaraan dinas yang keluar kota, dan seluruh kelompok itu wajib dicatat. Karena itu sebagian kendaraan unit layanan pasti wajib dicatat, tetapi kesimpulan untuk semua kendaraan unit layanan tidak dapat ditarik.",
+   "po": [
+    "Salah — premis hanya menyebut sebagian, bukan semua.",
+    "Benar — sebagian kendaraan unit layanan termasuk yang wajib dicatat.",
+    "Salah — kendaraan tercatat bisa berasal dari unit lain.",
+    "Salah — hal itu tidak dapat dipastikan dari premis.",
+    "Salah — bertentangan langsung dengan kedua premis."
+   ],
+   "turunan": "Orisinal — Logika & Silogisme",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "jenisSalah": {
+    "0": "logika",
+    "2": "logika",
+    "3": "logika",
+    "4": "logika"
+   }
+  },
+  {
+   "id": "H1102",
+   "k": "TIU",
+   "m": "Figural",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Perhatikan deret gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah …",
+   "o": [
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kisi dengan kotak tengah bawah terisi\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"14\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"24\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kisi dengan kotak tengah terisi\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"14\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kisi dengan kotak kiri atas terisi\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"14\" y=\"14\" width=\"24\" height=\"24\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kisi dengan kotak kanan bawah terisi\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"14\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"62\" width=\"24\" height=\"24\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Kisi dengan kotak kiri tengah terisi\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"14\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"14\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"38\" width=\"24\" height=\"24\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"62\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+   ],
+   "j": 3,
+   "b": "Kotak yang terisi bergerak satu langkah searah jarum jam mengelilingi tepi kisi pada setiap gambar: kiri atas, tengah atas, kanan atas, lalu kanan tengah. Langkah berikutnya adalah kotak kanan bawah, sebelum bergerak ke tengah bawah.",
+   "po": [
+    "Salah — tengah bawah adalah langkah sesudah kanan bawah.",
+    "Salah — kotak tengah tidak pernah menjadi bagian pola tepi ini.",
+    "Salah — kiri atas mengulang gambar pertama deret.",
+    "Benar — kanan bawah melanjutkan gerak searah jarum jam di tepi kisi.",
+    "Salah — kiri tengah berada di sisi berlawanan dari arah gerak."
+   ],
+   "turunan": "Orisinal — Figural",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "g": "<svg viewBox=\"0 0 520 115\" role=\"img\" aria-label=\"Empat kisi tiga kali tiga: kotak terisi berpindah dari kiri atas ke tengah atas, kanan atas, lalu kanan tengah, kemudian tanda tanya\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><rect x=\"10\" y=\"18\" width=\"26\" height=\"26\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"36\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"36\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"10\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"36\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"141\" y=\"18\" width=\"26\" height=\"26\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"167\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"141\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"167\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"115\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"141\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"167\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"246\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"272\" y=\"18\" width=\"26\" height=\"26\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"246\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"272\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"220\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"246\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"272\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"325\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"351\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"377\" y=\"18\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"325\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"351\" y=\"44\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"377\" y=\"44\" width=\"26\" height=\"26\" fill=\"currentColor\" opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"325\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"351\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"377\" y=\"70\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"475\" y=\"66\" font-size=\"34\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">?</text></svg>",
+   "gb": "<svg viewBox=\"0 0 520 70\" role=\"img\" aria-label=\"Pola: kotak terisi bergerak searah jarum jam mengelilingi tepi kisi, sehingga berikutnya berada di kanan bawah\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\"><text x=\"260\" y=\"30\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">kiri atas → tengah atas → kanan atas</text><text x=\"260\" y=\"56\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">→ kanan tengah → kanan bawah</text></svg>"
+  },
+  {
+   "id": "H1103",
+   "k": "TIU",
+   "m": "Geometri",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Sebuah bak penampung air hujan berbentuk balok dengan panjang 2 meter, lebar 1,5 meter, dan tinggi 1 meter. Bak itu diisi air sampai penuh. Volume air di dalam bak adalah …",
+   "o": [
+    "300 liter",
+    "1.500 liter",
+    "3.000 liter",
+    "4.500 liter",
+    "6.000 liter"
+   ],
+   "j": 2,
+   "b": "Volume balok adalah panjang × lebar × tinggi = 2 × 1,5 × 1 = 3 meter kubik. Satu meter kubik sama dengan 1.000 liter, sehingga volume air dalam bak adalah 3 × 1.000 = 3.000 liter.",
+   "po": [
+    "Salah — hasil ini sepersepuluh dari volume sebenarnya.",
+    "Salah — hasil ini hanya separuh volume bak.",
+    "Benar — 3 meter kubik sama dengan 3.000 liter.",
+    "Salah — hasil ini melebihi volume bak yang sebenarnya.",
+    "Salah — hasil ini dua kali volume bak yang sebenarnya."
+   ],
+   "turunan": "Orisinal — Geometri",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "jenisSalah": {
+    "0": "satuan",
+    "1": "hitung",
+    "3": "rumus",
+    "4": "hitung"
+   }
+  },
+  {
+   "id": "H1104",
+   "k": "TKP",
+   "m": "Profesionalisme",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Rekan satu tim Anda sakit mendadak padahal ia memegang tugas mendesak yang tenggatnya besok, sementara tugas Anda sendiri juga belum selesai. Sikap yang paling profesional adalah …",
+   "o": [
+    "membiarkan tugas rekan itu karena bukan tanggung jawab Anda",
+    "mengambil alih seluruh tugas rekan tanpa memberi tahu atasan, lalu mengabaikan tugas Anda",
+    "memetakan kedua tugas menurut urgensi, memberi tahu atasan tentang risiko tenggat, dan mengusulkan pembagian ulang atau bantuan sementara",
+    "meminta rekan yang sakit tetap menyelesaikan tugasnya dari rumah",
+    "menunda kedua tugas sampai rekan Anda kembali bekerja"
+   ],
+   "j": 2,
+   "b": "Profesionalisme berarti menjaga keberlangsungan pekerjaan tim tanpa mengorbankan mutu dan kesehatan rekan. Memetakan urgensi, menyampaikan risiko kepada atasan, dan mengusulkan pembagian ulang membuat keputusan diambil terbuka dan tenggat tetap terkelola.",
+   "po": [
+    "Kurang tepat — membiarkan tugas mendesak merugikan tim.",
+    "Kurang tepat — mengambil semua tanpa koordinasi mengorbankan tugas sendiri.",
+    "Terbaik — urgensi dipetakan dan solusi dikoordinasikan dengan atasan.",
+    "Tidak tepat — memaksa rekan sakit bekerja mengabaikan kesehatannya.",
+    "Kurang tepat — menunda tugas mendesak memperbesar risiko."
+   ],
+   "turunan": "Orisinal — Profesionalisme",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    2,
+    3,
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "H1105",
+   "k": "TKP",
+   "m": "Anti Korupsi",
+   "d": "Sulit",
+   "lvl": "C5",
+   "t": "Setelah Anda membantu mempercepat penerbitan izin sesuai prosedur, pemohon menyerahkan amplop berisi uang tunai sebagai tanda terima kasih dan berkata tidak akan ada yang tahu. Tindakan yang paling tepat adalah …",
+   "o": [
+    "menerima amplop itu karena izin sudah terbit sesuai prosedur",
+    "menolak amplop itu, menjelaskan bahwa layanan adalah tugas resmi tanpa imbalan, dan melaporkan tawaran tersebut sesuai prosedur gratifikasi",
+    "menerima amplop itu lalu menyumbangkannya atas nama pribadi Anda",
+    "menolak amplop itu tetapi tidak mencatat atau melaporkan kejadian tersebut",
+    "meminta pemohon memberikan tanda terima kasih dalam bentuk barang saja"
+   ],
+   "j": 1,
+   "b": "Pemberian uang terkait jabatan adalah gratifikasi yang wajib ditolak dan dilaporkan, sekalipun layanan sudah sesuai prosedur dan tidak ada yang menyaksikan. Penolakan disertai laporan resmi melindungi aparatur dan menjaga kepercayaan publik terhadap layanan.",
+   "po": [
+    "Tidak tepat — menerima uang terkait jabatan adalah gratifikasi terlarang.",
+    "Terbaik — menolak dan melaporkan sesuai prosedur gratifikasi.",
+    "Kurang tepat — menyumbangkan hasil gratifikasi tidak menghapus pelanggarannya.",
+    "Kurang tepat — menolak saja baik, tetapi tawaran tetap perlu dilaporkan.",
+    "Tidak tepat — mengganti bentuk pemberian tetap termasuk gratifikasi."
+   ],
+   "turunan": "Orisinal — Anti Korupsi",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    1,
+    5,
+    2,
+    4,
+    1
+   ]
+  },
+  {
+   "id": "H1106",
+   "k": "TKP",
+   "m": "Pelayanan Publik",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Seorang warga datang dari desa yang jauh untuk mengurus dokumen, tetapi satu syarat berkasnya tertinggal di rumah, sementara antrean di belakangnya panjang. Tindakan yang paling tepat adalah …",
+   "o": [
+    "menyuruh warga pulang tanpa penjelasan agar antrean cepat bergerak",
+    "memproses dokumen itu tanpa syarat yang kurang karena warga sudah jauh",
+    "meminta warga membayar biaya tambahan agar berkasnya dapat dilengkapi petugas",
+    "menjelaskan kekurangan berkas secara tertulis, memberi pilihan cara melengkapinya tanpa harus antre ulang dari awal sesuai aturan, dan memastikan warga memahami langkah berikutnya",
+    "mendahulukan warga itu melewati antrean karena merasa kasihan"
+   ],
+   "j": 3,
+   "b": "Pelayanan yang baik memberi kepastian dan jalan keluar tanpa melanggar aturan. Penjelasan tertulis dan pilihan melengkapi berkas sesuai ketentuan membantu warga yang jauh, menjaga keadilan antrean, dan tidak mengorbankan kelengkapan syarat.",
+   "po": [
+    "Kurang tepat — warga pulang tanpa kepastian dan penjelasan.",
+    "Tidak tepat — memproses tanpa syarat melanggar ketentuan.",
+    "Tidak tepat — biaya tambahan di luar ketentuan adalah pungutan liar.",
+    "Terbaik — warga dibantu dengan kepastian tanpa melanggar aturan.",
+    "Kurang tepat — mendahulukan tanpa dasar melanggar keadilan antrean."
+   ],
+   "turunan": "Orisinal — Pelayanan Publik",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    2,
+    1,
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "H1107",
+   "k": "TKP",
+   "m": "Jejaring Kerja",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Proyek bersama antarunit sering terlambat karena setiap unit mengirim data dengan format yang berbeda sehingga rekap harus dikerjakan manual. Langkah yang paling tepat untuk membangun jejaring kerja yang efektif adalah …",
+   "o": [
+    "mengerjakan rekap manual sendiri agar tidak bergantung pada unit lain",
+    "mengusulkan format data bersama, mengujinya dengan unit terkait, dan menyepakati penanggung jawab serta jadwal pengiriman",
+    "menyalahkan unit lain dalam rapat karena format mereka menyulitkan",
+    "menunggu atasan turun tangan sebelum melakukan perubahan apa pun",
+    "memaksa semua unit memakai format unit Anda tanpa diskusi"
+   ],
+   "j": 1,
+   "b": "Jejaring kerja yang efektif dibangun lewat kesepakatan bersama, bukan paksaan atau kerja sendiri. Mengusulkan dan menguji format bersama serta menyepakati penanggung jawab dan jadwal membuat kolaborasi antarunit berjalan teratur dan saling mendukung.",
+   "po": [
+    "Kurang tepat — kerja sendiri tidak menyelesaikan akar masalah antarunit.",
+    "Terbaik — format bersama disepakati dan diuji dengan unit terkait.",
+    "Kurang tepat — menyalahkan pihak lain merusak hubungan kerja.",
+    "Kurang tepat — menunggu atasan membiarkan keterlambatan berulang.",
+    "Kurang tepat — memaksakan format tanpa diskusi menimbulkan penolakan."
+   ],
+   "turunan": "Orisinal — Jejaring Kerja",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    3,
+    5,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "H1108",
+   "k": "TKP",
+   "m": "Teknologi Informasi & Komunikasi",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Anda menerima surat elektronik yang mengaku dari unit teknologi informasi, berisi peringatan akun Anda akan diblokir dan tautan untuk memasukkan kata sandi. Tindakan yang paling tepat adalah …",
+   "o": [
+    "mengklik tautan itu dan memasukkan kata sandi agar akun tidak diblokir",
+    "membalas surat itu untuk menanyakan kebenaran peringatan tersebut",
+    "meneruskan surat itu ke grup kantor agar rekan lain ikut waspada",
+    "tidak mengklik tautan, memverifikasi lewat saluran resmi unit teknologi informasi, dan melaporkan surat mencurigakan itu sebagai dugaan penipuan daring",
+    "menghapus surat itu tanpa memberi tahu siapa pun"
+   ],
+   "j": 3,
+   "b": "Surat yang meminta kata sandi melalui tautan adalah pola umum penipuan daring. Tidak mengklik tautan, memverifikasi melalui saluran resmi, dan melaporkannya melindungi akun Anda sekaligus membantu unit teknologi informasi memperingatkan pegawai lain.",
+   "po": [
+    "Tidak tepat — memasukkan kata sandi di tautan asing membahayakan akun.",
+    "Kurang tepat — membalas pengirim mencurigakan tidak membuktikan keasliannya.",
+    "Kurang tepat — meneruskan tanpa peringatan resmi dapat menyebarkan tautan berbahaya.",
+    "Terbaik — verifikasi resmi dan laporan melindungi diri dan organisasi.",
+    "Kurang tepat — menghapus saja aman bagi diri, tetapi rekan lain tidak terlindungi."
+   ],
+   "turunan": "Orisinal — Teknologi Informasi & Komunikasi",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    1,
+    3,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "H1109",
+   "k": "TKP",
+   "m": "Sosial Budaya",
+   "d": "Sedang",
+   "lvl": "C4",
+   "t": "Anda menyiapkan makan bersama tim dan mengetahui seorang rekan memiliki pantangan makanan tertentu karena alasan kesehatan dan keyakinan. Menu yang direncanakan hanya satu jenis hidangan. Sikap yang paling tepat adalah …",
+   "o": [
+    "tetap menyajikan satu menu dan membiarkan rekan itu tidak makan",
+    "mengumumkan pantangan rekan itu kepada seluruh tim agar semua memahami",
+    "menanyakan kebutuhan rekan itu secara sopan dan pribadi, lalu menyediakan pilihan hidangan yang dapat ia konsumsi tanpa menyorotinya di depan umum",
+    "membatalkan makan bersama agar tidak ada yang merasa berbeda",
+    "meminta rekan itu membawa makanan sendiri dari rumah"
+   ],
+   "j": 2,
+   "b": "Menghargai perbedaan dalam lingkungan kerja berarti memenuhi kebutuhan rekan tanpa membuatnya menjadi pusat perhatian. Bertanya secara pribadi dan menyediakan pilihan hidangan menunjukkan kepedulian sekaligus menjaga kenyamanan dan martabat rekan tersebut.",
+   "po": [
+    "Kurang tepat — membiarkan rekan tidak makan mengabaikan kebutuhannya.",
+    "Kurang tepat — mengumumkan pantangan pribadi dapat membuatnya tidak nyaman.",
+    "Terbaik — kebutuhan dipenuhi secara sopan tanpa menyoroti perbedaan.",
+    "Kurang tepat — membatalkan acara menghilangkan kesempatan kebersamaan.",
+    "Kurang tepat — membebankan rekan itu sendiri terasa mengucilkan."
+   ],
+   "turunan": "Orisinal — Sosial Budaya",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    2,
+    3,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "H1110",
+   "k": "TKP",
+   "m": "Profesionalisme",
+   "d": "Mudah",
+   "lvl": "C3",
+   "t": "Dalam rapat, atasan menyampaikan kritik tajam terhadap presentasi Anda di depan tim dan sebagian kritik itu memang benar. Sikap yang paling profesional adalah …",
+   "o": [
+    "membalas kritik itu dengan nada tinggi agar harga diri Anda terjaga",
+    "mendengarkan dan mencatat kritik, mengklarifikasi fakta yang perlu diluruskan dengan tenang, lalu memperbaiki presentasi sesuai masukan yang benar",
+    "menyalahkan rekan satu tim yang membantu menyiapkan bahan presentasi",
+    "diam dan menghindari atasan selama beberapa hari setelah rapat",
+    "mengabaikan seluruh kritik karena disampaikan di depan tim"
+   ],
+   "j": 1,
+   "b": "Profesionalisme tampak dari kemampuan menerima kritik sebagai bahan perbaikan tanpa kehilangan kendali. Mendengarkan, mencatat, mengklarifikasi fakta dengan tenang, dan menindaklanjuti masukan yang benar menunjukkan kedewasaan dan tanggung jawab kerja.",
+   "po": [
+    "Tidak tepat — membalas dengan emosi merusak hubungan kerja.",
+    "Terbaik — kritik diterima, fakta diklarifikasi, dan perbaikan dilakukan.",
+    "Tidak tepat — menyalahkan rekan menghindarkan tanggung jawab pribadi.",
+    "Kurang tepat — menghindar tidak menyelesaikan persoalan pekerjaan.",
+    "Kurang tepat — mengabaikan kritik yang benar menghambat perbaikan."
+   ],
+   "turunan": "Orisinal — Profesionalisme",
+   "sumber": "Riset konsep kisi SKD — soal original",
+   "tgl": "2027-01-01",
+   "s": [
+    1,
+    5,
+    2,
+    2,
+    3
    ]
   }
  ],
